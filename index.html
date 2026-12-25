@@ -2,7 +2,7 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="英文老師">
@@ -64,6 +64,7 @@ header{display:none}
 #key{-webkit-text-security:disc}
 #install{background:var(--soft);border-radius:10px;padding:10px 14px;margin-bottom:14px}
 #shade{display:none}
+#toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(96px + env(safe-area-inset-bottom));z-index:9;background:var(--ink);color:var(--bg);border:0;padding:10px 16px;max-width:90vw;white-space:normal}
 @media(max-width:720px){
 body{flex-direction:column}
 header{display:flex;align-items:center;gap:8px;padding:calc(8px + env(safe-area-inset-top)) 12px 8px;background:var(--panel);border-bottom:1px solid var(--line)}
@@ -80,6 +81,7 @@ button,.bar button{min-height:42px}#list button{min-height:42px}
 <body>
 <header><button id="menu" aria-label="開啟查過的內容">紀錄</button><b>英文老師</b><button id="fresh2">新對話</button></header>
 <div id="shade"></div>
+<button id="toast" role="status" hidden></button>
 <aside>
   <h1>英文老師</h1>
   <input id="find" type="search" placeholder="找查過的內容" aria-label="找查過的內容">
@@ -320,23 +322,33 @@ take effect（生效）和 in effect（有效的、實際上）是多益常考�
 const $=id=>document.getElementById(id), ls=localStorage;
 const esc=s=>s.replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const getJ=(k,d)=>{try{return JSON.parse(ls.getItem(k))??d}catch{return d}};
-const setJ=(k,v)=>ls.setItem(k,JSON.stringify(v));
+const setJ=(k,v)=>{try{ls.setItem(k,JSON.stringify(v))}catch{}};
+let toastT;function toast(t,f){const e=$('toast');e.textContent=t;e.hidden=false;e.onclick=()=>{e.hidden=true;f?.()};clearTimeout(toastT);if(!f)toastT=setTimeout(()=>e.hidden=true,3500)}
 
 /* ---------- 查過的內容（IndexedDB） ---------- */
-const db=new Promise((ok,no)=>{const r=indexedDB.open('english-teacher',1);
-  r.onupgradeneeded=()=>r.result.createObjectStore('h',{keyPath:'k'});r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)});
-async function store(mode,fn){const d=await db;return new Promise((ok,no)=>{const t=d.transaction('h',mode),r=fn(t.objectStore('h'));t.oncomplete=()=>ok(r&&r.result);t.onerror=()=>no(t.error)})}
+let db=null;
+const openDb=()=>db??=new Promise((ok,no)=>{const r=indexedDB.open('english-teacher',1);
+  r.onupgradeneeded=()=>r.result.createObjectStore('h',{keyPath:'k'});r.onsuccess=()=>{r.result.onclose=()=>db=null;ok(r.result)};r.onerror=()=>{db=null;no(r.error)}});
+async function store(mode,fn,again){try{const d=await openDb();return await new Promise((ok,no)=>{const t=d.transaction('h',mode),r=fn(t.objectStore('h'));t.oncomplete=()=>ok(r&&r.result);t.onabort=t.onerror=()=>no(t.error)})}
+  catch(e){db=null;if(again)throw e;return store(mode,fn,true)}} // iPhone 切到背景再回來，資料庫連線可能已斷，重開一次
 let items=[];
 async function loadItems(){try{items=(await store('readonly',s=>s.getAll())).sort((a,b)=>b.t-a.t).map(x=>({...x,a:fixSpelling(x.a)}))}catch{items=[]}drawList()}
-async function keep(it){try{await store('readwrite',s=>s.put(it))}catch(e){console.warn('save failed',e)}
+async function keep(it){try{await store('readwrite',s=>s.put(it))}catch(e){console.warn('save failed',e);toast('這筆存不進紀錄，請先複製起來')}
   items=[it,...items.filter(x=>x.k!==it.k)];drawList()}
 function drawList(){const f=$('find').value.trim().toLowerCase();const box=$('list');box.textContent='';
-  for(const it of items.filter(x=>!f||(x.q+'\n'+x.a).toLowerCase().includes(f)).slice(0,300)){
-    const b=document.createElement('button');b.textContent=it.q||'（圖片）';b.title=it.q;b.onclick=()=>{fresh();show(it.q,it)};
+  let l=items;if(f){const hit=x=>x.q.toLowerCase().includes(f);l=[...items.filter(hit),...items.filter(x=>!hit(x)&&x.a.toLowerCase().includes(f))]}
+  for(const it of l.slice(0,300)){
+    const b=document.createElement('button');b.textContent=it.q||'（圖片）';b.title=it.q;b.onclick=()=>{clear();show(it.q,it)};
     const x=document.createElement('button');x.className='x';x.textContent='刪除';x.setAttribute('aria-label','刪除 '+it.q);
     x.onclick=()=>{if(x.dataset.s){drop(it.k)}else{x.dataset.s=1;x.textContent='確定？';setTimeout(()=>{delete x.dataset.s;x.textContent='刪除'},2500)}};
-    const d=document.createElement('div');d.append(b,x);box.append(d)}}
-async function drop(k){await store('readwrite',s=>s.delete(k));items=items.filter(x=>x.k!==k);drawList()}
+    const d=document.createElement('div');d.append(b,x);box.append(d)}
+  if(l.length>300||f&&!l.length){const n=document.createElement('p');n.className='small';n.textContent=l.length?'只列出最近 300 筆，其他請用上面搜尋。':'找不到。';box.append(n)}}
+// 刪除時，清單、畫面上的卡片和追問用的上下文一起拿掉
+const unshow=(k,a,T,keep=[])=>{for(const e of [...$('msgs').children])if(e.dataset.k===k&&!keep.includes(e))e.remove();
+  const i=T.findIndex(x=>x.role==='model'&&x.parts[0].text===a);if(i>0)T.splice(i-1,2)};
+async function drop(k){const it=items.find(x=>x.k===k);items=items.filter(x=>x.k!==k);drawList();unshow(k,it?.a,turns);
+  if(!$('msgs').children.length){const o=document.body.classList.contains('open');fresh();document.body.classList.toggle('open',o)}
+  try{await store('readwrite',s=>s.delete(k))}catch(e){console.warn('delete failed',e);await loadItems()}}
 
 /* ---------- 顯示 ---------- */
 const ratioOf=t=>{const m=t.match(/^\s*`?RATIO\|(.+?)`?\s*$/m);if(!m)return null;
@@ -364,13 +376,14 @@ async function copy(html,text,btn){let ok=false;
   catch{const h=e=>{e.preventDefault();if(html)e.clipboardData.setData('text/html',html);e.clipboardData.setData('text/plain',text)};
     document.addEventListener('copy',h);ok=document.execCommand('copy');document.removeEventListener('copy',h)}
   const o=btn.dataset.o||(btn.dataset.o=btn.textContent);btn.textContent=ok?'已複製':'複製失敗';setTimeout(()=>btn.textContent=o,1300)}
-function say(w){speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(w);u.lang='en-US';u.rate=.88;
+let utter;function say(w){if(!window.speechSynthesis){toast('這個瀏覽器不支援唸出來');return}
+  speechSynthesis.cancel();const u=utter=new SpeechSynthesisUtterance(w);u.lang='en-US';u.rate=.88;
   const v=speechSynthesis.getVoices().find(v=>/en[-_]US/.test(v.lang)&&/Samantha|Aria|Jenny|Google|Natural/.test(v.name))||speechSynthesis.getVoices().find(v=>/en[-_]US/.test(v.lang));if(v)u.voice=v;speechSynthesis.speak(u)}
 function bubble(q,img){const d=document.createElement('div');d.className='q';d.textContent=q;
   if(img){const i=new Image();i.src=img;i.alt='你貼的圖片';d.append(i)}
   const a=document.createElement('div');a.className='a';a.textContent='查詢中…';const b=document.createElement('div');b.className='bar';
   $('start')?.remove();$('msgs').append(d,a,b);d.scrollIntoView({block:'start'});return{d,a,b}}
-function finish(ui,it,redo){ui.a.innerHTML=md(it.a,true);ui.b.textContent='';
+function finish(ui,it,redo){for(const e of [ui.d,ui.a,ui.b])e.dataset.k=it.k;ui.a.innerHTML=md(it.a,true);ui.b.textContent='';
   const add=(t,f)=>{const b=document.createElement('button');b.textContent=t;b.onclick=()=>f(b);ui.b.append(b)};
   const r=ratioOf(it.a),c=cardText(it.a);
   add(r?'複製卡片 HTML（mem 欄）':'複製 HTML',b=>copy('',ankiHtml(c),b));
@@ -384,24 +397,30 @@ function finish(ui,it,redo){ui.a.innerHTML=md(it.a,true);ui.b.textContent='';
   const more=w?[['更多例句',`「${w}」再給我 5 個多益情境的例句，附中文`],['多益怎麼考',`「${w}」在多益常怎麼考？給我常見搭配和容易錯的地方`],['出題考我',`用「${w}」出 3 題多益 Part 5 選擇題，先不要給答案`]]:[['說簡單一點','請用更簡單的方式再解釋一次'],['給我例句','針對剛剛的內容再給我 3 個例句，附中文']];
   for(const[t,p]of more)add(t,()=>run(p));ui.b.append(s)}
 let turns=[],ctl=null;
-function show(q,it){const ui=bubble(q);finish(ui,it,it.img?null:()=>run(q,null,true));turns.push({role:'user',parts:[{text:q||'（圖片）'}]},{role:'model',parts:[{text:it.a}]})}
+function show(q,it){const ui=bubble(q);finish(ui,it,it.img?null:()=>run(q,{force:true,k:it.k}));turns.push({role:'user',parts:[{text:q||'（圖片）'}]},{role:'model',parts:[{text:it.a}]})}
 const touch=matchMedia('(pointer:coarse)').matches;
-function fresh(){if(ctl)ctl.abort();turns=[];document.body.classList.remove('open');$('msgs').innerHTML='<div class="start" id="start"><h2>想問什麼英文？</h2><p>一次貼多個單字，一行一個，會逐張做卡。</p><div class="bar"></div></div>';
+function clear(){turns=[];$('msgs').textContent='';document.body.classList.remove('open')} // 看舊紀錄時，正在查的繼續查完並存檔
+function fresh(){batch=-1;if(ctl)ctl.abort();turns=[];document.body.classList.remove('open');$('msgs').innerHTML='<div class="start" id="start"><h2>想問什麼英文？</h2><p>一次貼多個單字，一行一個，會逐張做卡。</p><div class="bar"></div></div>';
   for(const q of ['negotiate','valley 峽谷','The meeting has been put off until Friday.','affect 和 effect 差在哪？']){const b=document.createElement('button');b.textContent=q;b.onclick=()=>send(q);$('start').lastElementChild.append(b)}
   if(!touch)$('in').focus()}
 
 /* ---------- 字典 ---------- */
-async function dict(w){try{
+async function page(w){try{
     const u='https://en.wiktionary.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&origin=*&titles='+encodeURIComponent(w);
     const j=await(await fetch(u,{signal:AbortSignal.timeout(2500)})).json();const t=j.query?.pages?.[0]?.extract||'';
     const m=t.match(/^== *English *==\s*$([\s\S]*?)(?=^== *[^=\n]+ *==\s*$|(?![\s\S]))/m);
-    return m?m[1].replace(/^=+ *(Translations|Anagrams|Descendants|References|Further reading) *=+\s*$[\s\S]*?(?=^=|(?![\s\S]))/gm,'').replace(/\n{2,}/g,'\n').trim().slice(0,7000):''}catch{return ''}}
+    return m?m[1].replace(/^=+ *(Translations|Anagrams|Descendants|References|Further reading) *=+\s*$[\s\S]*?(?=^=|(?![\s\S]))/gm,'').replace(/\n{2,}/g,'\n').trim():''}catch{return ''}}
+// 小寫查不到就試大寫開頭（Monday）；查到的是變化形（withdrew）就把原形也附上
+async function dict(w){const lo=w.toLowerCase(),up=lo[0].toUpperCase()+lo.slice(1);let t=await page(lo);if(!t)t=await page(up);
+  const b=t.length<1500&&t.match(/\b(?:past|participle|plural|singular[^\n]*|comparative[^\n]*|superlative[^\n]*|form|tense) of ([a-z][a-z-]+)/)?.[1];
+  if(b&&b!==lo){const o=await page(b);if(o)t='【'+w+'】\n'+t+'\n【原形 '+b+'】\n'+o}
+  return t.slice(0,7000)}
 
 /* ---------- Gemini ---------- */
 const day=()=>new Date().toLocaleDateString('en-CA',{timeZone:'America/Los_Angeles'}); // 額度以太平洋時間換日
 const usage=()=>{const u=getJ('used',{});return u.day===day()?u:{day:day(),n:0,out:[]}};
 function drawUsed(){$('used').textContent='今天已向 Gemini 查 '+usage().n+' 次。查過的單字再查不耗額度。'}
-const cool={};
+const cool={},slow={}; // cool：被限速，暫時不能用；slow：剛才太慢，排到後面
 async function models(key){const r=await fetch(API+'models?pageSize=1000',{headers:{'x-goog-api-key':key}});const j=await r.json().catch(()=>({}));
   if(!r.ok)throw Error(explain(r.status,j));
   const all=(j.models||[]).filter(m=>(m.supportedGenerationMethods||[]).includes('generateContent')).map(m=>m.name.replace('models/',''));
@@ -427,15 +446,15 @@ async function call(model,key,body,signal,onText){
   if(!txt||(why&&why!=='STOP')){const e=Error('回答不完整（'+(why||'沒有內容')+'），請再試一次。');e.status=503;throw e}
   return txt}
 // 品質優先：只用較好的模型，輕量模型要使用者自己按才用。
-// 一個模型 12 秒內沒開始回答，就同時問另一個同級的，誰先開口用誰
-const HEDGE=12000,IDLE=45000,isLite=x=>/lite/.test(x);
+// 一個模型 18 秒內沒開始回答，就同時問另一個同級的，誰先開口用誰
+const HEDGE=18000,IDLE=45000,isLite=x=>/lite/.test(x);
 const pool=(c,lite)=>{const g=c.filter(x=>!isLite(x));return lite||!g.length?c.filter(isLite):g};
 const strongLeft=()=>pool(getJ('models',{}).c||[]).some(x=>!isLite(x)&&!usage().out.includes(x));
 async function ask(contents,signal,onText,onStage,lite){const key=ls.getItem('key');let m=getJ('models',{});
   if(!m.c||Date.now()-m.t>7*864e5)try{m={c:await models(key)}}catch(e){if(!m.c)throw e}
   m={...m,c:pool(m.c,lite)};
   const free=x=>!usage().out.includes(x)&&(cool[x]||0)<=Date.now();
-  const left=m.c.filter(free);
+  const lag=x=>(slow[x]||0)>Date.now(),ready=m.c.filter(free),left=[...ready.filter(x=>!lag(x)),...ready.filter(lag)];
   if(!left.length){const t=m.c.filter(x=>!usage().out.includes(x)).map(x=>cool[x]);
     if(t.length)throw Error('問得太快了，免費版每分鐘有次數限制。請約 '+Math.max(1,Math.ceil((Math.min(...t)-Date.now())/1000))+' 秒後再試。');throw usedUp(lite)}
   return new Promise((ok,no)=>{const live=new Map();let win=null,last=null,timer,over=false;
@@ -446,19 +465,21 @@ async function ask(contents,signal,onText,onStage,lite){const key=ls.getItem('ke
       clearTimeout(timer);if(live.size<2)timer=setTimeout(()=>next(true),HEDGE);
       let idle;const beat=()=>{clearTimeout(idle);idle=setTimeout(()=>c.abort(),IDLE)};beat();
       const text=t=>{beat();if(over||!t||(win&&win!==model))return;
-        if(!win){win=model;clearTimeout(timer);for(const[n,o]of live)if(n!==model){cool[n]=Date.now()+6e5;o.abort()}}onText(t)};
+        if(!win){win=model;clearTimeout(timer);for(const[n,o]of live)if(n!==model){slow[n]=Date.now()+6e5;o.abort()}}onText(t)};
       const body={system_instruction:{parts:[{text:RULES}]},contents,generationConfig:{thinkingConfig:{thinkingLevel:isLite(model)?'high':'medium'}}};
       call(model,key,body,c.signal,text).catch(e=>{if(e.status!==400||!/think/i.test(e.raw||''))throw e;delete body.generationConfig;return call(model,key,body,c.signal,text)})
       .then(t=>{const u=usage();u.n++;setJ('used',u);drawUsed();end(ok,{t,model})},e=>{live.delete(model);if(over||(win&&win!==model))return;
-        if(c.signal.aborted){e=Error('Google 太久沒有回應，請再試一次。');e.status=504;cool[model]=Date.now()+6e5}
-        else if(!e.status)return end(no,e);
+        if(c.signal.aborted){e=Error('Google 太久沒有回應，請再試一次。');e.status=504;slow[model]=Date.now()+6e5}
+        else if(!e.status)return end(no,e instanceof TypeError?e:Error('Google 的回應讀不懂，請再試一次。'));
         last=e;if(win===model){win=null;onText('')}
         if(e.status===429){if(/PerDay/i.test(e.raw)){const u=usage();u.out.push(model);setJ('used',u)}else cool[model]=Date.now()+6e4}
         else if(e.status!==404&&e.status<500)return end(no,e);
         if(live.size)return;if(left.length)next(false);else end(no,last.status===429&&m.c.every(x=>usage().out.includes(x))?usedUp(lite):last)})
       .finally(()=>clearTimeout(idle))};
     next(false)})}
-function usedUp(lite){const e=Error((lite?'今天的免費額度全部用完了':'今天較好的模型額度用完了')+'，台灣時間下午 3 點（夏令時間）或 4 點後會恢復。查過的單字仍可查看。');e.offer=!lite;return e}
+const hourIn=z=>+new Intl.DateTimeFormat('en',{hour:'2-digit',hourCycle:'h23',timeZone:z}).format(new Date());
+const resetHour=()=>(hourIn('Asia/Taipei')-hourIn('America/Los_Angeles')+24)%24; // 太平洋時間午夜換日
+function usedUp(lite){const e=Error((lite?'今天的免費額度全部用完了':'今天較好的模型額度用完了')+'，台灣時間下午 '+(resetHour()-12)+' 點後會恢復。查過的單字仍可查看。');e.offer=!lite;return e}
 
 /* ---------- 送出 ---------- */
 let pic=null;
@@ -480,48 +501,60 @@ function fixSpelling(t){const w=(t.match(/^## +([A-Za-z]+)\s*$/m)||[])[1]?.toLow
     const sub=(a,b)=>{let i=0;for(const x of b)if(x===a[i])i++;return i===a.length};
     const truth=more.length&&less.length||!more.length&&!less.length||!(sub(c,w)||sub(w,c))?'只是拼字相似':'比 '+w+(more.length?' 多了 ':' 少了 ')+(more.length?more:less).join('、');
     return head+line.replace(/[^，。；、（）]*?(多|少)了?(?:一|兩)?個? ?([a-z](?: ?[和、] ?(?:一個 ?)?[a-z])*)(?![A-Za-z])[^，。；（）]*/g,(cl,d,ls)=>{
-      const said=ls.replace(/[^a-z]/g,'').split('').sort().join();let m=more,l=less;if(new RegExp('\\b'+w+'\\b').test(cl.slice(0,cl.search(/多|少/)))){m=less;l=more}
+      const said=ls.replace(/[^a-z]/g,'').split('').sort().join();let m=more,l=less;if(new RegExp('(^|[^比較] ?)\\b'+w+'\\b').test(cl.slice(0,cl.search(/多|少/)))&&!/[比較] ?[a-z]+ ?$/.test(cl.slice(0,cl.search(/多|少/)))){m=less;l=more}
       const ok=d==='多'?said===m.join()&&!l.length:said===l.join()&&!m.length;return ok?cl:truth})
     .replace(/[^，。；（）]*差在 ?([a-z]) ?[和跟與] ?([a-z])(?![A-Za-z])[^，。；（）]*/g,(cl,a,b)=>[...more,...less].sort().join()===[a,b].sort().join()?cl:truth)}))}
-async function run(q,img,force,lite){
-  if(ctl)return false;
+// 重做後比例仍不是 100 時，按比例調整成 100
+function fixRatio(t){const r=ratioOf(t);if(!r)return t;const n=r.map(x=>+x[1]),sum=n.reduce((a,b)=>a+b,0);if(sum===100||!sum)return t;
+  const v=n.map(x=>Math.round(x*100/sum));v[v.indexOf(Math.max(...v))]+=100-v.reduce((a,b)=>a+b,0);
+  return t.replace(/^\s*`?RATIO\|.+$/m,'RATIO|'+r.map((x,i)=>x[0]+'='+v[i]).join('|'))}
+const isPhrase=q=>/^[A-Za-z][A-Za-z'’-]*( [A-Za-z][A-Za-z'’-]*){1,3}$/.test(q);
+// iPhone 切到別的 App 時連線會斷，回來後自動重問一次
+let hid=false;const seen=()=>new Promise(ok=>{if(!document.hidden)return ok();const f=()=>{if(!document.hidden){document.removeEventListener('visibilitychange',f);ok()}};document.addEventListener('visibilitychange',f)});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)hid=true});
+async function askSafe(...a){hid=document.hidden;try{return await ask(...a)}catch(e){if(!(e instanceof TypeError)||!hid||a[1].aborted)throw e;await seen();a[2]('');a[3]('連線中斷，自動重問');return ask(...a)}}
+async function run(q,o={}){const{img,force,lite,alone}=o;
+  if(ctl){toast('上一題還在回答，等它完成或按「停止」');return false}
   if(!ls.getItem('key')){openSet();return false}
-  const n=norm(q),solo=!img&&isWord(n),k=solo?'w:'+n.toLowerCase():'q:'+Date.now();
-  if(solo&&!force){const hit=items.find(x=>x.k===k);if(hit&&!(isLite(hit.m||'')&&strongLeft())){show(n,hit);return true}}
+  const n=norm(q),word=!img&&isWord(n),phrase=!img&&isPhrase(n)&&!/[?!？！]\s*$/.test(q),solo=word||alone,wk='w:'+n.toLowerCase(),T=turns;
+  if((word||phrase)&&!force){const hit=items.find(x=>x.k===wk);if(hit&&!(isLite(hit.m||'')&&strongLeft())){show(n,hit);return true}}
   const ui=bubble(q,img),my=ctl=new AbortController(),t0=Date.now();let stage='查字典',got=false;
   const tick=()=>{if(!got)ui.a.textContent=stage+'… '+Math.round((Date.now()-t0)/1000)+' 秒'},clock=setInterval(tick,500);tick();$('go').textContent='停止';
   try{
     // 「單字」或「單字＋中文答案」才查字典
     const lead=img?null:n.match(/^([A-Za-z][A-Za-z'’-]*)(?=$|\s*[,/:：=]|\s*[\u4e00-\u9fff])/);
-    const d=lead?await dict(lead[1].toLowerCase()):'';
+    const d=phrase?await dict(n):lead?await dict(lead[1]):'';
     const parts=[];if(img){const[,mt,b]=img.match(/^data:(.*?);base64,(.*)$/);parts.push({inline_data:{mime_type:mt,data:b}})}
     const user={role:'user',parts:[...parts,{text:q||'請看圖片內容並依規則回答。'}]};
     const sent={role:'user',parts:[...user.parts]};if(d)sent.parts.push({text:'【字典資料，Wiktionary】\n'+d});
-    const past=[...(solo?[]:turns.slice(-12)),sent],put=x=>{got=!!x;if(x)ui.a.innerHTML=md(x);else tick()},x2=x=>{stage=x;tick()};
-    let{t,model}=await ask(past,my.signal,put,x2,lite);const bad=solo?flaws(t):'';
-    if(bad){got=false;stage='卡片不完整，自動重做一次';tick();try{const n=await ask([...past,{role:'model',parts:[{text:t}]},{role:'user',parts:[{text:'這張卡不合格，問題：'+bad+'。請依規則重新輸出完整的一張卡，不要解釋。'}]}],my.signal,put,()=>{},lite);if(flaws(n.t).length<=bad.length)({t,model}=n)}catch(e){if(my.signal.aborted)throw e}}
+    const past=[...(solo?[]:T.slice(-12)),sent],put=x=>{got=!!x;if(x)ui.a.innerHTML=md(x);else tick()},x2=x=>{stage=x;tick()};
+    let{t,model}=await askSafe(past,my.signal,put,x2,lite);const card=x=>/Anki 按鈕/.test(x)||!!ratioOf(x),bad=word||card(t)?flaws(t):'';
+    if(bad){got=false;stage='卡片不完整，自動重做一次';tick();try{const n=await askSafe([...past,{role:'model',parts:[{text:t}]},{role:'user',parts:[{text:'這張卡不合格，問題：'+bad+'。請依規則重新輸出完整的一張卡，不要解釋。'}]}],my.signal,put,()=>{},lite);if(flaws(n.t).length<=bad.length)({t,model}=n)}catch(e){if(my.signal.aborted)throw e}}
 
-    clearInterval(clock);const it={k,q:solo?n:q,a:fixSpelling(t.trim()),m:model,s:Math.round((Date.now()-t0)/1000),d:!!d,img:!!img,t:Date.now()};
-    finish(ui,it,()=>run(q,img,true));turns.push(user,{role:'model',parts:[{text:it.a}]});await keep(it);return true;
+    clearInterval(clock);const k=word||phrase&&card(t)?wk:o.k||'q:'+Date.now(),old=items.find(x=>x.k===k);
+    const it={k,q:k===wk?n:q,a:fixRatio(fixSpelling(t.trim())),m:model,s:Math.round((Date.now()-t0)/1000),d:!!d,img:!!img,t:Date.now()};
+    if(old)unshow(k,old.a,T,[ui.d,ui.a,ui.b]);finish(ui,it,()=>run(q,{img,force:true,k}));T.push(user,{role:'model',parts:[{text:it.a}]});await keep(it);return true;
   }catch(e){clearInterval(clock);const m=my.signal.aborted?'已停止。':e instanceof TypeError?'連不上網路，請檢查連線後再試。':e.message;
-    ui.a.innerHTML='<p class="err">'+esc(m)+'</p>';ui.b.textContent='';const b=document.createElement('button');b.textContent='再試一次';b.onclick=()=>{ui.d.remove();ui.a.remove();ui.b.remove();run(q,img,force,lite)};ui.b.append(b);
-    if(e.offer){const l=b.cloneNode();l.textContent='先用輕量模型查（品質較差）';l.onclick=()=>{ui.d.remove();ui.a.remove();ui.b.remove();run(q,img,force,true)};ui.b.append(l)}return false}
+    ui.a.innerHTML='<p class="err">'+esc(m)+'</p>';ui.b.textContent='';const b=document.createElement('button');b.textContent='再試一次';b.onclick=()=>{ui.d.remove();ui.a.remove();ui.b.remove();run(q,o)};ui.b.append(b);
+    if(e.offer){const l=b.cloneNode();l.textContent='先用輕量模型查（品質較差）';l.onclick=()=>{ui.d.remove();ui.a.remove();ui.b.remove();run(q,{...o,lite:true})};ui.b.append(l)}return false}
   finally{clearInterval(clock);if(ctl===my){ctl=null;$('go').textContent='送出'}}}
 $('ask').onsubmit=e=>{e.preventDefault();if(ctl){batch=0;ctl.abort();return}
   const q=$('in').value.trim();if(!q&&!pic)return;if(!ls.getItem('key')){openSet();return}
   const p=pic;setPic(null);$('in').value='';size();if(touch)$('in').blur();send(q,p)};
 async function send(q,img){const l=q.split('\n').map(norm).filter(Boolean);
-  if(!img&&l.length>1&&l.every(isWord)){const id=batch=Date.now();for(const[i,w]of l.entries()){if(batch!==id)return;if(!await run(w)){if(l.length>i+1){$('in').value=l.slice(i).join('\n');size()}return}}}
-  else await run(q,img)}
+  if(!img&&l.length>1&&l.every(x=>isWord(x)||isPhrase(x))){const id=batch=Date.now();
+    for(const[i,w]of l.entries()){const ok=await run(w,{alone:true});if(ok&&batch===id)continue;
+      const rest=l.slice(ok?i+1:i);if(batch!==-1&&rest.length){$('in').value=[...rest,$('in').value].filter(Boolean).join('\n');size()}return}}
+  else await run(q,{img})}
 let batch=0;
 const size=()=>{const t=$('in');t.style.height='48px';t.style.height=Math.min(200,t.scrollHeight+2)+'px'};
 $('in').oninput=size;
-$('in').onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing&&e.keyCode!==229){e.preventDefault();if(!ctl)$('ask').requestSubmit()}};
+$('in').onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing&&e.keyCode!==229){e.preventDefault();if(!ctl)$('ask').requestSubmit();else toast('上一題還在回答，等它完成或按「停止」')}};
 function setPic(d){pic=d;$('pic').hidden=!d;if(d)$('pic').firstElementChild.src=d}
 $('picX').onclick=()=>setPic(null);
 async function addImg(f){try{const u=URL.createObjectURL(f),i=new Image();i.src=u;await i.decode();const k=Math.min(1,1600/Math.max(i.width,i.height)),c=document.createElement('canvas');
   c.width=Math.round(i.width*k);c.height=Math.round(i.height*k);const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(i,0,0,c.width,c.height);URL.revokeObjectURL(u);setPic(c.toDataURL('image/jpeg',.88))}
-  catch{$('in').placeholder='這張圖片讀不出來，請換一張'}}
+  catch{toast('這張圖片讀不出來，請換一張')}}
 $('in').onpaste=e=>{const f=[...e.clipboardData.files].find(f=>f.type.startsWith('image/'));if(f){e.preventDefault();addImg(f)}};
 $('cam').onclick=()=>$('img').click();$('img').onchange=e=>{const f=e.target.files[0];e.target.value='';if(f)addImg(f)};
 const speakLine=e=>{const t=e.target.closest('.en');if(!t||String(getSelection()))return;say(t.textContent);t.classList.add('say');setTimeout(()=>t.classList.remove('say'),900)};
@@ -535,7 +568,9 @@ $('setBtn').onclick=openSet;
 // 金鑰存兩份（localStorage 和 IndexedDB），其中一份被清掉就用另一份補回；不會進備份檔
 const keyDb=(mode,fn)=>new Promise((ok,no)=>{const r=indexedDB.open('english-teacher-key',1);r.onupgradeneeded=()=>r.result.createObjectStore('k');r.onerror=()=>no(r.error);
   r.onsuccess=()=>{const t=r.result.transaction('k',mode),q=fn(t.objectStore('k'));t.oncomplete=()=>{r.result.close();ok(q.result)};t.onerror=()=>no(t.error)}});
-async function keepKey(k){let ok=false;try{ls.setItem('key',k);ok=ls.getItem('key')===k}catch{}
+async function keepKey(k){let ok=false;
+  if(ls.getItem('key')!==k){const u=usage();u.out=[];setJ('used',u);for(const x in cool)delete cool[x]} // 換金鑰，舊金鑰的額度紀錄作廢
+  try{ls.setItem('key',k);ok=ls.getItem('key')===k}catch{}
   try{await keyDb('readwrite',s=>s.put(k,'key'));ok=true}catch{}
   if(navigator.storage?.persist)navigator.storage.persist().catch(()=>{});return ok}
 async function saveKey(){const k=$('key').value.trim(),m=$('setMsg');if(!k){m.textContent='請先貼上金鑰。';return false}
@@ -555,13 +590,19 @@ $('close').onclick=async()=>{const k=$('key').value.trim();if(k&&k!==ls.getItem(
   delete $('close').dataset.warn;$('set').close()};
 async function start(){drawUsed();loadItems();fresh();
   if(!ls.getItem('key'))try{const k=await keyDb('readonly',s=>s.get('key'));if(k)ls.setItem('key',k)}catch{}
-  if(ls.getItem('key'))keepKey(ls.getItem('key'));else openSet()}
+  if(!ls.getItem('key'))openSet();else keyDb('readwrite',s=>s.put(ls.getItem('key'),'key')).catch(()=>{});
+  if(window.speechSynthesis)speechSynthesis.getVoices()}
+// 主畫面的 App 沒有重新整理鈕：回到畫面時檢查有沒有新版
+let ver;const tag=async()=>{try{const r=await fetch(location.pathname,{method:'HEAD',cache:'no-cache'});return r.ok?r.headers.get('etag')||r.headers.get('last-modified'):null}catch{return null}};
+if(location.protocol==='https:'||location.hostname==='localhost'){tag().then(v=>ver=v);
+  document.addEventListener('visibilitychange',async()=>{if(document.hidden)return;const v=await tag();if(!v)return;if(!ver){ver=v;return}if(v===ver)return;
+    if(!ctl&&!$('in').value&&!pic&&!$('set').open&&$('start'))location.reload();else toast('有新版，點這裡更新',()=>location.reload())})}
 $('exp').onclick=async()=>{const f=new File([JSON.stringify(items)],'英文老師備份.json',{type:'application/json'});
   if(touch&&navigator.canShare?.({files:[f]})){try{await navigator.share({files:[f]});return}catch(e){if(e.name==='AbortError')return}}
   const a=document.createElement('a');a.href=URL.createObjectURL(f);a.download='英文老師備份.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)};
 $('imp').onclick=()=>$('file').click();
 $('file').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;try{const a=JSON.parse(await f.text()).filter(x=>x&&typeof x.k==='string'&&typeof x.q==='string'&&typeof x.a==='string');
-  await store('readwrite',s=>{a.forEach(x=>s.put({k:x.k,q:x.q,a:x.a,m:String(x.m||''),d:!!x.d,img:!!x.img,t:+x.t||0}))});await loadItems();$('setMsg').textContent='已匯入 '+a.length+' 筆。'}catch{$('setMsg').textContent='這個檔案不是備份檔。'}};
+  await store('readwrite',s=>{a.filter(x=>!(items.find(y=>y.k===x.k)?.t>x.t)).forEach(x=>s.put({k:x.k,q:x.q,a:x.a,m:String(x.m||''),d:!!x.d,img:!!x.img,t:+x.t||0}))});await loadItems();$('setMsg').textContent='已匯入 '+a.length+' 筆。'}catch{$('setMsg').textContent='這個檔案不是備份檔。'}};
 if('serviceWorker'in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
 start();
 </script>
