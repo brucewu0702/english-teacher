@@ -60,6 +60,7 @@ header{display:none}
 .say{background:var(--soft);border-radius:4px}
 .start{padding-top:8vh}.start h2{font-size:24px;margin:0 0 6px}.start p{margin:0 0 14px;color:var(--mute)}
 .start .bar button{font-size:16px;padding:8px 14px}
+#key{-webkit-text-security:disc}
 #install{background:var(--soft);border-radius:10px;padding:10px 14px;margin-bottom:14px}
 #shade{display:none}
 @media(max-width:720px){
@@ -104,7 +105,7 @@ button,.bar button{min-height:42px}#list button{min-height:42px}
     <li>貼到下面，按「儲存並測試」。</li>
   </ol>
   <p class="small" style="margin:0">手機和電腦各貼一次，可用同一把。兩邊的紀錄不會自動同步，要搬就用備份。</p>
-  <input id="key" type="password" autocomplete="off" placeholder="貼上金鑰" aria-label="Gemini 金鑰">
+  <input id="key" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" data-1p-ignore data-lpignore="true" placeholder="貼上金鑰" aria-label="Gemini 金鑰">
   <div class="bar"><button class="main" id="save">儲存並測試</button><button id="exp">匯出備份</button><button id="imp">匯入備份</button><button id="close">關閉</button></div>
   <p id="setMsg" role="status"></p>
   <p class="small">不要在 Google 那邊開啟付費（billing），就不會被收費，額度用完只會暫停到隔天。金鑰只存在這台裝置，備份檔裡也沒有。免費版的提問內容 Google 會拿去改進產品，請不要貼公司機密或個資。</p>
@@ -352,20 +353,35 @@ $('fresh').onclick=fresh;$('find').oninput=drawList;
 
 /* ---------- 設定 ---------- */
 function openSet(){$('key').value=ls.getItem('key')||'';$('setMsg').textContent='';document.body.classList.remove('open');$('install').hidden=!(/iPhone|iPad/.test(navigator.userAgent)&&!navigator.standalone);$('set').showModal()}
-$('setBtn').onclick=openSet;$('close').onclick=()=>$('set').close();
-$('save').onclick=async()=>{const k=$('key').value.trim(),m=$('setMsg');if(!k){m.textContent='請先貼上金鑰。';return}
-  m.textContent='測試中…';$('save').disabled=true;
-  try{await models(k);ls.setItem('key',k);ls.removeItem('used');drawUsed();m.textContent='可以用了，關閉這個視窗就能開始問。'}
-  catch(e){m.textContent=e instanceof TypeError?'連不上 Google，請檢查網路。':e.message}finally{$('save').disabled=false}};
+$('setBtn').onclick=openSet;
+// 金鑰存兩份（localStorage 和 IndexedDB），其中一份被清掉就用另一份補回；不會進備份檔
+const keyDb=(mode,fn)=>new Promise((ok,no)=>{const r=indexedDB.open('english-teacher-key',1);r.onupgradeneeded=()=>r.result.createObjectStore('k');r.onerror=()=>no(r.error);
+  r.onsuccess=()=>{const t=r.result.transaction('k',mode),q=fn(t.objectStore('k'));t.oncomplete=()=>{r.result.close();ok(q.result)};t.onerror=()=>no(t.error)}});
+async function keepKey(k){let ok=false;try{ls.setItem('key',k);ok=ls.getItem('key')===k}catch{}
+  try{await keyDb('readwrite',s=>s.put(k,'key'));ok=true}catch{}
+  if(navigator.storage?.persist)navigator.storage.persist().catch(()=>{});return ok}
+async function saveKey(){const k=$('key').value.trim(),m=$('setMsg');if(!k){m.textContent='請先貼上金鑰。';return false}
+  m.textContent='測試中…';$('save').disabled=true;let note='可以用了，下次開啟不用再貼。關閉這個視窗就能開始問。';
+  try{await models(k)}catch(e){if(/^金鑰無效/.test(e.message)){m.textContent='Google 說這把金鑰無效，沒有儲存。請確認整串都有複製到。';return false}
+    note='金鑰已存好，但測試沒過：'+(e instanceof TypeError?'連不上 Google，請檢查網路。':e.message)}
+  finally{$('save').disabled=false}
+  if(!await keepKey(k)){m.textContent='這個瀏覽器不讓網頁存資料，所以每次都會忘記金鑰。請不要用無痕模式，並檢查是否設定了「關閉時清除網站資料」。';return false}
+  m.textContent=note;return true}
+$('save').onclick=saveKey;$('key').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();saveKey()}};
+$('key').onpaste=()=>setTimeout(saveKey);
+$('close').onclick=async()=>{const k=$('key').value.trim();if(k&&k!==ls.getItem('key')&&!$('close').dataset.warn){if(!await saveKey()){$('close').dataset.warn=1;return}}
+  delete $('close').dataset.warn;$('set').close()};
+async function start(){drawUsed();loadItems();fresh();
+  if(!ls.getItem('key'))try{const k=await keyDb('readonly',s=>s.get('key'));if(k)ls.setItem('key',k)}catch{}
+  if(ls.getItem('key'))keepKey(ls.getItem('key'));else openSet()}
 $('exp').onclick=async()=>{const f=new File([JSON.stringify(items)],'英文老師備份.json',{type:'application/json'});
   if(touch&&navigator.canShare?.({files:[f]})){try{await navigator.share({files:[f]});return}catch(e){if(e.name==='AbortError')return}}
   const a=document.createElement('a');a.href=URL.createObjectURL(f);a.download='英文老師備份.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)};
 $('imp').onclick=()=>$('file').click();
 $('file').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;try{const a=JSON.parse(await f.text()).filter(x=>x&&typeof x.k==='string'&&typeof x.q==='string'&&typeof x.a==='string');
   await store('readwrite',s=>{a.forEach(x=>s.put({k:x.k,q:x.q,a:x.a,m:String(x.m||''),d:!!x.d,img:!!x.img,t:+x.t||0}))});await loadItems();$('setMsg').textContent='已匯入 '+a.length+' 筆。'}catch{$('setMsg').textContent='這個檔案不是備份檔。'}};
-if(navigator.storage?.persist)navigator.storage.persist().catch(()=>{});
 if('serviceWorker'in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
-drawUsed();loadItems();fresh();if(!ls.getItem('key'))openSet();
+start();
 </script>
 </body>
 </html>
