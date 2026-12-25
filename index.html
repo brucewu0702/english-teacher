@@ -412,7 +412,7 @@ async function page(w){try{
     return m?m[1].replace(/^=+ *(Translations|Anagrams|Descendants|References|Further reading) *=+\s*$[\s\S]*?(?=^=|(?![\s\S]))/gm,'').replace(/\n{2,}/g,'\n').trim():''}catch{return ''}}
 // 小寫查不到就試大寫開頭（Monday）；查到的是變化形（withdrew）就把原形也附上
 async function dict(w){const lo=w.toLowerCase(),up=lo[0].toUpperCase()+lo.slice(1);let t=await page(lo);if(!t)t=await page(up);
-  const b=t.length<3500&&t.match(/^(?:\([^)\n]*\) ?)*[a-z][^\n.]{0,70}\b(?:past|participle|gerund|plural|indicative|comparative|superlative|form|tense|degree) of ([a-z][a-z-]+)/m)?.[1];
+  const b=t.length<3500&&t.match(/^(?:\([^)\n]*\) ?)*(?:[a-z][^\n.]{0,70}\b)?(?:past|participle|gerund|plural|indicative|comparative|superlative|form|tense|degree) of ([a-z][a-z-]+)/m)?.[1];
   if(b&&b!==lo){const o=await page(b);if(o)t='【'+w+'】\n'+t+'\n【原形 '+b+'】\n'+o}
   return t.slice(0,7000)}
 
