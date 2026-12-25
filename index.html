@@ -60,6 +60,7 @@ header{display:none}
 .say{background:var(--soft);border-radius:4px}
 .start{padding-top:8vh}.start h2{font-size:24px;margin:0 0 6px}.start p{margin:0 0 14px;color:var(--mute)}
 .start .bar button{font-size:16px;padding:8px 14px}
+#setMsg{white-space:pre-line}
 #key{-webkit-text-security:disc}
 #install{background:var(--soft);border-radius:10px;padding:10px 14px;margin-bottom:14px}
 #shade{display:none}
@@ -100,7 +101,7 @@ button,.bar button{min-height:42px}#list button{min-height:42px}
   <p id="install" hidden><b>iPhone 請先加到主畫面再貼金鑰：</b>用 Safari 開這個網址，按分享，選「加入主畫面」，再從主畫面的圖示打開。直接在 Safari 用，紀錄可能會被系統清掉。</p>
   <p style="margin:0">第一次使用要先拿一把 Google Gemini 免費金鑰，只做一次：</p>
   <ol>
-    <li>開啟 <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Google AI Studio 金鑰頁</a>，用 Google 帳號登入。</li>
+    <li>開啟 <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Google AI Studio 金鑰頁</a>，用<b>個人 Gmail</b> 登入（學校、公司帳號多半不能用免費版）。</li>
     <li>按 Create API key，複製那串金鑰。</li>
     <li>貼到下面，按「儲存並測試」。</li>
   </ol>
@@ -273,8 +274,10 @@ async function models(key){const r=await fetch(API+'models?pageSize=1000',{heade
   const all=(j.models||[]).filter(m=>(m.supportedGenerationMethods||[]).includes('generateContent')).map(m=>m.name.replace('models/',''));
   let c=PREFER.filter(m=>all.includes(m));if(!c.length)c=all.filter(m=>/^gemini-[\d.]+-flash(-lite)?$/.test(m)).reverse();
   if(!c.length)throw Error('這把金鑰目前沒有可用的免費模型。');setJ('models',{t:Date.now(),c});return c}
+const NOFREE='建立這把金鑰的 Google 帳號或專案不能用免費版（學校、公司帳號常見）。\n請改用個人 Gmail 登入 Google AI Studio 重新建一把，再到「設定」貼上。不要照 Google 的提示開啟付費。';
 function explain(s,j){const m=j?.error?.message||'';
   if(s===400&&/api key/i.test(m)||s===401)return '金鑰無效，請到「設定」重新貼上。';
+  if(s===403&&/free tier|denied access/i.test(m))return NOFREE;
   if(s===403)return '金鑰沒有權限，請到「設定」換一把新的。\n'+m;
   if(s===429)return '免費額度暫時用完了。';
   if(s>=500)return 'Google 伺服器忙線，請稍後再試。';return `Google 回應錯誤 ${s}：${m}`}
@@ -362,7 +365,11 @@ async function keepKey(k){let ok=false;try{ls.setItem('key',k);ok=ls.getItem('ke
   if(navigator.storage?.persist)navigator.storage.persist().catch(()=>{});return ok}
 async function saveKey(){const k=$('key').value.trim(),m=$('setMsg');if(!k){m.textContent='請先貼上金鑰。';return false}
   m.textContent='測試中…';$('save').disabled=true;let note='可以用了，下次開啟不用再貼。關閉這個視窗就能開始問。';
-  try{await models(k)}catch(e){if(/^金鑰無效/.test(e.message)){m.textContent='Google 說這把金鑰無效，沒有儲存。請確認整串都有複製到。';return false}
+  try{const c=await models(k);
+    // 列得出模型不代表能問，所以用額度最多的模型實際問一次
+    try{await call(c.at(-1),k,{contents:[{role:'user',parts:[{text:'Reply with OK'}]}]},AbortSignal.timeout(20000),()=>{})}catch(e){if(e.status===403||e.status===401||e.status===400)throw e}
+  }catch(e){if(e.message===NOFREE){m.textContent=NOFREE;return false}
+    if(/^金鑰無效/.test(e.message)){m.textContent='Google 說這把金鑰無效，沒有儲存。請確認整串都有複製到。';return false}
     note='金鑰已存好，但測試沒過：'+(e instanceof TypeError?'連不上 Google，請檢查網路。':e.message)}
   finally{$('save').disabled=false}
   if(!await keepKey(k)){m.textContent='這個瀏覽器不讓網頁存資料，所以每次都會忘記金鑰。請不要用無痕模式，並檢查是否設定了「關閉時清除網站資料」。';return false}
