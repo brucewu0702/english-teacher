@@ -149,6 +149,9 @@ const RULES=`你是使用者的英文老師。使用者是多益約 300 分的�
 例句要自然、短、只用基礎單字，一看就懂該意思；中文翻譯要像台灣人說的話，不要逐字翻。
 易混淆優先放多益真的會混的字：詞性變化（applicant／application）、形近字（session／section）、近義字的實際差別。每個都要說出差在哪裡，不能只給中文。
 發音有陷阱時（不發音的字母、重音位置、動名詞重音不同），在音標下一行說明。有常犯的文法錯誤時，加「## 文法提醒」並給正確與錯誤的例子。
+說到拼字差異時，先把兩個字逐字母拆開比對再寫（blossom 和 bosom：少了 l 和一個 s，不是只少 l）；沒把握就只寫「只是拼字相似」。
+多益比例要分得夠細：名詞和動詞、字面和比喻的意思分開列，不要併成一項；項目對應重點用法裡的主要意思，通常 2 到 5 項。
+美式音標的長母音要標 ː，例如 /ɑː/、/iː/、/ɔː/、/uː/。
 字源要能幫助記憶，並帶一個同字根的常見字。
 多益少考的字要直說「多益很少考，認得就好」。
 輸出前自己檢查一遍：意思是否正確、例句是否真的用到該意思、三態和音標是否正確、比例是否加起來 100、有沒有簡體字或大陸用語。只輸出最後結果，不要輸出檢查過程。
@@ -304,7 +307,7 @@ const db=new Promise((ok,no)=>{const r=indexedDB.open('english-teacher',1);
   r.onupgradeneeded=()=>r.result.createObjectStore('h',{keyPath:'k'});r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)});
 async function store(mode,fn){const d=await db;return new Promise((ok,no)=>{const t=d.transaction('h',mode),r=fn(t.objectStore('h'));t.oncomplete=()=>ok(r&&r.result);t.onerror=()=>no(t.error)})}
 let items=[];
-async function loadItems(){try{items=(await store('readonly',s=>s.getAll())).sort((a,b)=>b.t-a.t)}catch{items=[]}drawList()}
+async function loadItems(){try{items=(await store('readonly',s=>s.getAll())).sort((a,b)=>b.t-a.t).map(x=>({...x,a:fixSpelling(x.a)}))}catch{items=[]}drawList()}
 async function keep(it){try{await store('readwrite',s=>s.put(it))}catch(e){console.warn('save failed',e)}
   items=[it,...items.filter(x=>x.k!==it.k)];drawList()}
 function drawList(){const f=$('find').value.trim().toLowerCase();const box=$('list');box.textContent='';
@@ -444,6 +447,17 @@ function flaws(t){const f=[],r=ratioOf(t),sec=n=>(t.match(new RegExp('^## '+n+'[
   if(!r||r.reduce((a,x)=>a+ +x[1],0)!==100)f.push('RATIO 行（總和要剛好 100）');if(!sec('最佳中文').trim())f.push('最佳中文');
   if(/[们这说对时发现实应该过还进问题动词]/.test(t))f.push('全部改用繁體中文');
   return f.join('、')}
+// 易混淆裡「多／少一個字母」「差在 a 和 b」由程式逐字母核對，寫錯就改成正確的說法
+function fixSpelling(t){const w=(t.match(/^## +([A-Za-z]+)\s*$/m)||[])[1]?.toLowerCase();if(!w)return t;
+  const minus=(a,b)=>{const r=[...a];for(const c of b){const i=r.indexOf(c);if(i>=0)r.splice(i,1)}return r.sort()};
+  return t.replace(/(^## 易混淆[^\n]*\n)([\s\S]*?)(?=^## |(?![\s\S]))/m,(_,h,body)=>h+body.replace(/^(### +([A-Za-z]+)[^\n]*\n+)([^\n]+)/gm,(all,head,c,line)=>{
+    c=c.toLowerCase();const more=minus(c,w),less=minus(w,c);
+    const sub=(a,b)=>{let i=0;for(const x of b)if(x===a[i])i++;return i===a.length};
+    const truth=more.length&&less.length||!more.length&&!less.length||!(sub(c,w)||sub(w,c))?'只是拼字相似':'比 '+w+(more.length?' 多了 ':' 少了 ')+(more.length?more:less).join('、');
+    return head+line.replace(/[^，。；、（）]*?(多|少)了?(?:一|兩)?個? ?([a-z](?: ?[和、] ?(?:一個 ?)?[a-z])*)(?![A-Za-z])[^，。；（）]*/g,(cl,d,ls)=>{
+      const said=ls.replace(/[^a-z]/g,'').split('').sort().join();let m=more,l=less;if(new RegExp('\\b'+w+'\\b').test(cl.slice(0,cl.search(/多|少/)))){m=less;l=more}
+      const ok=d==='多'?said===m.join()&&!l.length:said===l.join()&&!m.length;return ok?cl:truth})
+    .replace(/[^，。；（）]*差在 ?([a-z]) ?[和跟與] ?([a-z])(?![A-Za-z])[^，。；（）]*/g,(cl,a,b)=>[...more,...less].sort().join()===[a,b].sort().join()?cl:truth)}))}
 async function run(q,img,force,lite){
   if(ctl)return false;
   if(!ls.getItem('key')){openSet();return false}
@@ -462,7 +476,7 @@ async function run(q,img,force,lite){
     let{t,model}=await ask(past,my.signal,put,x2,lite);const bad=solo?flaws(t):'';
     if(bad){got=false;stage='卡片不完整，自動重做一次';tick();try{const n=await ask([...past,{role:'model',parts:[{text:t}]},{role:'user',parts:[{text:'這張卡不合格，問題：'+bad+'。請依規則重新輸出完整的一張卡，不要解釋。'}]}],my.signal,put,()=>{},lite);if(flaws(n.t).length<=bad.length)({t,model}=n)}catch(e){if(my.signal.aborted)throw e}}
 
-    clearInterval(clock);const it={k,q:solo?n:q,a:t.trim(),m:model,s:Math.round((Date.now()-t0)/1000),d:!!d,img:!!img,t:Date.now()};
+    clearInterval(clock);const it={k,q:solo?n:q,a:fixSpelling(t.trim()),m:model,s:Math.round((Date.now()-t0)/1000),d:!!d,img:!!img,t:Date.now()};
     finish(ui,it,()=>run(q,img,true));turns.push(user,{role:'model',parts:[{text:it.a}]});await keep(it);return true;
   }catch(e){clearInterval(clock);const m=my.signal.aborted?'已停止。':e instanceof TypeError?'連不上網路，請檢查連線後再試。':e.message;
     ui.a.innerHTML='<p class="err">'+esc(m)+'</p>';ui.b.textContent='';const b=document.createElement('button');b.textContent='再試一次';b.onclick=()=>{ui.d.remove();ui.a.remove();ui.b.remove();run(q,img,force,lite)};ui.b.append(b);
