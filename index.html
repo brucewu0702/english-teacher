@@ -118,7 +118,7 @@ button,.bar button{min-height:42px}#list button{min-height:42px}
 'use strict';
 const API='https://generativelanguage.googleapis.com/v1beta/';
 // 依序嘗試；前面的品質較好但每天額度少，用完自動換下一個
-const PREFER=['gemini-4-hydrogen','gemini-helium','gemini-3.8-flash','gemini-3.6-flash','gemini-3.5-flash-lite'];
+const PREFER=['gemini-4-hydrogen','gemini-helium','gemini-3.8-flash','gemini-3.6-flash','gemini-3-flash-preview','gemini-3.5-flash-lite'];
 const RULES=`你是使用者的英文老師。使用者是多益約 300 分的初學者，正在準備多益。用繁體中文（台灣用語）回答，說人話、先講結論、不鋪陳。例句要簡單自然，優先用職場或多益情境，每句英文下一行附中文翻譯。不確定就明說，不要編造。
 
 格式限制（內容會貼進 Anki）：只用 ## 大標題、### 小標題和一般文字行。不要用項目符號、編號清單（1. 或 -）、表格、分隔線。編號一律用 ①②③ 並放在 ### 小標題裡。除非使用者要求，不要出測驗題。
@@ -425,13 +425,13 @@ async function models(key){const r=await fetch(API+'models?pageSize=1000',{heade
   if(!r.ok)throw Error(explain(r.status,j));
   const all=(j.models||[]).filter(m=>(m.supportedGenerationMethods||[]).includes('generateContent')).map(m=>m.name.replace('models/',''));
   let c=PREFER.filter(m=>all.includes(m));if(!c.length)c=all.filter(m=>/^gemini-[\d.]+-flash(-lite)?$/.test(m)).reverse();
-  if(!c.length)throw Error('這把金鑰目前沒有可用的免費模型。');setJ('models',{t:Date.now(),c});return c}
+  if(!c.length)throw Error('這把金鑰目前沒有可用的免費模型。');setJ('models',{t:Date.now(),v:2,c});return c}
 const NOFREE='建立這把金鑰的 Google 帳號或專案不能用免費版（學校、公司帳號常見）。\n請改用個人 Gmail 登入 Google AI Studio 重新建一把，再到「設定」貼上。不要照 Google 的提示開啟付費。';
 function explain(s,j){const m=j?.error?.message||'';
   if(s===400&&/api key/i.test(m)||s===401)return '金鑰無效，請到「設定」重新貼上。';
   if(s===403&&/free tier|denied access/i.test(m))return NOFREE;
   if(s===403)return '金鑰沒有權限，請到「設定」換一把新的。\n'+m;
-  if(s===429)return '問得太快，免費版每分鐘有次數限制，請一分鐘後再試。';
+  if(s===429)return '免費版次數限制，請稍後再試。';
   if(s>=500)return 'Google 伺服器忙線，請稍後再試。';return `Google 回應錯誤 ${s}：${m}`}
 async function call(model,key,body,signal,onText){
   const r=await fetch(API+`models/${model}:streamGenerateContent?alt=sse`,{method:'POST',signal,headers:{'x-goog-api-key':key,'content-type':'application/json'},body:JSON.stringify(body)});
@@ -446,17 +446,19 @@ async function call(model,key,body,signal,onText){
   if(!txt||(why&&why!=='STOP')){const e=Error('回答不完整（'+(why||'沒有內容')+'），請再試一次。');e.status=503;throw e}
   return txt}
 // 品質優先：只用較好的模型，輕量模型要使用者自己按才用。
-// 一個模型 18 秒內沒開始回答，就同時問另一個同級的，誰先開口用誰
-const HEDGE=18000,IDLE=45000,isLite=x=>/lite/.test(x);
+// 一個模型 30 秒內沒開始回答（太早換會白白多用一次額度），就同時問另一個同級的，誰先開口用誰
+const HEDGE=30000,IDLE=45000,isLite=x=>/lite/.test(x);
 const pool=(c,lite)=>{const g=c.filter(x=>!isLite(x));return lite||!g.length?c.filter(isLite):g};
 const strongLeft=()=>pool(getJ('models',{}).c||[]).some(x=>!isLite(x)&&!usage().out.includes(x));
 async function ask(contents,signal,onText,onStage,lite){const key=ls.getItem('key');let m=getJ('models',{});
-  if(!m.c||Date.now()-m.t>7*864e5)try{m={c:await models(key)}}catch(e){if(!m.c)throw e}
+  if(!m.c||m.v!==2||Date.now()-m.t>7*864e5)try{m={c:await models(key)}}catch(e){if(!m.c)throw e}
   m={...m,c:pool(m.c,lite)};
   const free=x=>!usage().out.includes(x)&&(cool[x]||0)<=Date.now();
   const lag=x=>(slow[x]||0)>Date.now(),ready=m.c.filter(free),left=[...ready.filter(x=>!lag(x)),...ready.filter(lag)];
-  if(!left.length){const t=m.c.filter(x=>!usage().out.includes(x)).map(x=>cool[x]);
-    if(t.length)throw Error('問得太快了，免費版每分鐘有次數限制。請約 '+Math.max(1,Math.ceil((Math.min(...t)-Date.now())/1000))+' 秒後再試。');throw usedUp(lite)}
+  // 還有模型沒用完當天額度、只是被限速：回報要等幾秒，由 askSafe 自動等
+  const wait=()=>{const t=m.c.filter(x=>!usage().out.includes(x)).map(x=>cool[x]||0);if(!t.length)return usedUp(lite);
+    const e=Error('Google 一直說次數太多，請過幾分鐘再試。'+(why429?'（'+why429+'）':''));e.wait=Math.max(1,Math.ceil((Math.min(...t)-Date.now())/1000));return e};
+  if(!left.length)throw wait();
   return new Promise((ok,no)=>{const live=new Map();let win=null,last=null,timer,over=false;
     const end=(f,v)=>{if(over)return;over=true;clearTimeout(timer);for(const c of live.values())c.abort();f(v)};
     signal.addEventListener('abort',()=>end(no,Error('已停止。')));
@@ -472,9 +474,9 @@ async function ask(contents,signal,onText,onStage,lite){const key=ls.getItem('ke
         if(c.signal.aborted){e=Error('Google 太久沒有回應，請再試一次。');e.status=504;slow[model]=Date.now()+6e5}
         else if(!e.status)return end(no,e instanceof TypeError?e:Error('Google 的回應讀不懂，請再試一次。'));
         last=e;if(win===model){win=null;onText('')}
-        if(e.status===429){if(/PerDay/i.test(e.raw)){const u=usage();u.out.push(model);setJ('used',u)}else cool[model]=Date.now()+6e4}
+        if(e.status===429){if(/PerDay/i.test(e.raw)){const u=usage();u.out.push(model);setJ('used',u)}else{const d=+(e.raw.match(/"retryDelay":\s*"([\d.]+)s/)||[])[1];cool[model]=Date.now()+Math.min(65,(d||30)+1)*1e3;why429=(e.raw.match(/"quotaId":\s*"([^"]+)/)||[])[1]||''}}
         else if(e.status!==404&&e.status<500)return end(no,e);
-        if(live.size)return;if(left.length)next(false);else end(no,last.status===429&&m.c.every(x=>usage().out.includes(x))?usedUp(lite):last)})
+        if(live.size)return;if(left.length)next(false);else{if(last.status>=500)last.wait=8;end(no,last.status===429?wait():last)}})
       .finally(()=>clearTimeout(idle))};
     next(false)})}
 const hourIn=z=>+new Intl.DateTimeFormat('en',{hour:'2-digit',hourCycle:'h23',timeZone:z}).format(new Date());
@@ -490,7 +492,7 @@ function flaws(t){const f=[],r=ratioOf(t),sec=n=>(t.match(new RegExp('^## '+n+'[
   if(!/Anki 按鈕/.test(t))f.push('Anki 按鈕那一行');if(!/^### \/[^\/\n]+\//m.test(t))f.push('音標行');
   const u=sec('重點用法').split(/^### /m).slice(1);if(!u.length||u.some(x=>!/^[^\n]*[①-⑩][^\n]*\n+[^\n]*[A-Za-z]{2}[^\n]*\n+[^\n]*[\u4e00-\u9fff]/.test(x)))f.push('重點用法（每個都要有編號、英文例句和中文翻譯）');
   if((sec('易混淆').match(/^### /gm)||[]).length<2)f.push('易混淆至少 2 個');
-  if(!r||r.reduce((a,x)=>a+ +x[1],0)!==100)f.push('RATIO 行（總和要剛好 100）');if(!sec('最佳中文').trim())f.push('最佳中文');
+  if(!r)f.push('RATIO 行（總和要剛好 100）');if(!sec('最佳中文').trim())f.push('最佳中文');
   if(/[们这说对时发现实应该过还进问题动词]/.test(t))f.push('全部改用繁體中文');
   return f.join('、')}
 // 易混淆裡「多／少一個字母」「差在 a 和 b」由程式逐字母核對，寫錯就改成正確的說法
@@ -510,9 +512,14 @@ function fixRatio(t){const r=ratioOf(t);if(!r)return t;const n=r.map(x=>+x[1]),s
   return t.replace(/^\s*`?RATIO\|.+$/m,'RATIO|'+r.map((x,i)=>x[0]+'='+v[i]).join('|'))}
 const isPhrase=q=>/^[A-Za-z][A-Za-z'’-]*( [A-Za-z][A-Za-z'’-]*){1,3}$/.test(q);
 // iPhone 切到別的 App 時連線會斷，回來後自動重問一次
-let hid=false;const seen=()=>new Promise(ok=>{if(!document.hidden)return ok();const f=()=>{if(!document.hidden){document.removeEventListener('visibilitychange',f);ok()}};document.addEventListener('visibilitychange',f)});
+let why429='';let hid=false;const seen=()=>new Promise(ok=>{if(!document.hidden)return ok();const f=()=>{if(!document.hidden){document.removeEventListener('visibilitychange',f);ok()}};document.addEventListener('visibilitychange',f)});
 document.addEventListener('visibilitychange',()=>{if(document.hidden)hid=true});
-async function askSafe(...a){hid=document.hidden;try{return await ask(...a)}catch(e){if(!(e instanceof TypeError)||!hid||a[1].aborted)throw e;await seen();a[2]('');a[3]('連線中斷，自動重問');return ask(...a)}}
+// 被限速或 Google 忙線時自己等、自己重問，不用使用者再按
+async function askSafe(...a){const[,signal,put,stage]=a;let tries=0,net=0;
+  for(;;){hid=document.hidden;try{return await ask(...a)}catch(e){if(signal.aborted)throw e;
+    if(e instanceof TypeError&&hid&&!net++){await seen();put('');stage('連線中斷，自動重問');continue}
+    if(!e.wait||++tries>4)throw e;put('');
+    const end=Date.now()+e.wait*1e3;while(Date.now()<end){if(signal.aborted)throw Error('已停止。');stage('Google 要求稍等，'+Math.ceil((end-Date.now())/1000)+' 秒後自動繼續');await new Promise(r=>setTimeout(r,400))}}}}
 async function run(q,o={}){const{img,force,lite,alone}=o;
   if(ctl){toast('上一題還在回答，等它完成或按「停止」');return false}
   if(!ls.getItem('key')){openSet();return false}
