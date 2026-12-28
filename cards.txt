@@ -26580,7 +26580,7 @@ hole|hoʊl|n. 名詞　複數 holes|洞
 %洞=100
 b洞
 
-tie|taɪ|v. 動詞／n. 名詞　三態 tie – tied – tied　複數 ties|綁、領帶、平手、關係
+tie|taɪ|v. 動詞／n. 名詞　三態 tie – tied – tied　現在分詞 tying　複數 ties|綁、領帶、平手、關係
 1領帶|He is wearing a blue tie.|他打著藍色領帶。
 2綁（動詞）|She is tying her shoes.|她正在綁鞋帶。
 3平手|The game ended in a tie.|比賽以平手收場。
@@ -27071,3 +27071,670 @@ comparison|kəmˈpærɪsn|n. 名詞　複數 comparisons|比較
 ~companion|同伴，拼字相似。
 %比較=100
 b比較
+
+characteristic|ˌkærəktəˈrɪstɪk|n. 名詞／adj. 形容詞　複數 characteristics|特徵、特有的
+1特徵|Good service is one of the characteristics of this hotel.|優質服務是這家飯店的特色之一。
+2characteristic of …特有的（形容詞）|This style is characteristic of the region.|這種風格是該地區特有的。
+~character|性格；角色。
+~feature|特色、功能。
+%特徵=85|特有的=15
+b特徵；特有的
+
+license|ˈlaɪsns|n. 名詞／v. 動詞　複數 licenses　三態 license – licensed – licensed|執照、授權
+1執照|May I see your driver's license?|我可以看你的駕照嗎？
+2licensed 有執照的|He is a licensed guide.|他是有執照的導遊。
+3軟體授權|We bought a license for the software.|我們購買了軟體授權。
+g 英式名詞拼作 licence。
+~permit|許可證。
+~certificate|證書。
+%執照=85|授權=15
+b執照；授權
+
+rely|rɪˈlaɪ|v. 動詞　三態 rely – relied – relied|依賴
+1rely on 依賴、信賴|Many people rely on the bus.|很多人依賴公車。
+2rely on 人 to 靠某人做…|We rely on her to check the numbers.|我們靠她核對數字。
+g 介系詞用 on。
+~reliable|可靠的，形容詞。
+~depend|依靠，用 depend on。
+%依賴=100
+b依賴；信賴（rely on）
+
+narrow|ˈnæroʊ|adj. 形容詞／v. 動詞　比較級 narrower – narrowest　三態 narrow – narrowed – narrowed|窄的、縮小
+1窄的|The street is very narrow.|這條街很窄。
+2narrow down 縮小（範圍）（動詞）|We narrowed the list down to three.|我們把名單縮小到三個。
+~wide|寬的，是反義字。
+~arrow|箭；箭頭，拼字相似。
+%窄的=75|縮小=25
+b窄的；縮小（範圍）
+
+succeed|səkˈsiːd|v. 動詞　三態 succeed – succeeded – succeeded|成功、接任
+1succeed in 成功做到|They succeeded in cutting costs.|他們成功降低了成本。
+2接任|Ms. Lee will succeed Mr. Chen as director.|李女士將接任陳先生的總監職位。
+g succeed in + V-ing，不接 to + 動詞。
+~success|名詞「成功」。
+~exceed|超過，字根相同。
+%成功=85|接任=15
+b成功；接任
+
+identity|aɪˈdentəti|n. 名詞　複數 identities|身分
+1身分|You need to prove your identity.|你需要證明身分。
+2brand identity 品牌形象|The new logo is part of our brand identity.|新標誌是我們品牌形象的一部分。
+~identify|動詞「辨識；找出」。
+~identification|身分證明（文件）。
+%身分=100
+b身分
+
+desk|desk|n. 名詞　複數 desks|書桌、櫃台
+1書桌|The report is on my desk.|報告在我桌上。
+2front desk（飯店）櫃台|Please call the front desk.|請打給櫃台。
+~disk|磁碟，拼字相似。
+~table|桌子（餐桌等）。
+%書桌=80|櫃台=20
+b書桌；櫃台（front desk）
+
+permit|pərˈmɪt|v. 動詞／n. 名詞　三態 permit – permitted – permitted　複數 permits|允許、許可證
+p 動詞重音在後 /pərˈmɪt/；名詞重音在前 /ˈpɜːrmɪt/。
+1允許（動詞）|Smoking is not permitted here.|這裡禁止吸菸。
+2許可證（名詞）|You need a parking permit.|你需要停車證。
+g permit 人 to + 動詞。
+~permission|名詞「許可」，不可數。
+~allow|允許，日常用語。
+%允許=60|許可證=40
+b允許；許可證
+
+seriously|ˈsɪriəsli|adv. 副詞|嚴重地、認真地
+1take seriously 認真看待|We take safety seriously.|我們非常重視安全。
+2嚴重地|No one was seriously hurt.|沒有人受重傷。
+~serious|嚴重的；認真的。
+~severely|嚴重地。
+%認真地=65|嚴重地=35
+b認真地；嚴重地
+
+wild|waɪld|adj. 形容詞／n. 名詞|野生的、狂野的
+1野生的|You can see wild animals in the park.|在公園裡可以看到野生動物。
+2in the wild 在野外|These birds live in the wild.|這些鳥生活在野外。
+3瘋狂的|That was a wild party.|那是一場瘋狂的派對。
+~wildlife|野生動植物（總稱）。
+~mild|溫和的，拼字相似。
+%野生的=70|狂野的=30
+b野生的；狂野的
+
+empty|ˈempti|adj. 形容詞／v. 動詞　三態 empty – emptied – emptied|空的、清空
+1空的|The shelves are empty.|架子是空的。
+2清空（動詞）|Please empty the trash.|請倒垃圾。
+~vacant|空著的（房間、職位）。
+~full|滿的，是反義字。
+%空的=85|清空=15
+b空的；清空
+
+commission|kəˈmɪʃn|n. 名詞／v. 動詞　複數 commissions　三態 commission – commissioned – commissioned|佣金、委員會、委託
+1佣金|She earns a commission on every sale.|她每筆銷售都能抽佣金。
+2委員會|The commission will study the plan.|委員會將研究這個計畫。
+3委託製作（動詞）|The city commissioned an artist to paint the wall.|市府委託藝術家畫這面牆。
+~mission|任務，拼字相似。
+~committee|委員會。
+%佣金=45|委員會=40|委託=15
+b佣金；委員會；委託
+
+unique|juˈniːk|adj. 形容詞|獨特的
+1獨特的|Each piece is unique.|每一件都是獨一無二的。
+2unique to …獨有的|This plant is unique to the island.|這種植物是這座島特有的。
+g 冠詞用 a：a unique idea。
+~special|特別的。
+~unite|團結，字根相同。
+%獨特的=100
+b獨特的
+
+association|əˌsoʊsiˈeɪʃn|n. 名詞　複數 associations|協會、關聯
+1協會|She is a member of the teachers' association.|她是教師協會的會員。
+2in association with 與…合作|The event was held in association with the city.|這場活動和市府合辦。
+~associate|（工作）夥伴；使有關聯。
+~organization|組織。
+%協會=75|關聯=25
+b協會；關聯
+
+instrument|ˈɪnstrəmənt|n. 名詞　複數 instruments|樂器、儀器
+1樂器|Do you play a musical instrument?|你會演奏樂器嗎？
+2儀器|These are medical instruments.|這些是醫療儀器。
+~instruction|說明、指示，拼字相似。
+~equipment|設備，不可數。
+%樂器=60|儀器=40
+b樂器；儀器
+
+investor|ɪnˈvestər|n. 名詞　複數 investors|投資人
+1投資人|The company is looking for investors.|公司正在尋找投資人。
+2foreign investor 外國投資人|Foreign investors are interested in the project.|外國投資人對這個案子有興趣。
+~invest|動詞「投資」。
+~investment|投資。
+%投資人=100
+b投資人
+
+practical|ˈpræktɪkl|adj. 形容詞|實用的、實際的
+1實用的|The bag is practical and cheap.|這個包包實用又便宜。
+2practical experience 實務經驗|The job gave me practical experience.|這份工作給了我實務經驗。
+~practice|練習；做法。
+~practically|副詞「幾乎；實際上」。
+%實用的=60|實際的=40
+b實用的；實際的
+
+tea|tiː|n. 名詞　複數 teas|茶
+1茶|Would you like some tea?|你要喝點茶嗎？
+2a cup of tea 一杯茶|I'd like a cup of green tea.|我想要一杯綠茶。
+~coffee|咖啡。
+~teapot|茶壺。
+%茶=100
+b茶
+
+lovely|ˈlʌvli|adj. 形容詞|美好的、漂亮的
+1美好的|We had a lovely evening.|我們度過了美好的夜晚。
+2漂亮的|What a lovely garden!|好漂亮的花園！
+g 字尾是 -ly，但是形容詞。
+~beloved|心愛的。
+~lively|活潑熱鬧的，拼字相似。
+%美好的=100
+b美好的；漂亮的
+
+soft|sɔːft|adj. 形容詞　比較級 softer – softest|柔軟的、柔和的
+1柔軟的|This pillow is very soft.|這個枕頭很軟。
+2柔和的|Soft music was playing.|當時播著輕柔的音樂。
+3soft drink 無酒精飲料、汽水|Soft drinks are free.|汽水免費。
+~hard|硬的，是反義字。
+~software|軟體。
+%柔軟的=65|柔和的=20|無酒精的=15
+b柔軟的；柔和的
+
+row|roʊ|n. 名詞／v. 動詞　複數 rows　三態 row – rowed – rowed|一排、划（船）
+1一排|Our seats are in the third row.|我們的座位在第三排。
+2in a row 連續|We won three games in a row.|我們連贏三場。
+3划船（動詞）|They are rowing a boat.|他們正在划船。
+~low|低的，發音相似。
+~line|線；排隊的隊伍。
+%一排=70|連續=15|划船=15
+b一排；划（船）
+
+youth|juːθ|n. 名詞　複數 youths|青少年時期、年輕人
+1年輕人|The center offers classes for local youth.|這個中心為當地青少年開課。
+2年輕時期|He lived abroad in his youth.|他年輕時住在國外。
+~young|年輕的，形容詞。
+~youth hostel|青年旅館。
+%年輕人=60|年輕時期=40
+b年輕人；青少年時期
+
+lock|lɑːk|v. 動詞／n. 名詞　三態 lock – locked – locked　複數 locks|鎖上、鎖
+1鎖上（動詞）|Don't forget to lock the door.|別忘了鎖門。
+2鎖（名詞）|The lock is broken.|鎖壞了。
+3lock out 被鎖在外面|I'm locked out of my room.|我被鎖在房門外。
+~luck|運氣，拼字相似。
+~unlock|打開鎖，是反義字。
+%鎖上=70|鎖=30
+b鎖上；鎖
+
+fuel|ˈfjuːəl|n. 名詞／v. 動詞　複數 fuels　三態 fuel – fueled – fueled|燃料、推動
+1燃料|Fuel prices are going up.|燃料價格正在上漲。
+2fuel-efficient 省油的|This car is fuel-efficient.|這輛車很省油。
+3推動、助長（動詞）|Low prices fueled demand.|低價帶動了需求。
+~full|滿的，拼字相似。
+~gasoline|汽油。
+%燃料=90|推動=10
+b燃料；推動
+
+expectation|ˌekspekˈteɪʃn|n. 名詞　複數 expectations|期望、預期
+1meet expectations 符合期望|The hotel did not meet our expectations.|這家飯店不如我們的期望。
+2exceed expectations 超出預期|Sales exceeded our expectations.|業績超出我們的預期。
+~expect|動詞「預期」。
+~exception|例外，拼字相似。
+%期望=100
+b期望；預期
+
+employment|ɪmˈplɔɪmənt|n. 名詞（不可數）|就業、雇用
+1就業、工作|She is looking for employment.|她正在找工作。
+2employment agency 職業介紹所|He found the job through an employment agency.|他透過職業介紹所找到工作。
+3full-time employment 全職工作|We offer full-time employment.|我們提供全職工作。
+~employ|動詞「雇用」。
+~unemployment|失業。
+%就業=100
+b就業；雇用
+
+celebrate|ˈselɪbreɪt|v. 動詞　三態 celebrate – celebrated – celebrated|慶祝
+1慶祝|We are celebrating our tenth anniversary.|我們正在慶祝十週年。
+2celebrated 著名的（形容詞）|She is a celebrated author.|她是著名作家。
+~celebration|名詞「慶祝（活動）」。
+~celebrity|名人，拼字相似。
+%慶祝=97|著名的=3
+b慶祝
+
+sexual|ˈsekʃuəl|adj. 形容詞|性的
+1sexual harassment 性騷擾|The company has a strict rule against sexual harassment.|公司嚴格禁止性騷擾。
+2性的、性別的|The law bans sexual discrimination at work.|法律禁止職場性別歧視。
+~sex|性別；性行為。
+~gender|性別。
+%性的=100
+b性的
+
+shoulder|ˈʃoʊldər|n. 名詞／v. 動詞　複數 shoulders　三態 shoulder – shouldered – shouldered|肩膀、承擔
+1肩膀|He is carrying a bag on his shoulder.|他肩上背著包包。
+2shoulder bag 肩背包|She bought a shoulder bag.|她買了一個肩背包。
+3承擔（動詞）|They shouldered the cost.|他們承擔了費用。
+~soldier|士兵，拼字相似。
+~should|應該，拼字相似。
+%肩膀=97|承擔=3
+b肩膀；承擔
+
+breath|breθ|n. 名詞　複數 breaths|呼吸、一口氣
+1take a deep breath 深呼吸|Take a deep breath and relax.|深呼吸，放鬆。
+2out of breath 喘不過氣|He was out of breath after the run.|他跑完步氣喘吁吁。
+~breathe|動詞「呼吸」，唸 /briːð/。
+~bread|麵包，拼字相似。
+%呼吸=100
+b呼吸；一口氣
+
+increasingly|ɪnˈkriːsɪŋli|adv. 副詞|越來越
+1越來越|Online classes are increasingly popular.|線上課程越來越受歡迎。
+2increasingly important 越來越重要|English is increasingly important at work.|英文在工作上越來越重要。
+g 後面直接接形容詞原級，不再加 more。
+~increase|增加。
+~more and more|越來越，口語。
+%越來越=100
+b越來越
+
+bottle|ˈbɑːtl|n. 名詞／v. 動詞　複數 bottles　三態 bottle – bottled – bottled|瓶子、一瓶
+1一瓶|I bought a bottle of water.|我買了一瓶水。
+2bottled water 瓶裝水|Bottled water is sold here.|這裡販售瓶裝水。
+~battle|戰役，拼字相似。
+~bottom|底部，拼字相似。
+%瓶子=100
+b瓶子；一瓶
+
+sheet|ʃiːt|n. 名詞　複數 sheets|一張（紙）、床單
+1一張|I need a sheet of paper.|我需要一張紙。
+2床單|The hotel changes the sheets every day.|飯店每天更換床單。
+3sign-up sheet 報名表|Write your name on the sign-up sheet.|請在報名表上寫下姓名。
+~seat|座位，發音相似。
+~sheep|綿羊，拼字相似。
+%一張（紙）=70|床單=30
+b一張（紙）；床單
+
+engine|ˈendʒɪn|n. 名詞　複數 engines|引擎
+1引擎|The engine is making a strange noise.|引擎發出奇怪的聲音。
+2search engine 搜尋引擎|Which search engine do you use?|你用哪個搜尋引擎？
+~engineer|工程師。
+~motor|馬達。
+%引擎=100
+b引擎
+
+cast|kæst|n. 名詞／v. 動詞　複數 casts　三態 cast – cast – cast|演員陣容、投（票）、石膏
+1演員陣容|The film has a great cast.|這部電影演員陣容堅強。
+2cast a vote 投票（動詞）|She cast her vote this morning.|她今天早上投了票。
+3石膏|His arm is in a cast.|他的手臂打了石膏。
+g 三態同形。
+~cost|費用；花費，拼字相似。
+~broadcast|播送。
+%演員陣容=45|投=35|石膏=20
+b演員陣容；投（票）；石膏
+
+notion|ˈnoʊʃn|n. 名詞　複數 notions|概念、想法
+1想法|I don't agree with the notion that price is everything.|我不同意「價格就是一切」的想法。
+2have no notion 完全不知道|I had no notion of the cost.|我完全不知道要花多少錢。
+~motion|動作，拼字相似。
+~idea|想法，日常用語。
+%想法=100
+b概念；想法
+
+conservative|kənˈsɜːrvətɪv|adj. 形容詞／n. 名詞　複數 conservatives|保守的
+1保守的|He wears conservative suits.|他穿保守的西裝。
+2conservative estimate 保守估計|That is a conservative estimate.|那是保守估計。
+~conserve|動詞「節約；保育」。
+~conservation|保育。
+%保守的=100
+b保守的
+
+journey|ˈdʒɜːrni|n. 名詞　複數 journeys|（長途）旅程
+1旅程|The journey takes six hours by train.|搭火車路程要六小時。
+2long journey 長途旅行|We were tired after the long journey.|長途旅行後我們很累。
+~journal|期刊，拼字相似。
+~trip|旅行（通常較短）。
+%旅程=100
+b旅程
+
+opposition|ˌɑːpəˈzɪʃn|n. 名詞|反對
+1opposition to 對…的反對|There is strong opposition to the plan.|這個計畫遭到強烈反對。
+2the opposition 對手、反對黨|The opposition played very well.|對手表現得很好。
+~oppose|動詞「反對」。
+~position|職位；位置，拼字相似。
+%反對=75|對手、反對黨=25
+b反對；對手；反對黨
+
+relief|rɪˈliːf|n. 名詞|鬆一口氣、緩解、救濟
+1鬆一口氣|What a relief!|真是鬆了一口氣！
+2緩解|This medicine gives quick relief from pain.|這種藥能快速止痛。
+3救濟|The group sent relief to the storm area.|這個團體送救濟物資到暴風雨災區。
+~relieve|動詞「緩解」。
+~belief|信念，拼字相似。
+%鬆一口氣=45|緩解=35|救濟=20
+b鬆一口氣；緩解；救濟
+
+debt|det|n. 名詞　複數 debts|債務
+p b 不發音。
+1債務|He paid off all his debts.|他還清了所有債務。
+2in debt 負債|The company is deeply in debt.|公司負債累累。
+~doubt|懷疑，b 也不發音。
+~loan|貸款。
+%債務=100
+b債務
+
+honor|ˈɑːnər|n. 名詞／v. 動詞　複數 honors　三態 honor – honored – honored|榮幸、表揚、向…致敬
+p h 不發音。
+1in honor of 為了向…致敬|We held a dinner in honor of Mr. Lee.|我們辦了晚宴向李先生致敬。
+2榮幸|It is an honor to be here.|很榮幸來到這裡。
+3表揚（動詞）|The company honored its best workers.|公司表揚了最優秀的員工。
+g 冠詞用 an：an honor。
+~honest|誠實的，h 也不發音。
+~award|獎；頒發。
+%榮幸=50|表揚、致敬=50
+b榮幸；表揚；向…致敬
+
+outcome|ˈaʊtkʌm|n. 名詞　複數 outcomes|結果
+1結果|We are happy with the outcome of the meeting.|我們對會議結果很滿意。
+2possible outcome 可能的結果|There are two possible outcomes.|有兩種可能的結果。
+~income|收入，拼字相似。
+~result|結果。
+%結果=100
+b結果
+
+blame|bleɪm|v. 動詞／n. 名詞　三態 blame – blamed – blamed|責怪、責任
+1blame for 因…責怪|Don't blame me for the delay.|別因為延誤怪我。
+2be to blame 該負責、是起因|Bad weather is to blame for the delay.|延誤是壞天氣造成的。
+3take the blame 承擔責任（名詞）|He took the blame for the mistake.|他承擔了這個錯誤的責任。
+~flame|火焰，拼字相似。
+~fault|過錯。
+%責怪=80|責任=20
+b責怪；（過錯的）責任
+
+explanation|ˌekspləˈneɪʃn|n. 名詞　複數 explanations|解釋
+1解釋|Thank you for the clear explanation.|謝謝你清楚的解釋。
+2explanation for 對…的解釋|There was no explanation for the change.|沒有說明為何更改。
+~explain|動詞「解釋」，注意名詞少一個 i。
+~expiration|到期，拼字相似。
+%解釋=100
+b解釋；說明
+
+arise|əˈraɪz|v. 動詞　三態 arise – arose – arisen|（問題）產生
+1（問題、機會）產生|Call me if any problems arise.|如果出現任何問題，請打電話給我。
+2arise from 由…引起|The mistake arose from poor planning.|這個錯誤源於規劃不佳。
+g 沒有被動，後面不接受詞。
+~rise|上升。
+~arouse|引起，要接受詞，拼字相似。
+%產生=100
+b（問題、機會）產生；出現
+
+musical|ˈmjuːzɪkl|adj. 形容詞／n. 名詞　複數 musicals|音樂的、音樂劇
+1音樂的|She has musical talent.|她有音樂天分。
+2音樂劇（名詞）|We saw a musical last night.|我們昨晚看了一場音樂劇。
+~music|名詞「音樂」。
+~musician|音樂家。
+%音樂的=65|音樂劇=35
+b音樂的；音樂劇
+
+recover|rɪˈkʌvər|v. 動詞　三態 recover – recovered – recovered|康復、恢復、找回
+1recover from 從…康復|She is recovering from a cold.|她感冒正在好轉。
+2恢復|Sales have started to recover.|業績已開始回升。
+3找回|I recovered the lost file.|我找回了遺失的檔案。
+~recovery|名詞「康復；恢復」。
+~discover|發現，拼字相似。
+%康復=50|恢復=35|找回=15
+b康復；恢復；找回
+
+dad|dæd|n. 名詞　複數 dads|爸爸
+1爸爸|My dad works at a hospital.|我爸爸在醫院上班。
+2（稱呼）爸|Dad, can you help me?|爸，你能幫我嗎？
+g 當稱呼時大寫：Dad。
+~father|父親，較正式。
+~dead|死的，拼字相似。
+%爸爸=100
+b爸爸
+
+declare|dɪˈkler|v. 動詞　三態 declare – declared – declared|宣布、申報
+1申報（海關）|Do you have anything to declare?|您有東西要申報嗎？
+2宣布|The city declared Friday a holiday.|市府宣布星期五放假。
+~declaration|名詞「宣言；申報」。
+~announce|宣布。
+%宣布=65|申報=35
+b宣布；申報
+
+retire|rɪˈtaɪər|v. 動詞　三態 retire – retired – retired|退休
+1retire from 從…退休|He retired from the bank last year.|他去年從銀行退休。
+2retired 已退休的|She is a retired teacher.|她是退休教師。
+~retirement|名詞「退休」。
+~tire|輪胎；使疲倦，拼字相似。
+%退休=100
+b退休
+
+tiny|ˈtaɪni|adj. 形容詞　比較級 tinier – tiniest|極小的
+1極小的|The office is tiny.|這間辦公室很小。
+2tiny amount 極少量|Add a tiny amount of salt.|加極少量的鹽。
+~tidy|整齊的，拼字相似。
+~huge|巨大的，是反義字。
+%極小的=100
+b極小的
+
+careful|ˈkerfl|adj. 形容詞|小心的、仔細的
+1小心的|Be careful. The floor is wet.|小心，地板是濕的。
+2careful with 小心對待|Please be careful with the glasses.|請小心這些玻璃杯。
+~carefully|副詞「仔細地」。
+~careless|粗心的，是反義字。
+%小心的=75|仔細的=25
+b小心的；仔細的
+
+suitable|ˈsuːtəbl|adj. 形容詞|適合的
+1suitable for 適合…|This movie is suitable for children.|這部電影適合兒童。
+2找到合適的|We couldn't find a suitable place.|我們找不到合適的地點。
+~suit|動詞「適合」；西裝。
+~appropriate|適當的。
+%適合的=100
+b適合的
+
+native|ˈneɪtɪv|adj. 形容詞／n. 名詞　複數 natives|本地的、母語的
+1native speaker 母語人士|We need a native speaker of English.|我們需要英語母語人士。
+2native to 原產於|This plant is native to Taiwan.|這種植物原產於台灣。
+3本地人（名詞）|She is a native of New York.|她是土生土長的紐約人。
+~nation|國家，拼字相似。
+~foreign|外國的。
+%母語的=45|本地的=45|本地人=10
+b本地的；母語的；本地人
+
+fruit|fruːt|n. 名詞　複數 fruits|水果
+1水果|Fresh fruit is good for you.|新鮮水果對你有益。
+2fruit juice 果汁|I'd like a glass of fruit juice.|我想要一杯果汁。
+g 泛指水果時不可數；講種類時可加 s。
+~vegetable|蔬菜。
+~fruitful|成果豐碩的。
+%水果=97|成果=3
+b水果
+
+analyze|ˈænəlaɪz|v. 動詞　三態 analyze – analyzed – analyzed|分析
+1分析|We analyzed the sales data.|我們分析了銷售數據。
+2analyze the results 分析結果|She is analyzing the survey results.|她正在分析問卷結果。
+g 英式拼法是 analyse。
+~analysis|名詞「分析」。
+~analyst|分析師。
+%分析=100
+b分析
+
+witness|ˈwɪtnəs|n. 名詞／v. 動詞　複數 witnesses　三態 witness – witnessed – witnessed|目擊者、目睹
+1目擊者|There were no witnesses to the accident.|這起事故沒有目擊者。
+2目睹（動詞）|She witnessed the accident.|她目睹了事故。
+~fitness|健身，拼字相似。
+~evidence|證據。
+%目擊者=65|目睹=35
+b目擊者；證人；目睹
+
+mail|meɪl|n. 名詞（不可數）／v. 動詞　三態 mail – mailed – mailed|郵件、郵寄
+1郵件|Is there any mail for me?|有我的郵件嗎？
+2by mail 用郵寄|We will send it by mail.|我們會用郵寄寄出。
+3郵寄（動詞）|Please mail this letter.|請寄出這封信。
+~male|男性的，發音相同。
+~email|電子郵件。
+%郵件=70|郵寄=30
+b郵件；郵寄
+
+terrible|ˈterəbl|adj. 形容詞|糟糕的
+1糟糕的|The weather was terrible.|天氣糟透了。
+2terrible at 很不擅長|I am terrible at cooking.|我廚藝很差。
+~terribly|副詞「非常；糟糕地」。
+~terrific|很棒的，意思相反，拼字相似。
+%糟糕的=100
+b糟糕的；可怕的
+
+researcher|ˈriːsɜːrtʃər|n. 名詞　複數 researchers|研究人員
+p 也可唸 /rɪˈsɜːrtʃər/。
+1研究人員|Researchers studied 500 patients.|研究人員研究了五百位病人。
+2market researcher 市場研究員|She works as a market researcher.|她擔任市場研究員。
+~research|研究。
+~scientist|科學家。
+%研究人員=100
+b研究人員
+
+ordinary|ˈɔːrdneri|adj. 形容詞|普通的
+1普通的|It was just an ordinary day.|那只是普通的一天。
+2out of the ordinary 不尋常的|Nothing out of the ordinary happened.|沒有發生不尋常的事。
+~extraordinary|非凡的，是反義字。
+~order|訂單；順序，拼字相似。
+%普通的=100
+b普通的
+
+selection|sɪˈlekʃn|n. 名詞　複數 selections|（可供選擇的）種類、挑選
+1a wide selection of 種類齊全的|The store has a wide selection of shoes.|這家店的鞋子種類齊全。
+2挑選|The selection process takes two weeks.|甄選過程需要兩週。
+~select|動詞「挑選」。
+~election|選舉，拼字相似。
+%種類=60|挑選=40
+b（可供選擇的）種類；挑選
+
+anywhere|ˈeniwer|adv. 副詞|任何地方
+1任何地方（問句、否定句）|I can't find it anywhere.|我到處都找不到。
+2任何地方都（肯定句）|You can sit anywhere.|你坐哪裡都可以。
+~somewhere|某處。
+~everywhere|到處。
+%任何地方=100
+b任何地方
+
+mental|ˈmentl|adj. 形容詞|心理的、精神的
+1mental health 心理健康|Mental health is important.|心理健康很重要。
+2心裡的|I made a mental note to call her.|我在心裡提醒自己要打電話給她。
+~physical|身體的，是相對的字。
+~metal|金屬，拼字相似。
+%心理的=100
+b心理的；精神的
+
+participant|pɑːrˈtɪsɪpənt|n. 名詞　複數 participants|參加者
+1參加者|All participants will receive a gift.|所有參加者都會收到禮物。
+2workshop participant 工作坊學員|Workshop participants should arrive early.|工作坊學員請提早到。
+~participate|動詞「參加」。
+~attendee|出席者。
+%參加者=100
+b參加者
+
+vision|ˈvɪʒn|n. 名詞　複數 visions|視力、願景
+1視力|He has good vision.|他視力很好。
+2願景|The president shared her vision for the company.|總裁分享了她對公司的願景。
+~version|版本，拼字相似。
+~visual|視覺的。
+%願景=50|視力=50
+b視力；願景
+
+personality|ˌpɜːrsəˈnæləti|n. 名詞　複數 personalities|個性、名人
+1個性|She has a friendly personality.|她個性親切。
+2（電視、廣播）名人|He is a well-known TV personality.|他是知名的電視名人。
+~personal|個人的。
+~personnel|人事；全體員工，拼字相似。
+%個性=95|名人=5
+b個性；（電視）名人
+
+specifically|spəˈsɪfɪkli|adv. 副詞|特別地、具體地
+1特別地、專門|This chair is designed specifically for children.|這張椅子專為兒童設計。
+2具體地說|Specifically, we need two more people.|具體來說，我們還需要兩個人。
+~specific|特定的；具體的。
+~especially|尤其。
+%特別地=70|具體地=30
+b特別地；專門；具體地
+
+fat|fæt|adj. 形容詞／n. 名詞　比較級 fatter – fattest　複數 fats|胖的、脂肪
+1脂肪（名詞）|This milk has no fat.|這種牛奶不含脂肪。
+2low-fat 低脂的|I drink low-fat milk.|我喝低脂牛奶。
+3胖的|My cat is very fat.|我的貓很胖。
+g 直接說人 fat 很失禮，可用 overweight。
+~fit|健康的；合身，拼字相似。
+~thin|瘦的；薄的。
+%脂肪=55|胖的=45
+b胖的；脂肪
+
+entry|ˈentri|n. 名詞　複數 entries|參賽作品、進入、（一筆）記錄
+1參賽作品|All entries must be received by May 1.|所有參賽作品須在五月一日前送達。
+2進入|Entry to the museum is free.|博物館免費入場。
+3entry-level 初階的|This is an entry-level job.|這是初階職位。
+~entrance|入口。
+~enter|動詞「進入；參加」。
+%進入=45|參賽作品=35|記錄=10|初階=10
+b參賽作品；進入；（一筆）記錄
+
+fellow|ˈfeloʊ|adj. 形容詞／n. 名詞　複數 fellows|同伴的、傢伙
+1fellow + 名詞 同…的|I had lunch with my fellow workers.|我和同事一起吃午餐。
+2傢伙（較舊的說法，名詞）|He is a nice fellow.|他是個好人。
+~follow|跟隨，拼字相似。
+~yellow|黃色的，拼字相似。
+%同…的=65|傢伙=35
+b同伴的；傢伙
+
+chemical|ˈkemɪkl|n. 名詞／adj. 形容詞　複數 chemicals|化學物質、化學的
+1化學物質|Store the chemicals in a cool place.|請將化學品存放在陰涼處。
+2化學的|She works for a chemical company.|她在化學公司工作。
+~chemistry|化學。
+~chemist|化學家；（英式）藥師。
+%化學物質=60|化學的=40
+b化學物質；化學的
+
+capture|ˈkæptʃər|v. 動詞／n. 名詞　三態 capture – captured – captured|捕捉、拍下、捕獲
+1拍下、捕捉（畫面）|The photo captures the beauty of the lake.|這張照片捕捉了湖的美。
+2捕獲|The police captured the man.|警方抓到了那名男子。
+3capture attention 吸引注意|The ad captured people's attention.|這支廣告吸引了人們的注意。
+~captain|船長、隊長，拼字相似。
+~catch|抓住。
+%捕捉=65|捕獲=35
+b捕捉；拍下；捕獲
+
+tip|tɪp|n. 名詞／v. 動詞　複數 tips　三態 tip – tipped – tipped|小費、訣竅、尖端
+1訣竅|Here are some tips for saving money.|以下是一些省錢訣竅。
+2小費|We left a tip for the waiter.|我們留了小費給服務生。
+3給小費（動詞）|You don't have to tip here.|在這裡不必給小費。
+~trip|旅行，拼字相似。
+~top|頂端，拼字相似。
+%訣竅=50|小費=40|尖端=10
+b小費；訣竅；尖端
+
+discount|ˈdɪskaʊnt|n. 名詞／v. 動詞　複數 discounts　三態 discount – discounted – discounted|折扣
+1折扣|Members get a 10 percent discount.|會員享九折優惠。
+2discount on …的折扣|There is a discount on all shoes.|所有鞋子都有折扣。
+3discounted 打折的（動詞變化）|Tickets are sold at a discounted price.|票以折扣價販售。
+g 10 percent discount 是「打九折」，不是一折。
+~count|數，拼字相似。
+~account|帳戶，拼字相似。
+%折扣=100
+b折扣
+
+peak|piːk|n. 名詞／adj. 形容詞／v. 動詞　複數 peaks　三態 peak – peaked – peaked|高峰、山頂
+1peak season 旺季|Hotels are expensive in peak season.|旺季時飯店很貴。
+2高峰（名詞）|Sales reached a peak in December.|業績在十二月達到高峰。
+3山頂|The peak is covered with snow.|山頂被雪覆蓋。
+~peek|偷看，發音相同。
+~off-peak|離峰的，是相對的說法。
+%高峰=80|山頂=20
+b高峰；旺季的；山頂
+
+chairman|ˈtʃermən|n. 名詞　複數 chairmen|主席、董事長
+1董事長|He is the chairman of the company.|他是公司董事長。
+2主席|The chairman opened the meeting.|主席宣布會議開始。
+g 不分性別的說法是 chairperson 或 chair。
+~chairperson|主席，中性用語。
+~president|總裁。
+%董事長、主席=100
+b主席；董事長
