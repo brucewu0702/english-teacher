@@ -614,15 +614,18 @@ $('save').onclick=saveKey;$('key').onkeydown=e=>{if(e.key==='Enter'){e.preventDe
 $('key').onpaste=()=>setTimeout(saveKey);
 $('close').onclick=async()=>{const k=$('key').value.trim();if(k&&k!==ls.getItem('key')&&!$('close').dataset.warn){if(!await saveKey()){$('close').dataset.warn=1;return}}
   delete $('close').dataset.warn;$('set').close()};
-async function start(){drawUsed();loadItems();fresh();
+async function start(){drawUsed();fresh();loadItems().then(()=>{let k;try{k=sessionStorage.getItem('back');sessionStorage.removeItem('back')}catch{}
+    const it=k&&items.find(x=>x.k===k);if(it&&$('start')){clear();show(it.q,it)}});
   if(!ls.getItem('key'))try{const k=await keyDb('readonly',s=>s.get('key'));if(k)ls.setItem('key',k)}catch{}
   if(!ls.getItem('key'))openSet();else keyDb('readwrite',s=>s.put(ls.getItem('key'),'key')).catch(()=>{});
   if(window.speechSynthesis)speechSynthesis.getVoices()}
-// 主畫面的 App 沒有重新整理鈕：回到畫面時檢查有沒有新版
-let ver;const tag=async()=>{try{const r=await fetch(location.pathname,{method:'HEAD',cache:'no-cache'});return r.ok?r.headers.get('etag')||r.headers.get('last-modified'):null}catch{return null}};
-if(location.protocol==='https:'||location.hostname==='localhost'){tag().then(v=>ver=v);
-  document.addEventListener('visibilitychange',async()=>{if(document.hidden)return;const v=await tag();if(!v)return;if(!ver){ver=v;return}if(v===ver)return;
-    if(!ctl&&!$('in').value&&!pic&&!$('set').open&&$('start'))location.reload();else toast('有新版，點這裡更新',()=>location.reload())})}
+// 更新完全在背景處理，不跳提示：每次打開本來就會拿最新版；一直沒關的話，離開 10 分鐘以上或停在首頁時，回來會自動換新並回到原本那張卡
+const AWAY=600000,mine=Date.parse(document.lastModified);let leftAt=0;
+document.addEventListener('visibilitychange',async()=>{if(document.hidden){leftAt=Date.now();return}
+  const long=leftAt&&Date.now()-leftAt>AWAY,calm=()=>!ctl&&!$('in').value&&!pic&&!$('set').open&&($('start')||long);if(!calm())return;
+  try{const r=await fetch(location.pathname,{method:'HEAD',cache:'no-cache'}),v=Date.parse(r.headers.get('last-modified'));
+    if(!r.ok||!(v>mine+1000)||sessionStorage.getItem('tried')===String(v)||!calm()||document.activeElement===$('in')&&!$('start'))return;
+    sessionStorage.setItem('tried',v);const k=[...$('msgs').children].at(-1)?.dataset.k;if(k)sessionStorage.setItem('back',k);location.reload()}catch{}});
 $('exp').onclick=async()=>{const f=new File([JSON.stringify(items)],'英文老師備份.json',{type:'application/json'});
   if(touch&&navigator.canShare?.({files:[f]})){try{await navigator.share({files:[f]});return}catch(e){if(e.name==='AbortError')return}}
   const a=document.createElement('a');a.href=URL.createObjectURL(f);a.download='英文老師備份.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)};
