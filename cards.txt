@@ -34630,3 +34630,656 @@ strengthen|ˈstreŋθn|v. 動詞　三態 strengthen – strengthened – streng
 ~weaken|減弱，是反義字。
 %加強=90|升值=10
 b加強；（貨幣）升值
+
+whilst|waɪlst|conj. 連接詞|（英）當…時、雖然
+1當…時|Please wait here whilst I check.|我查詢時請在這裡稍候。
+2雖然、而|Whilst the price is high, the quality is good.|雖然價格高，但品質好。
+g 英式且較正式；美式一律用 while。
+~while|當…時；雖然，意思相同。
+~during|在…期間，後面接名詞。
+%當…時=50|雖然=50
+b當…時；雖然（英式的 while）
+
+constraint|kənˈstreɪnt|n. 名詞　複數 constraints|限制
+1限制|We have to work within budget constraints.|我們必須在預算限制內工作。
+2time constraint 時間限制|Because of time constraints, we'll skip this part.|因為時間有限，我們跳過這部分。
+~restriction|（規定上的）限制。
+~complaint|抱怨、客訴，拼字相似。
+%限制=100
+b限制
+
+fold|foʊld|v. 動詞／n. 名詞　三態 fold – folded – folded　複數 folds|摺疊、（雙臂）交叉
+1摺疊|Fold the letter in half.|把信對摺。
+2folding chair 摺疊椅|We need 20 folding chairs.|我們需要二十張摺疊椅。
+3fold one's arms 雙臂交叉|He is standing with his arms folded.|他雙臂交叉站著。
+~folder|資料夾。
+~hold|拿；舉辦，拼字相似。
+%摺疊=85|交叉=15
+b摺疊；（雙臂）交叉
+
+bin|bɪn|n. 名詞　複數 bins|箱子、垃圾桶
+1recycling bin 回收桶|Put the bottles in the recycling bin.|把瓶子放進回收桶。
+2（飛機）置物櫃|Place your bag in the overhead bin.|請把包包放進上方置物櫃。
+~trash can|垃圾桶，美式說法。
+~pin|別針，拼字相似。
+%垃圾桶=60|箱子=40
+b箱子；垃圾桶；（飛機）置物櫃
+
+potentially|pəˈtenʃəli|adv. 副詞|可能、潛在地
+1可能|This is a potentially serious problem.|這可能是很嚴重的問題。
+2（修飾動詞）|The delay could potentially cost us the deal.|這個延誤可能讓我們丟掉這筆生意。
+~potential|潛在的；潛力。
+~possibly|可能。
+%可能=100
+b可能；潛在地
+
+scope|skoʊp|n. 名詞|範圍
+1範圍|That is outside the scope of this project.|那不在這個專案的範圍內。
+2scope for …的空間|There is scope for improvement.|還有改善空間。
+~range|範圍；種類。
+~slope|斜坡，拼字相似。
+%範圍=85|空間、餘地=15
+b範圍；（發展）空間
+
+pretend|prɪˈtend|v. 動詞　三態 pretend – pretended – pretended|假裝
+1pretend to 假裝|He pretended to be asleep.|他假裝睡著了。
+2pretend that 假裝|She pretended that she didn't know.|她假裝不知道。
+~intend|打算，拼字相似。
+~tend|往往會，拼字相似。
+%假裝=100
+b假裝
+
+diversity|daɪˈvɜːrsəti|n. 名詞|多樣性、多元
+1多元|The company values diversity.|這家公司重視多元。
+2a diversity of 各式各樣的|The city has a diversity of cultures.|這座城市文化多元。
+~diverse|多樣的，形容詞。
+~university|大學，拼字相似。
+%多樣性、多元=100
+b多樣性；多元
+
+allege|əˈledʒ|v. 動詞　三態 allege – alleged – alleged|（未經證實地）指稱
+1指稱|The report alleges that the firm broke the law.|報告指稱該公司違法。
+2alleged 涉嫌的、所謂的|He denied the alleged mistake.|他否認這個被指稱的錯誤。
+g 表示還沒證實，新聞和法律文件常見。
+~allegation|名詞「指控」。
+~claim|聲稱，較常用。
+%指稱=100
+b（未經證實地）指稱
+
+pride|praɪd|n. 名詞|自豪、自尊心
+1take pride in 以…自豪|We take pride in our service.|我們以服務自豪。
+2自尊心|He has too much pride to ask for help.|他自尊心太強，不願求助。
+~proud|自豪的，用 proud of。
+~price|價格，拼字相似。
+%自豪=70|自尊心=30
+b自豪；自尊心
+
+intense|ɪnˈtens|adj. 形容詞|強烈的、激烈的
+1激烈的|Competition for the job was intense.|這份工作競爭激烈。
+2強烈的|The heat was intense.|酷熱難耐。
+~intensive|密集的，如 intensive course 密集課程。
+~tense|緊張的，拼字相似。
+%強烈的、激烈的=100
+b強烈的；激烈的
+
+inquiry|ˈɪnkwəri|n. 名詞　複數 inquiries|詢問、調查
+p 也可唸 /ɪnˈkwaɪəri/。
+1詢問|Thank you for your inquiry about our products.|感謝您詢問我們的產品。
+2調查|The city opened an inquiry into the accident.|市府對這起事故展開調查。
+g 英式拼法 enquiry。
+~inquire|動詞「詢問」。
+~question|問題，日常用語。
+%調查=50|詢問=50
+b詢問；調查
+
+resign|rɪˈzaɪn|v. 動詞　三態 resign – resigned – resigned|辭職
+p g 不發音。
+1resign from 辭去|She resigned from her job.|她辭職了。
+2resign as 辭去（職位）|He resigned as president.|他辭去總裁職務。
+~resignation|名詞「辭職」。
+~retire|退休。
+%辭職=100
+b辭職
+
+craft|kræft|n. 名詞／v. 動詞　複數 crafts　三態 craft – crafted – crafted|手工藝、精心製作
+1手工藝|The shop sells local crafts.|這家店販售當地手工藝品。
+2精心製作（動詞）|Each chair is crafted by hand.|每張椅子都是手工製作。
+~aircraft|飛機。
+~draft|草稿，拼字相似。
+%手工藝=65|製作=35
+b手工藝；精心製作
+
+strict|strɪkt|adj. 形容詞　比較級 stricter – strictest|嚴格的
+1嚴格的|The company has strict safety rules.|公司有嚴格的安全規定。
+2strict with / about 對…嚴格|Our boss is strict about being on time.|老闆對準時要求嚴格。
+~strictly|副詞「嚴格地」。
+~district|地區，拼字相似。
+%嚴格的=100
+b嚴格的
+
+shell|ʃel|n. 名詞　複數 shells|殼、貝殼
+1貝殼|The children collected shells on the beach.|孩子們在海灘撿貝殼。
+2外殼|The phone has a plastic shell.|這支手機有塑膠外殼。
+~shelf|架子，拼字相似。
+~sell|賣，拼字相似。
+%殼=60|貝殼=40
+b殼；貝殼
+
+damn|dæm|adj. 形容詞／adv. 副詞／v. 動詞|（粗話）該死的
+p n 不發音。
+1該死的|I can't find the damn keys.|我找不到那該死的鑰匙。
+2（加強語氣）非常|That's a damn good idea.|那真是個超棒的主意。
+g 粗話，工作場合不要用。
+~dam|水壩，發音相同。
+~darn|較溫和的替代說法。
+%該死的=100
+b（粗話）該死的
+
+distinct|dɪˈstɪŋkt|adj. 形容詞|明顯的、不同的
+1不同的|The two brands are quite distinct.|這兩個品牌截然不同。
+2明顯的|There was a distinct smell of coffee.|有明顯的咖啡香。
+~distinctive|獨特的，容易辨認的。
+~instinct|本能，拼字相似。
+%不同的=55|明顯的=45
+b不同的；明顯的
+
+humor|ˈhjuːmər|n. 名詞（不可數）|幽默
+1幽默|The speaker used humor to relax the audience.|講者用幽默讓聽眾放鬆。
+2sense of humor 幽默感|She has a good sense of humor.|她很有幽默感。
+g 英式拼法 humour。
+~humorous|幽默的，形容詞。
+~rumor|謠言，拼字相似。
+%幽默=100
+b幽默
+
+limitation|ˌlɪmɪˈteɪʃn|n. 名詞　複數 limitations|限制、不足之處
+1限制|There are limitations on the number of guests.|來賓人數有限制。
+2不足之處|Every method has its limitations.|每種方法都有其限制。
+~limit|限制；上限。
+~invitation|邀請，字尾相似。
+%限制=70|不足之處=30
+b限制；不足之處
+
+indication|ˌɪndɪˈkeɪʃn|n. 名詞　複數 indications|跡象、指示
+1跡象|There is no indication of a problem.|沒有出問題的跡象。
+2give an indication of 顯示|The survey gives an indication of customer needs.|這份調查顯示了顧客需求。
+~indicate|動詞「指出；顯示」。
+~sign|跡象，日常用語。
+%跡象=100
+b跡象
+
+stability|stəˈbɪləti|n. 名詞（不可數）|穩定
+1穩定|The country enjoys economic stability.|該國經濟穩定。
+2job stability 工作穩定|Many people want job stability.|很多人想要穩定的工作。
+~stable|穩定的，形容詞。
+~ability|能力，字尾相同。
+%穩定=100
+b穩定
+
+wise|waɪz|adj. 形容詞　比較級 wiser – wisest|明智的
+1明智的|That was a wise decision.|那是明智的決定。
+2it is wise to 最好|It is wise to book early.|最好提早預訂。
+~wisely|副詞「明智地」。
+~wisdom|名詞「智慧」。
+%明智的=100
+b明智的；有智慧的
+
+neglect|nɪˈɡlekt|v. 動詞／n. 名詞　三態 neglect – neglected – neglected|忽視、疏忽
+1忽視|Don't neglect your health.|別忽視健康。
+2neglect to 忘了做|He neglected to sign the form.|他忘了在表格上簽名。
+~ignore|（故意）不理會。
+~negligence|過失，較正式。
+%忽視=80|忘了做=20
+b忽視；疏忽
+
+compose|kəmˈpoʊz|v. 動詞　三態 compose – composed – composed|組成、作曲、撰寫
+1be composed of 由…組成|The team is composed of ten people.|團隊由十人組成。
+2作曲|She composed music for the film.|她為這部電影作曲。
+3撰寫|He composed a letter to the manager.|他寫了一封信給經理。
+~composer|作曲家。
+~consist of|由…組成，用主動。
+%組成=50|作曲=30|撰寫=20
+b組成；作曲；撰寫
+
+jail|dʒeɪl|n. 名詞／v. 動詞　複數 jails　三態 jail – jailed – jailed|監獄
+1監獄|He spent a year in jail.|他坐了一年牢。
+2go to jail 坐牢|You could go to jail for that.|你可能會因此坐牢。
+~prison|監獄（刑期較長）。
+~nail|指甲；釘子，拼字相似。
+%監獄=90|關押=10
+b監獄
+
+shelter|ˈʃeltər|n. 名詞／v. 動詞　複數 shelters　三態 shelter – sheltered – sheltered|遮蔽處、收容所
+1bus shelter 公車候車亭|They are waiting in the bus shelter.|他們在公車候車亭等車。
+2收容所|She volunteers at an animal shelter.|她在動物收容所當志工。
+3take shelter 避難|We took shelter from the rain.|我們躲雨。
+~house|房子。
+~shelf|架子，拼字相似。
+%遮蔽處=55|收容所=45
+b遮蔽處；收容所；避難處
+
+mere|mɪr|adj. 形容詞|僅僅的
+1僅僅|The repair took a mere ten minutes.|修理只花了十分鐘。
+2the mere …光是|The mere idea made him nervous.|光是想到這件事就讓他緊張。
+g 只放在名詞前。
+~merely|副詞「僅僅」。
+~more|更多的，拼字相似。
+%僅僅的=100
+b僅僅的
+
+carbon|ˈkɑːrbən|n. 名詞|碳
+1carbon emissions 碳排放|We want to cut our carbon emissions.|我們想減少碳排放。
+2carbon copy 副本（cc）|"Cc" stands for "carbon copy."|cc 代表「副本」。
+~carton|紙盒，拼字相似。
+~coal|煤。
+%碳=100
+b碳
+
+regulate|ˈreɡjuleɪt|v. 動詞　三態 regulate – regulated – regulated|管制、調節
+1管制|The law regulates the sale of medicine.|這項法律管制藥品販售。
+2調節|This device regulates the temperature.|這個裝置會調節溫度。
+~regulation|名詞「規定」。
+~regular|定期的。
+%管制=70|調節=30
+b管制；調節
+
+cheese|tʃiːz|n. 名詞　複數 cheeses|起司
+1起司|I'd like a cheese sandwich.|我想要一份起司三明治。
+2a slice of cheese 一片起司|Add a slice of cheese.|加一片起司。
+~butter|奶油。
+~choose|選擇，拼字相似。
+%起司=100
+b起司
+
+trigger|ˈtrɪɡər|v. 動詞／n. 名詞　三態 trigger – triggered – triggered　複數 triggers|引發、扳機
+1引發|The smoke triggered the alarm.|煙霧觸發了警報。
+2觸發因素（名詞）|Stress can be a trigger for headaches.|壓力可能引發頭痛。
+~cause|造成，較常用。
+~tiger|老虎，拼字相似。
+%引發=75|觸發因素、扳機=25
+b引發；觸發；扳機
+
+pipe|paɪp|n. 名詞／v. 動詞　複數 pipes　三態 pipe – piped – piped|管線、菸斗
+1管線|There is a leak in the water pipe.|水管有漏水。
+2菸斗|My grandfather smoked a pipe.|我爺爺抽菸斗。
+~pipeline|輸送管線。
+~tube|管子。
+%管線=85|菸斗=15
+b管線；水管；菸斗
+
+destruction|dɪˈstrʌkʃn|n. 名詞（不可數）|破壞、摧毀
+1破壞|The storm caused great destruction.|暴風雨造成嚴重破壞。
+2the destruction of …的破壞|We must stop the destruction of forests.|我們必須停止破壞森林。
+~destroy|動詞「摧毀」。
+~construction|建設，拼字相似、意思相反。
+%破壞、摧毀=100
+b破壞；摧毀
+
+guitar|ɡɪˈtɑːr|n. 名詞　複數 guitars|吉他
+1play the guitar 彈吉他|He plays the guitar in a band.|他在樂團彈吉他。
+2guitar lesson 吉他課|She is taking guitar lessons.|她在上吉他課。
+~violin|小提琴。
+~instrument|樂器；儀器。
+%吉他=100
+b吉他
+
+flag|flæɡ|n. 名詞／v. 動詞　複數 flags　三態 flag – flagged – flagged|旗子、標記
+1旗子|Flags are hanging from the building.|建築物上掛著旗子。
+2標記（動詞）|I flagged the email so I won't forget it.|我把那封信標記起來以免忘記。
+~flat|平的，拼字相似。
+~banner|橫幅、布條。
+%旗子=80|標記=20
+b旗子；標記
+
+piano|piˈænoʊ|n. 名詞　複數 pianos|鋼琴
+1play the piano 彈鋼琴|She plays the piano very well.|她鋼琴彈得很好。
+2鋼琴|There is a piano in the lobby.|大廳有一架鋼琴。
+~pianist|鋼琴家。
+~keyboard|鍵盤。
+%鋼琴=100
+b鋼琴
+
+magic|ˈmædʒɪk|n. 名詞／adj. 形容詞|魔法、魔術、神奇的
+1魔術|The kids enjoyed the magic show.|孩子們很喜歡魔術表演。
+2魔力|The old hotel has lost its magic.|那家老飯店已失去魅力。
+~magician|魔術師。
+~magical|神奇的，形容詞。
+%魔法、魔術=70|神奇的=30
+b魔法；魔術；神奇的
+
+mystery|ˈmɪstəri|n. 名詞　複數 mysteries|謎、推理作品
+1謎|The cause of the fire is still a mystery.|火災原因仍是個謎。
+2推理小說|She writes mystery novels.|她寫推理小說。
+~mysterious|神祕的，形容詞。
+~history|歷史，拼字相似。
+%謎=70|推理作品=30
+b謎；推理作品
+
+ski|skiː|v. 動詞／n. 名詞　三態 ski – skied – skied　複數 skis　現在分詞 skiing|滑雪、滑雪板
+1go skiing 去滑雪|We go skiing every winter.|我們每年冬天去滑雪。
+2ski resort 滑雪度假村|The ski resort opens in December.|滑雪度假村十二月開放。
+~skate|溜冰。
+~sky|天空，拼字相似。
+%滑雪=85|滑雪板=15
+b滑雪；滑雪板
+
+whisper|ˈwɪspər|v. 動詞／n. 名詞　三態 whisper – whispered – whispered　複數 whispers|低聲說
+1低聲說|She whispered something in his ear.|她在他耳邊低聲說了些話。
+2in a whisper 小聲地|They spoke in a whisper.|他們小聲交談。
+~shout|大喊，意思相對。
+~murmur|低語。
+%低聲說=100
+b低聲說；耳語
+
+rear|rɪr|n. 名詞／adj. 形容詞／v. 動詞　三態 rear – reared – reared|後面（的）、養育
+1後面|The parking lot is at the rear of the building.|停車場在大樓後方。
+2rear door 後門|Please use the rear door.|請走後門。
+~front|前面（的），是反義字。
+~near|在…附近，拼字相似。
+%後面（的）=85|養育=15
+b後面（的）；養育
+
+menu|ˈmenjuː|n. 名詞　複數 menus|菜單、選單
+1菜單|Could we see the menu, please?|可以給我們看菜單嗎？
+2（電腦）選單|Choose "Print" from the menu.|從選單選「列印」。
+~recipe|食譜。
+~dish|菜餚；盤子。
+%菜單=75|選單=25
+b菜單；（電腦）選單
+
+species|ˈspiːʃiːz|n. 名詞　複數 species（同形）|物種
+1物種|The park is home to 50 species of birds.|這座公園有五十種鳥類。
+2endangered species 瀕危物種|The law protects endangered species.|這項法律保護瀕危物種。
+g 單複數同形。
+~special|特別的，拼字相似。
+~type|類型。
+%物種=100
+b物種
+
+moon|muːn|n. 名詞　複數 moons|月亮
+1月亮|The moon is bright tonight.|今晚月亮很亮。
+2full moon 滿月|There will be a full moon on Friday.|週五是滿月。
+~month|月份，拼字相似。
+~sun|太陽。
+%月亮=100
+b月亮
+
+presumably|prɪˈzuːməbli|adv. 副詞|想必、大概
+1想必|She is late, presumably because of traffic.|她遲到了，想必是塞車。
+2（放句首）|Presumably, the price includes tax.|價格想必含稅。
+~presume|動詞「推測」。
+~probably|很可能。
+%想必=100
+b想必；大概
+
+bless|bles|v. 動詞　三態 bless – blessed – blessed|祝福、保佑
+1Bless you! （對打噴嚏的人說）|"Bless you!" she said when I sneezed.|我打噴嚏時她說：「保重！」
+2be blessed with 有幸擁有|The town is blessed with good weather.|這座小鎮得天獨厚，天氣很好。
+~blessing|名詞「祝福；好事」。
+~less|較少的，拼字相似。
+%祝福、保佑=80|有幸擁有=20
+b祝福；保佑
+
+airline|ˈerlaɪn|n. 名詞　複數 airlines|航空公司
+1航空公司|Which airline are you flying with?|你搭哪家航空公司？
+2airline ticket 機票|I booked my airline ticket online.|我在網路上訂了機票。
+~airport|機場。
+~aircraft|飛機。
+%航空公司=100
+b航空公司
+
+amendment|əˈmendmənt|n. 名詞　複數 amendments|修正（條文）
+1amendment to 對…的修正|Both sides signed an amendment to the contract.|雙方簽署了合約修正條款。
+2（憲法）修正案|The amendment was passed last year.|這項修正案去年通過。
+~amend|動詞「修正」。
+~revision|（文件）修訂。
+%修正（條文）=100
+b修正（條文）；修正案
+
+grandmother|ˈɡrænmʌðər|n. 名詞　複數 grandmothers|祖母、外婆
+1祖母、外婆|My grandmother is 80 years old.|我外婆八十歲。
+2grandmother's recipe 祖母的食譜|This is my grandmother's recipe.|這是我祖母的食譜。
+g 口語 grandma；英文不分祖母、外婆。
+~grandfather|祖父、外公。
+~grandparent|祖父母（其中一位）。
+%祖母、外婆=100
+b祖母；外婆
+
+jury|ˈdʒʊri|n. 名詞　複數 juries|陪審團、評審團
+1陪審團|The jury reached a decision.|陪審團做出了裁決。
+2jury duty 陪審義務|He is on jury duty this week.|他這週要當陪審員。
+~judge|法官；評審。
+~injury|傷害，拼字相似。
+%陪審團=90|評審團=10
+b陪審團；評審團
+
+cooperation|koʊˌɑːpəˈreɪʃn|n. 名詞（不可數）|合作、配合
+1配合|Thank you for your cooperation.|感謝您的配合。
+2in cooperation with 與…合作|The study was done in cooperation with a university.|這項研究與大學合作進行。
+~cooperate|動詞「合作」。
+~corporation|公司，拼字相似。
+%合作、配合=100
+b合作；配合
+
+civilian|səˈvɪliən|n. 名詞／adj. 形容詞　複數 civilians|平民（的）
+1平民|The army helped civilians leave the area.|軍隊協助平民撤離該區。
+2民用的|The airport is for civilian use only.|這座機場只供民用。
+~civil|公民的；民事的。
+~military|軍事的，意思相對。
+%平民（的）=100
+b平民（的）
+
+composition|ˌkɑːmpəˈzɪʃn|n. 名詞　複數 compositions|組成、作品、作文
+1組成|The composition of the team has changed.|團隊的組成有所改變。
+2（音樂）作品|This is one of his early compositions.|這是他的早期作品之一。
+3作文|The students wrote a short composition.|學生寫了一篇短文。
+~compose|動詞「組成；作曲」。
+~competition|競爭；比賽，拼字相似。
+%組成=55|作品=30|作文=15
+b組成；（音樂）作品；作文
+
+coin|kɔɪn|n. 名詞／v. 動詞　複數 coins　三態 coin – coined – coined|硬幣、創造（新詞）
+1硬幣|This machine only takes coins.|這台機器只收硬幣。
+2創造（新詞）|He coined the term in 1990.|他在 1990 年創造了這個詞。
+~bill|鈔票；帳單。
+~change|零錢。
+%硬幣=85|創造=15
+b硬幣；創造（新詞）
+
+regardless|rɪˈɡɑːrdləs|adv. 副詞|無論如何
+1regardless of 不論|Everyone can join, regardless of age.|不論年齡，人人都能參加。
+2無論如何|It may rain, but we'll go regardless.|可能會下雨，但我們還是會去。
+~regarding|關於，介系詞。
+~despite|儘管。
+%不論=90|無論如何=10
+b不論（regardless of）；無論如何
+
+scan|skæn|v. 動詞／n. 名詞　三態 scan – scanned – scanned　複數 scans|掃描、瀏覽
+1掃描|Please scan the document and email it.|請掃描文件並用電子郵件寄出。
+2瀏覽|She scanned the list for her name.|她快速瀏覽名單找自己的名字。
+~scanner|掃描機。
+~scam|詐騙，拼字相似。
+%掃描=75|瀏覽=25
+b掃描；瀏覽
+
+bunch|bʌntʃ|n. 名詞　複數 bunches|一束、一群
+1a bunch of 一束、一串|He bought a bunch of flowers.|他買了一束花。
+2（口語）一堆|I have a bunch of emails to answer.|我有一堆郵件要回。
+~bundle|一捆；套裝。
+~lunch|午餐，拼字相似。
+%一堆、一群=65|一束、一串=35
+b一束；一串；一堆；一群
+
+racial|ˈreɪʃl|adj. 形容詞|種族的
+1種族的|The law bans racial discrimination.|法律禁止種族歧視。
+2racial equality 種族平等|He worked for racial equality.|他致力於種族平等。
+~race|種族；賽跑。
+~facial|臉部的，拼字相似。
+%種族的=100
+b種族的
+
+greet|ɡriːt|v. 動詞　三態 greet – greeted – greeted|迎接、打招呼
+1迎接|She is greeting guests at the door.|她在門口迎接賓客。
+2greet 人 with 以…迎接|He greeted us with a smile.|他笑著和我們打招呼。
+~greeting|名詞「問候」。
+~great|很棒的，拼字相似。
+%迎接、打招呼=100
+b迎接；打招呼
+
+hopefully|ˈhoʊpfəli|adv. 副詞|但願、希望
+1但願|Hopefully, the package will arrive today.|希望包裹今天會到。
+2（放句中）|We will hopefully finish by Friday.|我們希望週五前完成。
+~hopeful|抱有希望的，形容詞。
+~hope|希望。
+%但願=90|抱著希望地=10
+b但願；希望
+
+sanction|ˈsæŋkʃn|n. 名詞／v. 動詞　複數 sanctions　三態 sanction – sanctioned – sanctioned|制裁、批准
+1制裁（用複數）|The country faces trade sanctions.|該國面臨貿易制裁。
+2批准（動詞）|The board sanctioned the plan.|董事會批准了這項計畫。
+g 「制裁」和「批准」意思相反，看上下文。
+~section|部分，拼字相似。
+~penalty|罰款；處罰。
+%制裁=80|批准=20
+b制裁；批准
+
+trick|trɪk|n. 名詞／v. 動詞　複數 tricks　三態 trick – tricked – tricked|訣竅、把戲、欺騙
+1訣竅|There is a trick to opening this door.|開這扇門有訣竅。
+2把戲|He showed us a card trick.|他表演了一個紙牌魔術給我們看。
+3欺騙（動詞）|The email tricked him into paying.|那封郵件騙他付了錢。
+~tricky|棘手的。
+~truck|卡車，拼字相似。
+%把戲=50|訣竅=25|欺騙=25
+b訣竅；把戲；欺騙
+
+paragraph|ˈpærəɡræf|n. 名詞　複數 paragraphs|段落
+1段落|Please read the second paragraph.|請閱讀第二段。
+2opening paragraph 開頭段落|The opening paragraph is too long.|開頭那段太長了。
+~sentence|句子。
+~photograph|照片，字尾相同。
+%段落=100
+b段落
+
+maker|ˈmeɪkər|n. 名詞　複數 makers|製造商、製作的人（機器）
+1製造商|The car maker will open a new plant.|這家汽車製造商將開設新廠。
+2coffee maker 咖啡機|The coffee maker is broken.|咖啡機壞了。
+3decision maker 決策者|I need to speak to the decision maker.|我需要跟決策者談。
+~manufacturer|製造商，較正式。
+~marker|麥克筆；標記，拼字相似。
+%製造商=60|製作的人（機器）=40
+b製造商；製作的人（機器）
+
+chocolate|ˈtʃɔːklət|n. 名詞　複數 chocolates|巧克力
+1巧克力|Would you like some chocolate?|你要吃點巧克力嗎？
+2a box of chocolates 一盒巧克力|He gave her a box of chocolates.|他送她一盒巧克力。
+~cocoa|可可。
+~candy|糖果。
+%巧克力=100
+b巧克力
+
+stimulate|ˈstɪmjuleɪt|v. 動詞　三態 stimulate – stimulated – stimulated|刺激、激發
+1刺激|Lower prices will stimulate demand.|降價會刺激需求。
+2激發|The talk stimulated new ideas.|這場演講激發了新想法。
+~stimulation|名詞「刺激」。
+~simulate|模擬，拼字相似。
+%刺激、激發=100
+b刺激；激發
+
+belt|belt|n. 名詞　複數 belts|皮帶、輸送帶
+1皮帶|He is wearing a brown belt.|他繫著棕色皮帶。
+2seat belt 安全帶|Please fasten your seat belt.|請繫好安全帶。
+3輸送帶|The boxes move along a belt.|箱子沿著輸送帶移動。
+~strap|帶子、背帶。
+~bell|鈴，拼字相似。
+%皮帶=50|安全帶=35|輸送帶=15
+b皮帶；安全帶（seat belt）；輸送帶
+
+potato|pəˈteɪtoʊ|n. 名詞　複數 potatoes|馬鈴薯
+1馬鈴薯|The steak comes with potatoes.|牛排附馬鈴薯。
+2potato chips 洋芋片|I bought a bag of potato chips.|我買了一包洋芋片。
+~tomato|番茄，拼字相似。
+~sweet potato|地瓜。
+%馬鈴薯=100
+b馬鈴薯
+
+narrative|ˈnærətɪv|n. 名詞／adj. 形容詞　複數 narratives|敘述、故事
+1敘述|The book is a narrative of her trip.|這本書敘述她的旅程。
+2敘事的|He has a clear narrative style.|他的敘事風格清晰。
+~narrator|敘述者、旁白。
+~native|本地的，拼字相似。
+%敘述=80|敘事的=20
+b敘述；故事；敘事的
+
+tissue|ˈtɪʃuː|n. 名詞　複數 tissues|面紙、（生物）組織
+1面紙|Could you pass me a tissue?|可以遞張面紙給我嗎？
+2（生物）組織|The test looks at a small piece of tissue.|這項檢查會看一小塊組織。
+~issue|議題；發行，拼字相似。
+~napkin|餐巾。
+%（生物）組織=55|面紙=45
+b面紙；（生物）組織
+
+barely|ˈberli|adv. 副詞|幾乎不、勉強
+1勉強、差點沒|We barely caught the train.|我們差點沒趕上火車。
+2幾乎不|I can barely hear you.|我幾乎聽不到你說話。
+g 本身已有否定意思，不要再加 not。
+~hardly|幾乎不。
+~rarely|很少，拼字相似。
+%勉強=55|幾乎不=45
+b勉強；幾乎不
+
+invent|ɪnˈvent|v. 動詞　三態 invent – invented – invented|發明、捏造
+1發明|Who invented the telephone?|電話是誰發明的？
+2捏造|He invented an excuse for being late.|他為遲到編了個藉口。
+~invention|名詞「發明」。
+~discover|發現（原本就存在的東西）。
+%發明=85|捏造=15
+b發明；捏造
+
+tourism|ˈtʊrɪzəm|n. 名詞（不可數）|觀光業
+1觀光業|Tourism is important to the island.|觀光業對這座島很重要。
+2promote tourism 推廣觀光|The city is trying to promote tourism.|這座城市正努力推廣觀光。
+~tourist|觀光客。
+~tour|參觀；旅行團。
+%觀光業=100
+b觀光業
+
+pro|proʊ|n. 名詞／adj. 形容詞　複數 pros|專家、優點、職業的
+1pros and cons 優缺點|Let's list the pros and cons.|我們列出優缺點吧。
+2專家|She handled the call like a pro.|她像專家一樣處理那通電話。
+~professional|專業的；專業人士（全名）。
+~con|缺點；反對理由，是反義字。
+%專家、職業選手=60|優點=40
+b專家；職業選手；優點
+
+stair|ster|n. 名詞　複數 stairs|樓梯
+1stairs 樓梯（用複數）|Please take the stairs.|請走樓梯。
+2up / down the stairs 上／下樓梯|A man is walking up the stairs.|一名男子正走上樓梯。
+~upstairs|（在）樓上。
+~stare|盯著看，發音相同。
+%樓梯=100
+b樓梯（stairs）
+
+hesitate|ˈhezɪteɪt|v. 動詞　三態 hesitate – hesitated – hesitated|猶豫
+1Don't hesitate to 儘管…|Please don't hesitate to contact us.|有需要請儘管與我們聯絡。
+2猶豫|She hesitated before answering.|她回答前猶豫了一下。
+~hesitation|名詞「猶豫」。
+~hesitant|猶豫的。
+%猶豫=100
+b猶豫
+
+shine|ʃaɪn|v. 動詞／n. 名詞　三態 shine – shone – shone|發光、照耀、表現出色
+1照耀|The sun is shining.|陽光普照。
+2表現出色|This is your chance to shine.|這是你大放異彩的機會。
+g 作「擦亮」時過去式是 shined。
+~shiny|閃亮的。
+~shrine|神社，拼字相似。
+%發光=80|表現出色=20
+b發光；照耀；表現出色
+
+motivation|ˌmoʊtɪˈveɪʃn|n. 名詞　複數 motivations|動力、動機
+1動力|Bonuses can increase motivation.|獎金可以提升動力。
+2動機|What was your motivation for changing jobs?|你換工作的動機是什麼？
+~motivate|動詞「激勵」。
+~reason|理由。
+%動力=60|動機=40
+b動力；動機
