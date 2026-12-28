@@ -20872,3 +20872,938 @@ newspaper|ˈnuːzpeɪpər|n. 名詞　複數 newspapers|報紙
 ~magazine|雜誌。
 %報紙=100
 b報紙
+
+the|ðə|art. 冠詞|這個、那個（特定的）
+p 子音前唸 /ðə/，母音前唸 /ði/。
+1特定的人或物|Please close the door.|請關門。
+2世上唯一的|The sun is very bright today.|今天太陽很大。
+3最高級、序數前|This is the best room in the hotel.|這是飯店裡最好的房間。
+g 第一次提到用 a / an，再次提到或雙方都知道是哪一個才用 the。
+~a / an|任何一個，不特定。
+~this|這個，明確指近處的東西。
+%特定的（通常不翻譯）=100
+b這個；那個（特定的，常不翻譯）
+
+be|biː|v. 動詞／aux. 助動詞　現在式 am, is, are　過去式 was, were　過去分詞 been|是、在
+1是|She will be our new manager.|她將是我們的新經理。
+2在（某處）|I will be in the office until five.|我五點前都在辦公室。
+3be + V-ing 正在…|We are waiting for a taxi.|我們正在等計程車。
+4be + 過去分詞 被…|The order was shipped yesterday.|訂單昨天寄出了。
+g I 用 am；he / she / it 用 is；you / we / they 和複數用 are。助動詞後面用 be。
+~become|變成。
+~bee|蜜蜂，發音相同。
+%是=45|助動詞（進行式、被動）=45|在=10
+b是；在
+
+and|ænd|conj. 連接詞|和、而且
+p 通常輕讀成 /ənd/ 或 /ən/。
+1和|I'd like coffee and a sandwich.|我要咖啡和三明治。
+2然後|Go straight and turn left.|直走然後左轉。
+3both A and B 兩者都|Both Amy and Tom are here.|Amy 和 Tom 都在。
+g 連接的兩邊詞性要一致：名詞和名詞、動詞和動詞。
+~or|或者。
+~but|但是。
+%和=85|然後=15
+b和；而且；然後
+
+of|əv|prep. 介系詞|…的
+1…的|He is the owner of the store.|他是這家店的老闆。
+2（數量、部分）|I'd like a cup of tea.|我要一杯茶。
+3one of …其中之一|She is one of our best workers.|她是我們最優秀的員工之一。
+g one of 後面接複數名詞，動詞用單數。
+~off|離開、關掉，拼字相似。
+~from|來自。
+%…的=100
+b…的
+
+to|tuː|prep. 介系詞|到、向、（接動詞）去…
+p 通常輕讀成 /tə/。
+1到|I am going to the bank.|我要去銀行。
+2to + 動詞 去做、為了|I called to change my appointment.|我打電話來更改預約。
+3給|Please send it to me.|請把它寄給我。
+4from A to B 從 A 到 B|We are open from nine to six.|我們從九點營業到六點。
+g look forward to、be used to、in addition to 的 to 是介系詞，後面接名詞或 V-ing。
+~too|也；太，發音相同。
+~two|二，發音相同。
+%接動詞（不定詞）=55|到、給=45
+b到；向；給；（接動詞）去、為了
+
+a|ə|art. 冠詞|一個
+1一個|I need a pen.|我需要一枝筆。
+2每一…|The rent is 800 dollars a month.|房租每月八百美元。
+g 子音開頭用 a，母音開頭用 an，看發音不看字母：a university、an hour。
+~an|用在母音發音前。
+~the|特定的那一個。
+%一個=95|每一=5
+b一個；每一
+
+in|ɪn|prep. 介系詞／adv. 副詞|在…裡面、在（年月、城市）
+1在…裡面|The file is in the drawer.|檔案在抽屜裡。
+2在（年、月、季節）|The store opened in May.|這家店五月開幕。
+3在（城市、國家）|She lives in London.|她住在倫敦。
+4再過（多久）|I'll be back in ten minutes.|我十分鐘後回來。
+g 時間：年月用 in，日期和星期用 on，幾點用 at。
+~into|進入…裡面，有移動。
+~on|在…上面；在（某日）。
+%在（地點）=60|在（時間）=30|再過=10
+b在…裡面；在（年月、城市）；再過（多久）
+
+it|ɪt|pron. 代名詞　所有格 its|它
+1它|I lost my key. Have you seen it?|我鑰匙掉了，你有看到嗎？
+2（天氣、時間、距離的主詞）|It is raining.|正在下雨。
+3it is … to 做…是…的|It is important to be on time.|準時很重要。
+g 它的是 its，沒有撇號；it's 是 it is 的縮寫。
+~its|它的。
+~it's|it is 或 it has 的縮寫。
+%它=60|虛主詞（天氣、時間等）=40
+b它
+
+you|juː|pron. 代名詞　所有格 your　所有格代名詞 yours|你、你們
+1你、你們|Can you help me?|你能幫我嗎？
+2（泛指）任何人|You can buy tickets online.|票可以在網路上買。
+g 單複數同形，動詞都用 are。
+~your|你的，後面接名詞。
+~yours|你的（東西），後面不接名詞。
+%你、你們=95|泛指任何人=5
+b你；你們
+
+he|hiː|pron. 代名詞　受詞 him　所有格 his|他
+1他（主詞）|He works in the sales department.|他在業務部工作。
+2（指前面提過的男性）|I called Tom, but he was out.|我打給 Tom，但他不在。
+g 主詞用 he，受詞用 him，「他的」用 his。
+~him|他（受詞）。
+~she|她。
+%他=100
+b他
+
+for|fɔːr|prep. 介系詞|為了、給、持續（多久）
+p 通常輕讀成 /fər/。
+1給、為了|This package is for you.|這個包裹是給你的。
+2持續（多久）|I waited for an hour.|我等了一個小時。
+3（金額）以|I bought it for ten dollars.|我用十美元買的。
+4因為|Thank you for your help.|謝謝你的幫忙。
+g for + 一段時間；since + 起始時間。
+~since|自從。
+~during|在…期間，後面接事件或期間名稱。
+%給、為了=65|持續=20|因為=10|以（金額）=5
+b為了；給；持續（多久）；因為
+
+they|ðeɪ|pron. 代名詞　受詞 them　所有格 their　所有格代名詞 theirs|他們、它們
+1他們|They are waiting outside.|他們在外面等。
+2它們|I bought these shoes because they were on sale.|我買這雙鞋是因為在特價。
+3（不確定性別的單數）|If a customer calls, ask what they need.|如果有客人打來，請問對方需要什麼。
+g 主詞用 they，受詞用 them，「他們的」用 their。
+~them|他們（受詞）。
+~there|那裡；有，拼字相似。
+%他們=70|它們=25|單數=5
+b他們；它們
+
+not|nɑːt|adv. 副詞|不、沒有
+1不|This is not my bag.|這不是我的包包。
+2not A but B 不是 A 而是 B|The meeting is not on Monday but on Tuesday.|會議不是星期一，而是星期二。
+3not only A but also B 不但 A 而且 B|The room is not only clean but also cheap.|房間不但乾淨而且便宜。
+g 一般動詞要加助動詞：I do not know，不說 I not know。
+~no|沒有，後面直接接名詞。
+~note|筆記，拼字相似。
+%不=100
+b不；沒有
+
+that|ðæt|pron. 代名詞／conj. 連接詞／det. 限定詞　複數 those|那個、（接子句）
+1那個|How much is that bag?|那個包包多少錢？
+2接子句（不翻譯）|I think that he is right.|我認為他是對的。
+3關係代名詞（…的）|This is the report that you asked for.|這是你要的報告。
+g 逗號後面不能用 that 當關係代名詞，要用 which；介系詞後面也不用 that。
+~this|這個。
+~which|哪一個；關係代名詞。
+%接子句=55|那個=25|關係代名詞=20
+b那個；（引導子句，常不翻譯）
+
+we|wiː|pron. 代名詞　受詞 us　所有格 our　所有格代名詞 ours|我們
+1我們|We are open every day.|我們每天營業。
+2（代表公司）我們、本公司|We offer free delivery.|本公司提供免費配送。
+g 主詞用 we，受詞用 us，「我們的」用 our。
+~us|我們（受詞）。
+~our|我們的。
+%我們=100
+b我們
+
+on|ɑːn|prep. 介系詞／adv. 副詞|在…上面、在（某日）、關於
+1在…上面|Your keys are on the table.|你的鑰匙在桌上。
+2在（日期、星期）|The class is on Friday.|課在星期五。
+3關於|I read a book on marketing.|我讀了一本關於行銷的書。
+4開著（副詞）|The light is on.|燈開著。
+g 有日期或星期就用 on：on May 5、on Monday morning。
+~in|在（年月）。
+~at|在（幾點）。
+%在…上=50|在（某日）=25|關於=15|開著=10
+b在…上面；在（某日）；關於
+
+with|wɪð|prep. 介系詞|和…一起、有、用
+1和…一起|I had lunch with a client.|我和客戶吃午餐。
+2有、附有|I'd like a room with a view.|我想要有景觀的房間。
+3用|Cut it with a knife.|用刀切。
+~within|在…之內。
+~without|沒有，是反義字。
+%和一起=60|有=25|用=15
+b和…一起；有；用
+
+this|ðɪs|pron. 代名詞／det. 限定詞　複數 these|這個
+1這個|Is this your phone?|這是你的手機嗎？
+2（時間）這、本|I'm busy this week.|我這週很忙。
+3（電話中）我是|Hello, this is Amy.|你好，我是 Amy。
+g this week、this morning 前面不加介系詞。
+~these|這些，複數。
+~that|那個。
+%這個=100
+b這個
+
+I|aɪ|pron. 代名詞　受詞 me　所有格 my|我
+1我|I work at a bank.|我在銀行工作。
+2A and I 我和 A（主詞）|Tom and I will go.|Tom 和我會去。
+g 永遠大寫；受詞用 me，「我的」用 my。
+~me|我（受詞）。
+~eye|眼睛，發音相同。
+%我=100
+b我
+
+do|duː|v. 動詞／aux. 助動詞　三態 do – did – done　第三人稱單數 does|做、（助動詞，造問句和否定句）
+1做|What do you do for work?|你做什麼工作？
+2助動詞（問句、否定）|I do not have a car.|我沒有車。
+3do business 做生意|We do business with many countries.|我們和許多國家做生意。
+g 用了 do / does / did 之後，動詞用原形：Did he go?
+~make|製作，強調做出東西來。
+~due|到期的，拼字相似。
+%助動詞=70|做=30
+b做；（助動詞，不翻譯）
+
+as|æz|conj. 連接詞／prep. 介系詞|作為、當…時、因為、如同
+1作為|She works as a nurse.|她的工作是護理師。
+2as … as 和…一樣|This box is as heavy as that one.|這個箱子和那個一樣重。
+3因為|As it was late, we took a taxi.|因為很晚了，我們搭計程車。
+4如同|As you know, we are moving.|如你所知，我們要搬家了。
+g as … as 中間用原級：as heavy as，不說 as heavier as。
+~like|像（實際上不是）；as 是「身分就是」。
+~than|比，用在比較級。
+%作為=35|如同=30|和…一樣=20|當…時、因為=15
+b作為；如同；當…時；因為
+
+at|æt|prep. 介系詞|在（地點、幾點）、以
+1在（地點）|I'll meet you at the station.|我在車站和你碰面。
+2在（幾點）|The store opens at ten.|店十點開門。
+3以（價格、速度）|You can get it at half price.|你可以用半價買到。
+g 幾點用 at，日期用 on，年月用 in。
+~in|在…裡面；在（年月）。
+~on|在…上面；在（某日）。
+%在（地點）=55|在（幾點）=35|以=10
+b在（地點、幾點）；以
+
+she|ʃiː|pron. 代名詞　受詞、所有格 her　所有格代名詞 hers|她
+1她（主詞）|She is the new director.|她是新總監。
+2（指前面提過的女性）|I asked Amy, and she agreed.|我問了 Amy，她同意了。
+g 主詞用 she，受詞和「她的」用 her，「她的（東西）」用 hers。
+~her|她（受詞）；她的。
+~he|他。
+%她=100
+b她
+
+but|bʌt|conj. 連接詞／prep. 介系詞|但是、除了
+1但是|The room is small but clean.|房間小但乾淨。
+2除了|Everyone but Tom came.|除了 Tom，大家都來了。
+3nothing but 只有|He drinks nothing but water.|他只喝水。
+g 不和 although 同時用：Although it was late, he came.
+~however|然而，前後要用標點分開。
+~bus|公車，拼字相似。
+%但是=97|除了=3
+b但是；除了
+
+from|frʌm|prep. 介系詞|從、來自
+1來自|This letter is from the bank.|這封信來自銀行。
+2從（時間、地點）|The museum is open from ten to five.|博物館從十點開到五點。
+3from now on 從現在起|From now on, please use the back door.|從現在起請走後門。
+~form|表格，字母順序不同。
+~since|自從（到現在），搭配完成式。
+%來自=50|從=50
+b從；來自
+
+by|baɪ|prep. 介系詞|被、藉由、在（期限）之前、在…旁邊
+1被|The book was written by a doctor.|這本書是一位醫生寫的。
+2藉由、搭乘|You can pay by credit card.|你可以用信用卡付款。
+3在（期限）之前|Please reply by Friday.|請在星期五之前回覆。
+4在…旁邊|She is standing by the window.|她站在窗邊。
+g by 是「最晚在這時候完成」；until 是「一直持續到這時候」。
+~until|直到。
+~buy|買，發音相同。
+%被=40|藉由=30|在…之前=20|在旁邊=10
+b被；藉由；在（期限）之前；在…旁邊
+
+will|wɪl|aux. 助動詞／n. 名詞　複數 wills|將會、願意、遺囑
+1將會|The store will open next week.|這家店下週會開幕。
+2願意|I will help you.|我會幫你。
+3遺囑、意志（名詞）|He left the house to her in his will.|他在遺囑裡把房子留給她。
+g 後面接原形動詞；when、if 子句裡用現在式，不用 will。
+~would|will 的過去式；表示客氣。
+~well|很好地，拼字相似。
+%將會=95|意志、遺囑=5
+b將會；願意；遺囑
+
+or|ɔːr|conj. 連接詞|或者、否則
+1或者|Would you like tea or coffee?|你要茶還是咖啡？
+2否則|Hurry up, or we will be late.|快一點，否則我們會遲到。
+3either A or B 不是 A 就是 B|You can pay either now or later.|你可以現在付或晚點付。
+g either A or B 當主詞時，動詞跟著靠近的 B。
+~nor|也不，和 neither 搭配。
+~and|和。
+%或者=95|否則=5
+b或者；否則
+
+so|soʊ|conj. 連接詞／adv. 副詞|所以、如此、非常
+1所以|It was raining, so we stayed inside.|下雨了，所以我們待在室內。
+2非常|The food is so good.|食物非常好吃。
+3so that 以便|Speak louder so that everyone can hear.|說大聲一點，好讓大家都聽得到。
+4so … that 如此…以至於|It was so hot that we went home.|天氣熱到我們回家了。
+g 不和 because 同時用。so + 形容詞；such + (a) 形容詞 + 名詞。
+~such|如此的，後面接名詞。
+~sow|播種，發音相同。
+%所以=50|非常、如此=50
+b所以；如此；非常
+
+all|ɔːl|det. 限定詞／pron. 代名詞／adv. 副詞|所有的、全部
+1所有的|All the tickets are sold out.|所有票都賣完了。
+2all day 一整天|I was in meetings all day.|我一整天都在開會。
+3not at all 一點也不|I am not tired at all.|我一點也不累。
+g all 後面的可數名詞用複數；every 後面用單數。
+~every|每一個。
+~whole|整個的，放在 the 後面：the whole day。
+%所有的=100
+b所有的；全部
+
+if|ɪf|conj. 連接詞|如果、是否
+1如果|If you have questions, call me.|如果有問題，打給我。
+2是否|I don't know if he is coming.|我不知道他會不會來。
+3even if 即使|We will go even if it rains.|即使下雨我們也會去。
+g 講未來的條件時，if 子句用現在式：if it rains tomorrow。
+~whether|是否，可接 or not。
+~unless|除非。
+%如果=80|是否=20
+b如果；是否
+
+would|wʊd|aux. 助動詞|（客氣）想要、將會、會（假設）
+1would like 想要（客氣）|I would like a glass of water.|我想要一杯水。
+2Would you…? 可以請你…嗎|Would you open the window, please?|可以請你開窗嗎？
+3（假設）會|I would buy it if it were cheaper.|如果便宜一點我就會買。
+g would like to + 動詞；縮寫是 I'd like to。
+~will|將會。
+~wood|木頭，發音相同。
+%客氣用法=50|會（假設）=30|will 的過去式=20
+b（客氣）想要；會
+
+about|əˈbaʊt|prep. 介系詞／adv. 副詞|關於、大約
+1關於|I'm calling about my order.|我打來詢問我的訂單。
+2大約|It takes about an hour.|大約需要一小時。
+3be about to 即將|The show is about to start.|表演就要開始了。
+4How about…? …如何？|How about Friday at two?|星期五兩點如何？
+~around|大約；在…周圍。
+~above|在…上方，拼字相似。
+%關於=65|大約=30|即將=5
+b關於；大約
+
+which|wɪtʃ|pron. 代名詞／det. 限定詞|哪一個、（關係代名詞）…的
+1哪一個|Which color do you like?|你喜歡哪個顏色？
+2（關係代名詞）|The hotel, which opened in May, is popular.|這家飯店五月開幕，很受歡迎。
+g 關係代名詞 which 指事物，who 指人；逗號後面用 which，不用 that。
+~what|什麼，沒有範圍。
+~witch|女巫，發音相同。
+%關係代名詞=65|哪一個=35
+b哪一個；（關係代名詞）…的
+
+there|ðer|adv. 副詞|那裡、有（there is / are）
+1there is / are 有|There is a bank on the corner.|轉角有一家銀行。
+2那裡|I'll be there at five.|我五點到那裡。
+g 後面是單數用 there is，複數用 there are。g正確：there is a problem／g錯誤：there has a problem。
+~their|他們的，發音相同。
+~they're|they are 的縮寫，發音相同。
+%有=60|那裡=40
+b那裡；有（there is / are）
+
+who|huː|pron. 代名詞　受詞 whom　所有格 whose|誰、（關係代名詞）…的人
+1誰|Who is in charge?|誰負責？
+2…的人|The man who called is my boss.|打電話來的人是我老闆。
+g who 當主詞用；後面緊接另一個主詞加動詞時，正式用法是 whom。
+~whose|誰的；那個人的。
+~whom|誰（受詞）。
+%…的人=60|誰=40
+b誰；（關係代名詞）…的人
+
+what|wʌt|pron. 代名詞／det. 限定詞|什麼、…的事物
+1什麼|What time is it?|現在幾點？
+2…的事物|This is what I need.|這就是我需要的。
+3What about…? 那…呢？|What about the budget?|那預算呢？
+g what 等於 the thing that，前面不再放名詞。
+~which|哪一個，有範圍。
+~that|那個；關係代名詞前面要有名詞。
+%什麼=70|…的事物=30
+b什麼；…的事物
+
+up|ʌp|adv. 副詞／prep. 介系詞|向上、起來
+1向上|Prices went up last year.|去年物價上漲。
+2up to 最多、取決於|You can save up to 50 percent.|最多可省五成。
+3pick up 領取、接|I'll pick you up at six.|我六點去接你。
+~down|向下，是反義字。
+~upper|上面的。
+%向上=50|片語中=50
+b向上；起來；最多（up to）
+
+some|sʌm|det. 限定詞／pron. 代名詞|一些
+1一些|I need some paper.|我需要一些紙。
+2有些（人、物）|Some of the rooms are full.|有些房間客滿了。
+3Would you like some…? 要不要來點…|Would you like some water?|要喝點水嗎？
+g 多用在肯定句；問句和否定句用 any，但請求或提供時問句可用 some。
+~any|任何。
+~sum|總和，發音相同。
+%一些=100
+b一些
+
+out|aʊt|adv. 副詞／prep. 介系詞|出去、外面、用完
+1外出、出去|He is out of the office today.|他今天不在辦公室。
+2out of 用完|We are out of paper.|我們的紙用完了。
+3find out 查明|I'll find out the price.|我會查出價格。
+~outside|在外面。
+~our|我們的，拼字相似。
+%出去=45|片語中=45|用完=10
+b出去；外面；用完（out of）
+
+no|noʊ|det. 限定詞／adv. 副詞|沒有、不
+1沒有|There are no seats left.|沒有座位了。
+2不（回答）|No, thank you.|不用了，謝謝。
+3禁止…|There is no parking here.|這裡禁止停車。
+g no + 名詞；not 用在動詞。no 等於 not any。
+~not|不。
+~know|知道，發音相同。
+%沒有=65|不=35
+b沒有；不
+
+because|bɪˈkɔːz|conj. 連接詞|因為
+1因為|I'm late because the train stopped.|我遲到是因為火車停了。
+2because of 因為（接名詞）|The game was canceled because of rain.|比賽因雨取消。
+g because + 子句；because of + 名詞。不和 so 同時用。
+~due to|由於，後面接名詞。
+~since|因為；自從。
+%因為=100
+b因為
+
+very|ˈveri|adv. 副詞|非常
+1非常|The staff are very friendly.|員工非常親切。
+2very much 非常|Thank you very much.|非常感謝。
+g very 不能修飾比較級，要用 much：much better。不說 very like，要說 like … very much。
+~vary|變化、有差異，發音相似。
+~too|太（過頭）。
+%非常=100
+b非常
+
+just|dʒʌst|adv. 副詞／adj. 形容詞|剛剛、只是、正好
+1剛剛|I just got your message.|我剛收到你的訊息。
+2只是|I'm just looking, thank you.|我只是看看，謝謝。
+3正好|This is just what I need.|這正好是我需要的。
+4公正的（形容詞）|It was a just decision.|那是公正的決定。
+~only|只有。
+~justice|名詞「正義、公正」。
+%只是=45|剛剛=40|正好=13|公正的=2
+b剛剛；只是；正好
+
+could|kʊd|aux. 助動詞|能夠（can 的過去式）、可以（客氣）
+1Could you…? 可以請你…嗎|Could you send me the file?|可以請你把檔案寄給我嗎？
+2（過去）能夠|I could not find the store.|我當時找不到那家店。
+3可能|It could rain tomorrow.|明天可能會下雨。
+g 後面接原形動詞。could you 比 can you 客氣。
+~can|能夠；可以。
+~would|（客氣）想要；會。
+%客氣請求=45|過去能夠=30|可能=25
+b能夠；可以（客氣）；可能
+
+than|ðæn|conj. 連接詞／prep. 介系詞|比
+1比|This room is larger than mine.|這個房間比我的大。
+2more than 超過|More than 200 people came.|超過兩百人到場。
+3rather than 而不是|I'd like tea rather than coffee.|我想要茶，而不是咖啡。
+g 前面用比較級：larger than、more expensive than。
+~then|然後；當時，拼字相似。
+~as|和…一樣，用 as … as。
+%比=100
+b比
+
+then|ðen|adv. 副詞|然後、那時
+1然後|Turn left, then go straight.|左轉，然後直走。
+2那時|I was living in Japan then.|我那時住在日本。
+3那麼|See you at three, then.|那就三點見。
+~than|比，拼字相似。
+~next|接著；下一個。
+%然後=60|那時=25|那麼=15
+b然後；那時；那麼
+
+into|ˈɪntuː|prep. 介系詞|進入、變成
+1進入|He walked into the room.|他走進房間。
+2變成|They turned the house into a hotel.|他們把房子改成旅館。
+3look into 調查|We will look into the problem.|我們會調查這個問題。
+~in|在…裡面，沒有移動。
+~onto|到…上面。
+%進入=60|變成=20|調查（look into）=20
+b進入；變成
+
+only|ˈoʊnli|adv. 副詞／adj. 形容詞|只有、唯一的
+1只有|The offer is only for members.|這項優惠只限會員。
+2唯一的（形容詞）|This is the only bus to the airport.|這是唯一到機場的公車。
+3not only A but also B 不但 A 而且 B|She is not only smart but also kind.|她不但聰明而且親切。
+~just|只是；剛剛。
+~alone|獨自。
+%只有=75|唯一的=25
+b只有；唯一的
+
+over|ˈoʊvər|prep. 介系詞／adv. 副詞|超過、在…上方、結束
+1超過|Over 500 people came to the show.|超過五百人來看表演。
+2在…上方|There is a light over the table.|桌子上方有一盞燈。
+3結束的|The meeting is over.|會議結束了。
+4在（某段期間）|Sales rose over the past year.|過去一年業績成長了。
+~above|在…上方（不一定正上方）。
+~under|在…下面；少於。
+%超過=40|在…期間=20|在上方=20|結束=20
+b超過；在…上方；結束
+
+any|ˈeni|det. 限定詞／pron. 代名詞／adv. 副詞|任何
+1任何（問句、否定句）|Do you have any questions?|你有任何問題嗎？
+2任一（肯定句）|You can come at any time.|你隨時都可以來。
+3not … any 沒有|There are not any seats left.|沒有座位了。
+~some|一些，多用在肯定句。
+~many|許多，拼字相似。
+%任何=100
+b任何
+
+after|ˈæftər|prep. 介系詞／conj. 連接詞|在…之後
+1在…之後|Let's meet after lunch.|午餐後碰面吧。
+2在…之後（接子句）|Call me after you get home.|你到家後打給我。
+3look after 照顧|Can you look after my dog?|你能照顧我的狗嗎？
+g after 子句講未來時用現在式：after you get home。
+~before|在…之前，是反義字。
+~afterward|之後，副詞。
+%在…之後=100
+b在…之後
+
+where|wer|adv. 副詞／conj. 連接詞|哪裡、…的地方
+1哪裡|Where is the restroom?|洗手間在哪裡？
+2…的地方|This is the hotel where we stayed.|這是我們住過的飯店。
+g 關係詞 where 後面接完整的句子；which 後面的句子會缺一個名詞。
+~were|are 的過去式，拼字相似。
+~wear|穿，發音相同。
+%哪裡=60|…的地方=40
+b哪裡；…的地方
+
+most|moʊst|det. 限定詞／adv. 副詞／pron. 代名詞|大多數、最
+1大多數|Most stores are closed today.|大多數商店今天沒開。
+2最|This is the most popular dish.|這是最受歡迎的菜。
+3most of the …的大部分|Most of the staff live nearby.|大部分員工住在附近。
+4at most 最多|It takes ten minutes at most.|最多花十分鐘。
+g most stores 或 most of the stores，不說 most of stores。
+~almost|幾乎，拼字相似。
+~mostly|副詞「大部分、主要」。
+%最=60|大多數=40
+b大多數；最
+
+should|ʃʊd|aux. 助動詞|應該
+1應該|You should call the bank.|你應該打電話給銀行。
+2（推測）應該會|The package should arrive tomorrow.|包裹明天應該會到。
+3Should you… 萬一、如果|Should you need help, please call us.|如果需要協助，請來電。
+g 後面接原形動詞。Should you need 等於 If you should need。
+~must|必須，語氣較強。
+~shall|（提議）要不要…；（合約）應。
+%應該=75|應該會=20|如果=5
+b應該
+
+much|mʌtʃ|det. 限定詞／adv. 副詞／pron. 代名詞|許多（不可數）、非常
+1多少（錢）|How much is this?|這個多少錢？
+2許多（不可數）|We don't have much time.|我們沒有很多時間。
+3（比較級前）…得多|This one is much better.|這個好多了。
+g much + 不可數名詞；many + 可數複數名詞。
+~many|許多，用於可數名詞。
+~a lot of|許多，可數、不可數都行。
+%許多=60|…得多=40
+b許多（不可數）；…得多
+
+how|haʊ|adv. 副詞|如何、多麼
+1如何|How do I get to the station?|我要怎麼去車站？
+2How much / many 多少|How many people are coming?|有多少人要來？
+3How about…? …怎麼樣？|How about lunch tomorrow?|明天一起吃午餐如何？
+4how long 多久|How long does it take?|要花多久？
+g g正確：What does it look like?／g錯誤：How does it look like?
+~what|什麼。
+~who|誰，拼字相似。
+%如何=60|多少、多久=40
+b如何；多麼
+
+even|ˈiːvn|adv. 副詞／adj. 形容詞|甚至、更加、偶數的
+1甚至|He works even on Sundays.|他甚至星期天也上班。
+2even + 比較級 更加|The new model is even better.|新款更好。
+3even if / though 即使|We will go even if it rains.|即使下雨我們也會去。
+4偶數的（形容詞）|Two and four are even numbers.|二和四是偶數。
+~event|活動，拼字相似。
+~ever|曾經，拼字相似。
+%甚至=60|更加=25|即使=13|偶數的=2
+b甚至；更加
+
+may|meɪ|aux. 助動詞|可能、可以
+1可能|The flight may be late.|班機可能會誤點。
+2可以（允許）|You may use this room.|你可以使用這個房間。
+3May I…? 我可以…嗎？|May I see your ticket?|我可以看一下您的票嗎？
+g 後面接原形動詞；May（大寫）是五月。
+~might|可能，把握較低。
+~maybe|也許，副詞，放句首。
+%可能=60|可以=40
+b可能；可以
+
+here|hɪr|adv. 副詞|這裡
+1這裡|Please sign here.|請在這裡簽名。
+2Here is / are 這是…（給你）|Here is your receipt.|這是您的收據。
+~hear|聽見，發音相同。
+~there|那裡。
+%這裡=80|這是（Here is）=20
+b這裡
+
+many|ˈmeni|det. 限定詞／pron. 代名詞|許多（可數）
+1許多|We have many customers.|我們有很多顧客。
+2how many 多少|How many tickets do you need?|你需要幾張票？
+3as many as 多達|As many as 500 people came.|多達五百人到場。
+g many + 可數複數名詞；much + 不可數名詞。
+~much|許多，用於不可數名詞。
+~any|任何，拼字相似。
+%許多=100
+b許多（可數）
+
+before|bɪˈfɔːr|prep. 介系詞／conj. 連接詞／adv. 副詞|在…之前、以前
+1在…之前|Please arrive before nine.|請在九點前到。
+2在…之前（接子句）|Turn off the lights before you leave.|離開前請關燈。
+3以前（副詞）|I have been here before.|我以前來過這裡。
+~after|在…之後，是反義字。
+~by|最晚在（期限）之前。
+%在…之前=85|以前=15
+b在…之前；以前
+
+such|sʌtʃ|det. 限定詞／pron. 代名詞|這樣的、如此的
+1such as 例如|We sell tools such as hammers.|我們賣工具，例如鐵鎚。
+2如此的|It was such a good movie.|那真是一部好電影。
+3這樣的|Such problems are common.|這樣的問題很常見。
+g such + a + 形容詞 + 名詞；so + 形容詞。
+~so|如此，後面接形容詞或副詞。
+~touch|觸摸，拼字相似。
+%例如（such as）=55|如此的、這樣的=45
+b這樣的；如此的；例如（such as）
+
+through|θruː|prep. 介系詞／adv. 副詞|穿過、透過、直到
+1穿過|We walked through the park.|我們穿過公園。
+2透過|I found the job through a friend.|我透過朋友找到這份工作。
+3（從…）到…為止|We are open Monday through Friday.|我們星期一到五營業。
+~throughout|遍及；整個期間。
+~though|雖然，拼字相似。
+%穿過=40|透過=40|到…為止=20
+b穿過；透過；（從…）到…為止
+
+down|daʊn|adv. 副詞／prep. 介系詞／adj. 形容詞|向下、下降、當機
+1向下|Please sit down.|請坐下。
+2下降|Prices are down this month.|這個月價格下跌。
+3（系統）當機的|The website is down.|網站掛了。
+4沿著|Walk down this street.|沿著這條街走。
+~up|向上，是反義字。
+~town|城鎮，拼字相似。
+%向下=60|下降=25|沿著=10|當機=5
+b向下；下降；（系統）當機的
+
+between|bɪˈtwiːn|prep. 介系詞|在…之間
+1在（兩者）之間|The bank is between the café and the park.|銀行在咖啡店和公園之間。
+2between A and B 從 A 到 B 之間|Please come between two and four.|請在兩點到四點之間來。
+g between 後面用 and 連接，不用 to；三者以上常用 among。
+~among|在（三者以上）之中。
+~behind|在…後面。
+%在…之間=100
+b在…之間
+
+too|tuː|adv. 副詞|太、也
+1太（過頭）|This coat is too expensive.|這件外套太貴了。
+2too … to 太…以至於不能|He was too tired to work.|他累到無法工作。
+3也|I'd like one too.|我也想要一個。
+g 「也」用在肯定句尾；否定句用 either。
+~to|到，發音相同。
+~very|非常，沒有「過頭」的意思。
+%太=65|也=35
+b太；也
+
+still|stɪl|adv. 副詞／adj. 形容詞|仍然、靜止的
+1仍然|Is the job still open?|這個職缺還有嗎？
+2（比較級前）更|This one is better still.|這個更好。
+3不動的（形容詞）|Please stand still.|請站著別動。
+~already|已經。
+~yet|還（沒），用在否定句尾。
+%仍然=95|靜止的=5
+b仍然；靜止的
+
+same|seɪm|adj. 形容詞／pron. 代名詞|相同的
+1相同的|We work in the same building.|我們在同一棟大樓上班。
+2the same as 和…一樣|Your phone is the same as mine.|你的手機和我的一樣。
+3at the same time 同時|They arrived at the same time.|他們同時抵達。
+g 前面要加 the。
+~similar|相似的，用 similar to。
+~some|一些，拼字相似。
+%相同的=100
+b相同的
+
+lot|lɑːt|n. 名詞　複數 lots|很多、（一塊）地
+1a lot of 很多|We have a lot of work today.|我們今天有很多工作。
+2a lot 非常、很多（副詞）|Thanks a lot.|非常感謝。
+3parking lot 停車場|The parking lot is behind the store.|停車場在商店後面。
+g a lot of 可數、不可數都行；要分開寫，不寫 alot。
+~many|許多，用於可數名詞。
+~slot|時段；投幣口，拼字相似。
+%很多=85|停車場（parking lot）=15
+b很多（a lot of）；（一塊）地
+
+both|boʊθ|det. 限定詞／pron. 代名詞|兩者都
+1兩者都|Both stores are open today.|兩家店今天都有開。
+2both A and B A 和 B 都|The hotel is both clean and cheap.|這家飯店又乾淨又便宜。
+g 後面用複數。兩者都不用 neither。
+~either|（兩者之中）任一。
+~booth|攤位；包廂，拼字相似。
+%兩者都=100
+b兩者都
+
+little|ˈlɪtl|adj. 形容詞／det. 限定詞／adv. 副詞　比較級 less – least（量）|小的、一點點、很少
+1a little 一點（有）|I speak a little English.|我會說一點英文。
+2小的|They live in a little town.|他們住在一個小鎮。
+3little 幾乎沒有|There is little time left.|剩下的時間不多了。
+g a little 是「有一點」；little 是「幾乎沒有」。後面接不可數名詞，可數用 a few / few。
+~few|很少，用於可數名詞。
+~small|小的，指尺寸。
+%一點點=60|小的=30|很少=10
+b小的；一點點（a little）；很少
+
+something|ˈsʌmθɪŋ|pron. 代名詞|某事、某物
+1某事、某物|I need to tell you something.|我有事要告訴你。
+2something + 形容詞 …的東西|I want something cold to drink.|我想喝點冰的。
+g 形容詞放後面：something cold，不說 cold something。
+~anything|任何東西，多用於問句和否定句。
+~sometimes|有時候，拼字相似。
+%某事、某物=100
+b某事；某物
+
+another|əˈnʌðər|det. 限定詞／pron. 代名詞|另一個、再一個
+1再一個|Would you like another cup of coffee?|你要再來一杯咖啡嗎？
+2另一個|Let's try another store.|我們去另一家店看看。
+3one another 彼此|The staff help one another.|員工互相幫忙。
+g 後面接單數名詞；接數字時例外：another ten minutes。
+~other|其他的，後面接複數。
+~the other|（兩者中的）另一個。
+%另一個=60|再一個=40
+b另一個；再一個
+
+interest|ˈɪntrəst|n. 名詞／v. 動詞　複數 interests　三態 interest – interested – interested|興趣、利息、使感興趣
+1興趣|Thank you for your interest in our company.|感謝您對本公司感興趣。
+2利息|The interest rate is low.|利率很低。
+3be interested in 對…有興趣|I'm interested in the job.|我對這份工作有興趣。
+g interested 形容人感到有興趣；interesting 形容事物有趣。
+~interesting|有趣的。
+~internet|網際網路，拼字相似。
+%興趣=70|利息=30
+b興趣；利息；使感興趣
+
+each|iːtʃ|det. 限定詞／pron. 代名詞|每個
+1每個|Each room has a phone.|每個房間都有電話。
+2每個（多少錢）|The tickets are ten dollars each.|票每張十美元。
+3each other 互相|They know each other well.|他們彼此很熟。
+g 當單數用：each room has；each of the rooms 動詞也用單數。
+~every|每一個，不能單獨當代名詞。
+~reach|到達，拼字相似。
+%每個=85|互相（each other）=15
+b每個；互相（each other）
+
+late|leɪt|adj. 形容詞／adv. 副詞　比較級 later – latest|遲到的、晚的
+1遲到的|Sorry I'm late.|抱歉我遲到了。
+2晚（副詞）|The store is open late on Fridays.|這家店星期五營業到很晚。
+3late fee 滯納金|You have to pay a late fee.|你得付滯納金。
+g 副詞也是 late；lately 是「最近」。
+~lately|最近。
+~latest|最新的。
+%遲到的=50|晚的=50
+b遲到的；晚的；晚地
+
+different|ˈdɪfrənt|adj. 形容詞|不同的
+1不同的|We have three different sizes.|我們有三種不同的尺寸。
+2different from 和…不同|This model is different from the old one.|這款和舊款不同。
+~difference|名詞「不同、差異」。
+~various|各種的。
+%不同的=100
+b不同的
+
+next|nekst|adj. 形容詞／adv. 副詞|下一個、接下來
+1下一個|The next train leaves at ten.|下一班火車十點開。
+2next to 在…旁邊|The bank is next to the hotel.|銀行在飯店旁邊。
+3接下來（副詞）|What should I do next?|我接下來該做什麼？
+g next week、next month 前面不加介系詞。
+~near|在…附近。
+~following|接下來的。
+%下一個=60|在旁邊（next to）=30|接下來=10
+b下一個；接下來；在…旁邊（next to）
+
+why|waɪ|adv. 副詞|為什麼
+1為什麼|Why is the store closed?|這家店為什麼沒開？
+2Why don't we / you…? 何不…？（提議）|Why don't we meet at noon?|我們中午碰面如何？
+3the reason why …的原因|That is why I called.|這就是我打電話的原因。
+g Why don't you 是提議，不是在問原因。
+~how|如何。
+~what for|為了什麼，口語。
+%為什麼=80|提議=20
+b為什麼
+
+while|waɪl|conj. 連接詞／n. 名詞|當…時、而、一會兒
+1當…時|Please wait while I check.|我查一下，請稍等。
+2而、雖然（對比）|The first floor is quiet, while the second is noisy.|一樓很安靜，而二樓很吵。
+3a while 一會兒（名詞）|It may take a while.|可能要花一點時間。
+g while + 子句或 V-ing；during + 名詞。
+~during|在…期間，後面接名詞。
+~whole|整個的，拼字相似。
+%當…時=65|而、雖然=20|一會兒=15
+b當…時；而；一會兒
+
+every|ˈevri|det. 限定詞|每一個
+1每一個|Every guest gets a free drink.|每位客人都有一杯免費飲料。
+2every day 每天|The shop is open every day.|這家店每天營業。
+3every + 數字 每隔…|The bus comes every ten minutes.|公車每十分鐘一班。
+g 後面接單數名詞和單數動詞。every day 是「每天」，everyday 是形容詞「日常的」。
+~each|每個，可單獨當代名詞。
+~everyday|日常的。
+%每一個=100
+b每一個；每
+
+during|ˈdʊrɪŋ|prep. 介系詞|在…期間
+1在…期間|Please turn off your phone during the show.|表演期間請關手機。
+2during business hours 營業時間內|Call us during business hours.|請在營業時間來電。
+g during + 名詞；while + 子句。講「多久」用 for，不用 during。
+~while|當…時，後面接子句。
+~for|持續（多久）。
+%在…期間=100
+b在…期間
+
+always|ˈɔːlweɪz|adv. 副詞|總是
+1總是|She is always on time.|她總是很準時。
+2as always 一如往常|As always, thank you for your help.|一如往常，謝謝你的幫忙。
+g 放在 be 動詞或助動詞後面、一般動詞前面。
+~usually|通常，頻率較低。
+~never|從不。
+%總是=100
+b總是
+
+since|sɪns|conj. 連接詞／prep. 介系詞|自從、因為
+1自從|I have worked here since 2015.|我從 2015 年起就在這裡工作。
+2因為|Since it is late, let's go home.|既然很晚了，我們回家吧。
+3ever since 從那時起一直|He moved here in May and has been happy ever since.|他五月搬來，從那以後一直很開心。
+g 表示「自從」時，主要子句用現在完成式。since + 起始時間；for + 一段時間。
+~for|持續（多久）。
+~from|從，不強調持續到現在。
+%自從=70|因為=30
+b自從；因為
+
+under|ˈʌndər|prep. 介系詞／adv. 副詞|在…下面、少於、在…中
+1在…下面|The bag is under the table.|包包在桌子下面。
+2少於|Children under five are free.|五歲以下兒童免費。
+3under construction 施工中|The bridge is under construction.|這座橋正在施工。
+4under + 人 在…帶領下|The company grew under her.|公司在她的帶領下成長。
+~below|在…下方；低於。
+~over|在…上方；超過，是反義字。
+%在…中（狀態）=40|在下面=35|少於=25
+b在…下面；少於；在…（狀態）中
+
+few|fjuː|det. 限定詞／pron. 代名詞　比較級 fewer – fewest|幾個、很少
+1a few 幾個|I have a few questions.|我有幾個問題。
+2few 很少、幾乎沒有|Few people know this place.|很少人知道這個地方。
+g 後面接可數複數名詞；a few 是「有幾個」，few 是「幾乎沒有」。
+~little|很少，用於不可數名詞。
+~several|幾個、數個。
+%幾個（a few）=80|很少（few）=20
+b幾個（a few）；很少
+
+bring|brɪŋ|v. 動詞　三態 bring – brought – brought|帶來
+1帶來|Please bring your ID card.|請攜帶身分證。
+2bring up 提出（話題）|He brought up the budget at the meeting.|他在會議上提到預算。
+3bring about 造成|The new manager brought about many changes.|新經理帶來很多改變。
+g bring 是帶到說話者或聽話者這裡；take 是帶離、帶去別處。
+~take|帶去；拿。
+~buy|買，過去式 bought 和 brought 只差一個 r。
+%帶來=100
+b帶來
+
+control|kənˈtroʊl|n. 名詞／v. 動詞　三態 control – controlled – controlled　複數 controls|控制、管制
+1控制（動詞）|This button controls the lights.|這個按鈕控制燈光。
+2控制（名詞）|The problem is under control.|問題已在掌控中。
+3quality control 品質管制|She works in quality control.|她在品管部門工作。
+g 過去式重複 l：controlled。
+~manage|管理。
+~patrol|巡邏，拼字相似。
+%控制（名詞）=60|控制（動詞）=40
+b控制；管制
+
+mine|maɪn|pron. 代名詞／n. 名詞　複數 mines|我的（東西）、礦場
+1我的（東西）|That bag is mine.|那個包包是我的。
+2a friend of mine 我的一個朋友|A friend of mine works there.|我有個朋友在那裡工作。
+3礦場|The town grew up around a coal mine.|這座小鎮圍繞著煤礦發展起來。
+g mine 後面不接名詞；接名詞用 my。
+~my|我的，後面接名詞。
+~mind|介意；頭腦，拼字相似。
+%我的（東西）=92|礦場=8
+b我的（東西）；礦場
+
+myself|maɪˈself|pron. 代名詞|我自己
+1我自己|Let me introduce myself.|讓我自我介紹。
+2by myself 獨自|I went there by myself.|我一個人去那裡。
+3親自（加強語氣）|I fixed it myself.|是我自己修好的。
+g 主詞是 I 時才用 myself；不說 Please call myself，要說 Please call me。
+~me|我（受詞）。
+~mine|我的（東西）。
+%我自己=100
+b我自己
+
+himself|hɪmˈself|pron. 代名詞|他自己
+1他自己|He introduced himself to the team.|他向團隊自我介紹。
+2by himself 獨自|He finished the report by himself.|他獨自完成了報告。
+3親自、本人（加強語氣）|The president himself called me.|總裁親自打給我。
+g 沒有 hisself 這個字。
+~him|他（受詞），指另一個男性。
+~herself|她自己。
+%他自己=100
+b他自己；親自
+
+itself|ɪtˈself|pron. 代名詞|它本身
+1它本身|The house itself is small, but the garden is large.|房子本身小，但花園很大。
+2它自己|The machine turns itself off.|這台機器會自動關機。
+~its|它的。
+~himself|他自己。
+%它本身=100
+b它本身；它自己
+
+ourselves|ɑːrˈselvz|pron. 代名詞|我們自己
+1我們自己|We painted the office ourselves.|我們自己粉刷了辦公室。
+2by ourselves 靠我們自己|We can't do it by ourselves.|我們無法靠自己完成。
+~us|我們（受詞）。
+~themselves|他們自己。
+%我們自己=100
+b我們自己
+
+themselves|ðəmˈselvz|pron. 代名詞|他們自己
+1他們自己|They introduced themselves.|他們做了自我介紹。
+2by themselves 靠他們自己|The new workers can't do it by themselves.|新員工無法獨力完成。
+3本身|The shoes themselves are cheap.|鞋子本身很便宜。
+~them|他們（受詞）。
+~ourselves|我們自己。
+%他們自己=100
+b他們自己；本身
+
+herself|hɜːrˈself|pron. 代名詞|她自己
+1她自己|She taught herself Japanese.|她自學日文。
+2by herself 獨自|She lives by herself.|她一個人住。
+3親自（加強語氣）|The owner herself served us.|老闆親自招呼我們。
+~her|她（受詞）；她的。
+~himself|他自己。
+%她自己=100
+b她自己；親自
