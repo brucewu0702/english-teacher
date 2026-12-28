@@ -35968,3 +35968,657 @@ tent|tent|n. 名詞　複數 tents|帳篷
 ~camp|露營；營地。
 %帳篷=100
 b帳篷
+
+distant|ˈdɪstənt|adj. 形容詞|遙遠的、（親戚）遠房的
+1遙遠的|We could hear distant music.|我們聽得到遠處的音樂。
+2遠房的|She is a distant relative of mine.|她是我的遠房親戚。
+~distance|名詞「距離」。
+~instant|立即的，拼字相似。
+%遙遠的=85|遠房的=15
+b遙遠的；遠房的
+
+stranger|ˈstreɪndʒər|n. 名詞　複數 strangers|陌生人
+1陌生人|Don't share your password with strangers.|不要把密碼告訴陌生人。
+2be no stranger to 對…不陌生|He is no stranger to hard work.|他對辛苦工作並不陌生。
+g stranger 也是 strange（奇怪的）的比較級。
+~foreigner|外國人。
+~strange|奇怪的，形容詞。
+%陌生人=100
+b陌生人
+
+shade|ʃeɪd|n. 名詞／v. 動詞　複數 shades　三態 shade – shaded – shaded|陰涼處、色調、遮簾
+1陰涼處|They are sitting in the shade of a tree.|他們坐在樹蔭下。
+2色調|I like this shade of blue.|我喜歡這種藍色。
+3遮簾|Please pull down the window shade.|請把遮光簾拉下來。
+~shadow|影子。
+~shape|形狀，拼字相似。
+%陰涼處=50|色調=35|遮簾=15
+b陰涼處；色調；遮簾
+
+grain|ɡreɪn|n. 名詞　複數 grains|穀物、（沙、鹽等）粒
+1穀物|The ship is carrying grain.|這艘船載運穀物。
+2whole grain 全穀|This bread is made with whole grains.|這款麵包用全穀製成。
+3一粒|There wasn't a grain of rice left.|一粒米都沒剩。
+~rice|米；飯。
+~gain|獲得，拼字相似。
+%穀物=70|粒=30
+b穀物；（沙、鹽等）粒
+
+situate|ˈsɪtʃueɪt|v. 動詞　三態 situate – situated – situated|使位於
+1be situated in / on / near 位於|The hotel is situated near the beach.|這家飯店位於海灘附近。
+2ideally situated 位置絕佳|The office is ideally situated downtown.|辦公室位於市中心，位置絕佳。
+g 幾乎都用被動 be situated。
+~situation|情況。
+~located|位於，用法相同，較常用。
+%位於=100
+b使位於；位於（be situated）
+
+summarize|ˈsʌməraɪz|v. 動詞　三態 summarize – summarized – summarized|做摘要、總結
+1總結|Let me summarize the main points.|讓我總結重點。
+2摘要說明|The report summarizes last year's sales.|這份報告摘要說明去年的銷售。
+~summary|名詞「摘要」。
+~explain|解釋。
+%做摘要、總結=100
+b做摘要；總結
+
+leap|liːp|v. 動詞／n. 名詞　三態 leap – leaped – leaped　複數 leaps|跳躍、躍升
+1跳躍|The cat leaped onto the table.|貓跳上桌子。
+2躍升（名詞）|Profits took a big leap this year.|今年獲利大幅躍升。
+3leap year 閏年|2028 is a leap year.|2028 年是閏年。
+g 過去式也可用 leapt。
+~jump|跳，日常用語。
+~leak|漏，拼字相似。
+%跳躍=65|躍升=35
+b跳躍；躍升
+
+probability|ˌprɑːbəˈbɪləti|n. 名詞　複數 probabilities|可能性、機率
+1可能性|There is a high probability of rain.|很可能會下雨。
+2in all probability 十之八九|In all probability, the price will rise.|價格十之八九會上漲。
+~probable|很可能的，形容詞。
+~possibility|可能性，不一定很高。
+%可能性、機率=100
+b可能性；機率
+
+leather|ˈleðər|n. 名詞|皮革
+1皮革|These shoes are made of leather.|這雙鞋是皮製的。
+2皮製的|He bought a leather bag.|他買了一個皮包。
+~feather|羽毛，拼字相似。
+~weather|天氣，拼字相似。
+%皮革=100
+b皮革
+
+uncertainty|ʌnˈsɜːrtnti|n. 名詞　複數 uncertainties|不確定（性）
+1不確定性|There is uncertainty about the future.|未來充滿不確定性。
+2economic uncertainty 經濟不確定性|Sales fell because of economic uncertainty.|因經濟前景不明，銷售下滑。
+~uncertain|不確定的，形容詞。
+~certainty|確定（性），是反義字。
+%不確定（性）=100
+b不確定（性）
+
+swear|swer|v. 動詞　三態 swear – swore – sworn|發誓、罵髒話
+1發誓|I swear I sent the email.|我發誓我有寄那封信。
+2罵髒話|Please don't swear in front of customers.|請不要在顧客面前罵髒話。
+~promise|承諾，日常用語。
+~wear|穿，拼字相似。
+%發誓=60|罵髒話=40
+b發誓；罵髒話
+
+refugee|ˌrefjuˈdʒiː|n. 名詞　複數 refugees|難民
+1難民|The group helps refugees find jobs.|這個團體協助難民找工作。
+2refugee camp 難民營|She worked at a refugee camp.|她曾在難民營工作。
+~refuge|避難所。
+~immigrant|移民。
+%難民=100
+b難民
+
+shore|ʃɔːr|n. 名詞　複數 shores|岸
+1岸|We walked along the shore.|我們沿著岸邊散步。
+2off the shore 離岸|The island is just off the shore.|那座島就在離岸不遠處。
+~beach|海灘。
+~store|商店，拼字相似。
+%岸=100
+b岸；岸邊
+
+monthly|ˈmʌnθli|adj. 形容詞／adv. 副詞|每月（的）
+1每月的|The monthly fee is 20 dollars.|月費是二十美元。
+2每月（副詞）|The magazine is published monthly.|這本雜誌每月出刊。
+~month|月份。
+~annual|每年的。
+%每月（的）=100
+b每月（的）
+
+stir|stɜːr|v. 動詞　三態 stir – stirred – stirred|攪拌、激起
+1攪拌|Stir the soup slowly.|慢慢攪拌湯。
+2stir up 激起|The ad stirred up a lot of interest.|這支廣告引起了很多關注。
+~mix|混合。
+~star|星星，拼字相似。
+%攪拌=65|激起=35
+b攪拌；激起
+
+excitement|ɪkˈsaɪtmənt|n. 名詞|興奮
+1興奮|There is a lot of excitement about the new store.|大家對新店開幕很興奮。
+2with excitement 興奮地|The fans shouted with excitement.|粉絲們興奮地大叫。
+~excited|（人）感到興奮的。
+~exciting|（事情）令人興奮的。
+%興奮=100
+b興奮
+
+sigh|saɪ|v. 動詞／n. 名詞　三態 sigh – sighed – sighed　複數 sighs|嘆氣
+p gh 不發音。
+1嘆氣|He sighed and closed the file.|他嘆了口氣，合上檔案。
+2a sigh of relief 鬆一口氣|She breathed a sigh of relief.|她鬆了一口氣。
+~sight|視力；景象，拼字相似。
+~sign|標誌；簽名，拼字相似。
+%嘆氣=100
+b嘆氣
+
+pregnancy|ˈpreɡnənsi|n. 名詞　複數 pregnancies|懷孕
+1懷孕|Don't take this medicine during pregnancy.|懷孕期間不要服用此藥。
+2pregnancy test 驗孕|She took a pregnancy test.|她做了驗孕。
+~pregnant|懷孕的，形容詞。
+~birth|出生。
+%懷孕=100
+b懷孕
+
+experimental|ɪkˌsperɪˈmentl|adj. 形容詞|實驗性的
+1實驗性的|The drug is still experimental.|這種藥還在實驗階段。
+2experimental results 實驗結果|The experimental results were good.|實驗結果良好。
+~experiment|名詞「實驗」。
+~experienced|有經驗的，拼字相似。
+%實驗性的=100
+b實驗性的
+
+institutional|ˌɪnstɪˈtuːʃənl|adj. 形容詞|機構的、制度的
+1機構的|The fund is for institutional investors.|這檔基金是給機構投資人的。
+2制度的|The school needs institutional change.|這所學校需要制度上的改變。
+~institution|機構。
+~individual|個人（的），意思相對。
+%機構的=65|制度的=35
+b機構的；制度的
+
+slice|slaɪs|n. 名詞／v. 動詞　複數 slices　三態 slice – sliced – sliced|一片、切片
+1a slice of 一片|Would you like a slice of pizza?|你要來一片披薩嗎？
+2切片（動詞）|Slice the tomatoes thinly.|把番茄切成薄片。
+~piece|一塊、一件，用途較廣。
+~slide|投影片；滑，拼字相似。
+%一片=70|切片=30
+b一片；切片
+
+wander|ˈwɑːndər|v. 動詞　三態 wander – wandered – wandered|閒逛、走神
+1閒逛|We wandered around the old town.|我們在老城閒逛。
+2走神|My mind wandered during the talk.|聽演講時我走神了。
+~wonder|想知道，拼字相似。
+~walk|走路。
+%閒逛=85|走神=15
+b閒逛；走神
+
+empire|ˈempaɪər|n. 名詞　複數 empires|帝國
+1帝國|The museum has objects from the Roman Empire.|這座博物館有羅馬帝國的文物。
+2business empire 企業王國|She built a fashion empire.|她建立了時尚王國。
+~emperor|皇帝。
+~umpire|（棒球等）裁判，拼字相似。
+%帝國=80|企業王國=20
+b帝國；企業王國
+
+subsequently|ˈsʌbsɪkwəntli|adv. 副詞|隨後
+1隨後|He joined in 2010 and subsequently became manager.|他 2010 年加入，隨後成為經理。
+2（放句首）|Subsequently, the shop moved downtown.|後來這家店搬到市中心。
+~subsequent|隨後的，形容詞。
+~consequently|因此，拼字相似。
+%隨後=100
+b隨後；後來
+
+gentle|ˈdʒentl|adj. 形容詞　比較級 gentler – gentlest|溫和的、輕柔的
+1溫和的|This soap is gentle on your skin.|這款肥皂對皮膚很溫和。
+2輕柔的|He has a gentle voice.|他聲音輕柔。
+~gently|副詞「輕輕地」。
+~gentleman|紳士。
+%溫和的=65|輕柔的=35
+b溫和的；輕柔的
+
+attendance|əˈtendəns|n. 名詞|出席、出席人數
+1出席|Attendance at the meeting is required.|會議必須出席。
+2出席人數|Attendance was higher than last year.|出席人數比去年多。
+~attend|動詞「出席」。
+~attendant|服務人員，拼字相似。
+%出席=55|出席人數=45
+b出席；出席人數
+
+ownership|ˈoʊnərʃɪp|n. 名詞（不可數）|所有權
+1所有權|The ownership of the building has changed.|這棟大樓的所有權已易主。
+2under new ownership 換新老闆|The restaurant is under new ownership.|這家餐廳換了新老闆。
+~owner|所有人。
+~membership|會員資格，字尾相同。
+%所有權=100
+b所有權
+
+qualification|ˌkwɑːlɪfɪˈkeɪʃn|n. 名詞　複數 qualifications|資格、條件
+1資格（用複數）|She has the right qualifications for the job.|她具備這份工作所需的資格。
+2條件|Experience is the main qualification.|經驗是主要條件。
+~qualify|動詞「（使）符合資格」。
+~qualified|有資格的。
+%資格=100
+b資格；條件
+
+functional|ˈfʌŋkʃənl|adj. 形容詞|實用的、可運作的
+1可運作的|The elevator is fully functional again.|電梯已完全恢復運作。
+2實用的|The desk is simple and functional.|這張桌子簡單實用。
+~function|功能；運作。
+~practical|實用的、實際的。
+%功能的、可運作的=65|實用的=35
+b可運作的；實用的
+
+pale|peɪl|adj. 形容詞　比較級 paler – palest|蒼白的、淺色的
+1蒼白的|You look pale. Are you OK?|你臉色蒼白，還好嗎？
+2淺色的|The walls are pale blue.|牆壁是淺藍色的。
+~light|淺色的；輕的。
+~sale|銷售，拼字相似。
+%蒼白的=55|淺色的=45
+b蒼白的；淺色的
+
+stain|steɪn|n. 名詞／v. 動詞　複數 stains　三態 stain – stained – stained|汙漬、弄髒
+1汙漬|There is a coffee stain on my shirt.|我的襯衫上有咖啡漬。
+2弄髒（動詞）|The wine stained the carpet.|紅酒弄髒了地毯。
+~spot|斑點；地點。
+~strain|壓力；拉傷，拼字相似。
+%汙漬=70|弄髒=30
+b汙漬；弄髒
+
+athlete|ˈæθliːt|n. 名詞　複數 athletes|運動員
+1運動員|The athletes are training for the race.|運動員們正在為比賽訓練。
+2professional athlete 職業運動員|He is a professional athlete.|他是職業運動員。
+~athletic|運動的；健壯的。
+~player|選手。
+%運動員=100
+b運動員
+
+tongue|tʌŋ|n. 名詞　複數 tongues|舌頭、語言
+1舌頭|I burned my tongue on the soup.|我喝湯燙到舌頭。
+2mother tongue 母語|Her mother tongue is French.|她的母語是法文。
+~language|語言。
+~tone|語氣；音調，拼字相似。
+%舌頭=80|語言=20
+b舌頭；語言（mother tongue 母語）
+
+server|ˈsɜːrvər|n. 名詞　複數 servers|伺服器、服務生
+1伺服器|The server is down.|伺服器當機了。
+2服務生|Our server was very friendly.|我們的服務生很親切。
+~serve|動詞「服務；供應」。
+~waiter|（男）服務生。
+%伺服器=75|服務生=25
+b伺服器；服務生
+
+structural|ˈstrʌktʃərəl|adj. 形容詞|結構的
+1結構的|The bridge has structural damage.|這座橋有結構損壞。
+2structural engineer 結構工程師|A structural engineer checked the building.|結構工程師檢查了這棟大樓。
+~structure|名詞「結構；建築物」。
+~cultural|文化的，拼字相似。
+%結構的=100
+b結構的
+
+website|ˈwebsaɪt|n. 名詞　複數 websites|網站
+1網站|For details, visit our website.|詳情請上我們的網站。
+2on the website 在網站上|The schedule is on the website.|時刻表在網站上。
+~web page|網頁（單一頁）。
+~site|地點；網站。
+%網站=100
+b網站
+
+fool|fuːl|n. 名詞／v. 動詞　複數 fools　三態 fool – fooled – fooled|傻瓜、愚弄
+1傻瓜|I felt like a fool.|我覺得自己像個傻瓜。
+2愚弄（動詞）|Don't be fooled by the low price.|別被低價騙了。
+~foolish|愚蠢的，形容詞。
+~food|食物，拼字相似。
+%傻瓜=60|愚弄=40
+b傻瓜；愚弄
+
+alongside|əˌlɔːŋˈsaɪd|prep. 介系詞／adv. 副詞|在…旁邊、與…一起
+1與…一起|She worked alongside the design team.|她和設計團隊一起工作。
+2在…旁邊|A truck is parked alongside the building.|一輛卡車停在大樓旁。
+~along|沿著。
+~beside|在…旁邊。
+%與…一起=60|在…旁邊=40
+b在…旁邊；與…一起
+
+unite|juˈnaɪt|v. 動詞　三態 unite – united – united|聯合、團結
+1團結|The team united to solve the problem.|團隊團結起來解決問題。
+2united 聯合的|She works for the United Nations.|她在聯合國工作。
+~unit|單位，拼字相似。
+~union|工會；聯盟。
+%聯合、團結=100
+b聯合；團結
+
+gently|ˈdʒentli|adv. 副詞|輕輕地、溫和地
+1輕輕地|Gently press the button.|輕輕按下按鈕。
+2溫和地|She spoke gently to the child.|她溫和地對孩子說話。
+~gentle|溫和的，形容詞。
+~recently|最近，字尾相似。
+%輕輕地=70|溫和地=30
+b輕輕地；溫和地
+
+compute|kəmˈpjuːt|v. 動詞　三態 compute – computed – computed|計算
+1計算|The software computes the total cost.|這套軟體會計算總成本。
+2cloud computing 雲端運算|We use cloud computing.|我們使用雲端運算。
+~computer|電腦。
+~commute|通勤，拼字相似。
+%計算=100
+b計算
+
+wipe|waɪp|v. 動詞／n. 名詞　三態 wipe – wiped – wiped　複數 wipes|擦、溼紙巾
+1擦|She is wiping the table.|她正在擦桌子。
+2wipe out 徹底摧毀|The storm wiped out the crops.|暴風雨毀了農作物。
+3溼紙巾（名詞）|Clean the screen with a wet wipe.|用溼紙巾清潔螢幕。
+~sweep|掃。
+~pipe|管線，拼字相似。
+%擦=75|徹底摧毀=15|溼紙巾=10
+b擦；溼紙巾
+
+weird|wɪrd|adj. 形容詞　比較級 weirder – weirdest|奇怪的
+1奇怪的|The machine is making a weird noise.|機器發出奇怪的聲音。
+2That's weird. 真奇怪|That's weird. The door was locked.|真奇怪，門剛剛是鎖著的。
+g 口語；拼字是 ei。
+~strange|奇怪的，較中性。
+~wired|有線的，拼字相似。
+%奇怪的=100
+b奇怪的
+
+gaze|ɡeɪz|v. 動詞／n. 名詞　三態 gaze – gazed – gazed|凝視
+1gaze at 凝視|They gazed at the stars.|他們凝望著星星。
+2（名詞）目光|He avoided her gaze.|他避開她的目光。
+~stare|盯著看，可能沒禮貌。
+~glance|瞥一眼。
+%凝視=100
+b凝視
+
+fade|feɪd|v. 動詞　三態 fade – faded – faded|褪色、逐漸消失
+1褪色|The shirt faded in the sun.|襯衫被太陽曬到褪色。
+2逐漸消失|Interest in the product has faded.|大家對這產品的興趣已逐漸消退。
+~disappear|消失。
+~face|臉；面對，拼字相似。
+%逐漸消失=65|褪色=35
+b褪色；逐漸消失
+
+cough|kɔːf|v. 動詞／n. 名詞　三態 cough – coughed – coughed　複數 coughs|咳嗽
+p gh 唸 /f/。
+1have a cough 咳嗽|I have a bad cough.|我咳嗽很嚴重。
+2咳嗽（動詞）|He coughed all night.|他咳了一整晚。
+~sneeze|打噴嚏。
+~tough|困難的，拼字相似。
+%咳嗽=100
+b咳嗽
+
+hypothesis|haɪˈpɑːθəsɪs|n. 名詞　複數 hypotheses|假設、假說
+1假說|The results support our hypothesis.|結果支持我們的假設。
+2test a hypothesis 驗證假設|We need more data to test the hypothesis.|我們需要更多數據驗證這個假設。
+g 複數 hypotheses，字尾唸 /siːz/。
+~theory|理論，證據較充分。
+~emphasis|強調，字尾相似。
+%假設、假說=100
+b假設；假說
+
+royal|ˈrɔɪəl|adj. 形容詞|皇家的
+1皇家的|The royal family visited the city.|王室成員造訪了這座城市。
+2royal treatment 尊榮待遇|Guests get the royal treatment here.|客人在這裡享有尊榮待遇。
+~loyal|忠誠的，拼字相似。
+~royalty|王室成員；版稅。
+%皇家的=100
+b皇家的
+
+theoretical|ˌθiːəˈretɪkl|adj. 形容詞|理論的
+1理論的|The course is more practical than theoretical.|這門課比較重實務，而不是理論。
+2理論上的|This is only a theoretical risk.|這只是理論上的風險。
+~theory|名詞「理論」。
+~practical|實際的，意思相對。
+%理論的=100
+b理論的
+
+curtain|ˈkɜːrtn|n. 名詞　複數 curtains|窗簾、布幕
+1窗簾|Could you close the curtains?|可以把窗簾拉上嗎？
+2布幕|The curtain goes up at eight.|八點開演。
+~blinds|百葉窗。
+~certain|確定的，拼字相似。
+%窗簾=80|布幕=20
+b窗簾；布幕
+
+mayor|ˈmeɪər|n. 名詞　複數 mayors|市長
+1市長|The mayor will open the new library.|市長將為新圖書館揭幕。
+2the mayor of …市長|She is the mayor of a small town.|她是一座小鎮的鎮長。
+~major|主要的；主修，拼字相似。
+~governor|州長。
+%市長=100
+b市長；鎮長
+
+darkness|ˈdɑːrknəs|n. 名詞（不可數）|黑暗
+1黑暗|The power went out, and we sat in darkness.|停電了，我們坐在黑暗中。
+2in complete darkness 一片漆黑|The room was in complete darkness.|房間一片漆黑。
+~dark|黑暗的，形容詞。
+~light|光，意思相對。
+%黑暗=100
+b黑暗
+
+aunt|ænt|n. 名詞　複數 aunts|阿姨、姑姑、伯母、嬸嬸、舅媽
+p 也可唸 /ɑːnt/。
+1阿姨（姑姑等）|My aunt is a nurse.|我阿姨是護理師。
+2Aunt + 名字|Aunt Mary sent us a gift.|瑪麗阿姨送了禮物給我們。
+g 英文不分父系、母系。
+~uncle|叔叔、舅舅等。
+~ant|螞蟻，美式發音相同。
+%阿姨等女性長輩=100
+b阿姨；姑姑；伯母；嬸嬸；舅媽
+
+tournament|ˈtʊrnəmənt|n. 名詞　複數 tournaments|錦標賽、比賽
+1錦標賽|Our company is hosting a golf tournament.|我們公司要主辦高爾夫球賽。
+2win a tournament 贏得比賽|She won the tennis tournament.|她贏得網球錦標賽。
+~match|一場比賽。
+~championship|錦標賽、冠軍賽。
+%錦標賽=100
+b錦標賽
+
+registration|ˌredʒɪˈstreɪʃn|n. 名詞　複數 registrations|登記、報名
+1報名|Registration closes on Friday.|報名週五截止。
+2registration fee 報名費|The registration fee is 30 dollars.|報名費三十美元。
+3car registration 行照|Please show me your car registration.|請出示您的行照。
+~register|動詞「登記、報名」。
+~reservation|預約，拼字相似。
+%登記=55|報名=45
+b登記；報名；註冊
+
+fragment|ˈfræɡmənt|n. 名詞　複數 fragments|碎片
+p 動詞唸 /fræɡˈment/。
+1碎片|Fragments of glass were on the floor.|地板上有玻璃碎片。
+2片段|I heard only fragments of the talk.|我只聽到談話的片段。
+~piece|一塊、一片，日常用語。
+~segment|部分，拼字相似。
+%碎片=65|片段=35
+b碎片；片段
+
+listener|ˈlɪsnər|n. 名詞　複數 listeners|聽眾
+p t 不發音。
+1聽眾|Our show has a million listeners.|我們的節目有一百萬名聽眾。
+2good listener 善於傾聽的人|She is a good listener.|她很善於傾聽。
+~listen|動詞「聽」，用 listen to。
+~audience|觀眾、聽眾（整體）。
+%聽眾=100
+b聽眾；傾聽者
+
+immigration|ˌɪmɪˈɡreɪʃn|n. 名詞（不可數）|移民、入境審查
+1入境審查|It took an hour to get through immigration.|通過入境審查花了一小時。
+2移民|The country changed its immigration laws.|該國修改了移民法。
+~immigrant|移民（人）。
+~customs|海關（檢查物品）。
+%移民=75|入境審查=25
+b移民；入境審查
+
+tender|ˈtendər|adj. 形容詞／n. 名詞／v. 動詞　比較級 tenderer – tenderest　複數 tenders　三態 tender – tendered – tendered|嫩的、溫柔的、投標
+1嫩的|The steak was very tender.|牛排很嫩。
+2投標（名詞）|The city invited tenders for the project.|市府為這項工程公開招標。
+3溫柔的|She gave him a tender smile.|她對他溫柔地笑了笑。
+~bid|投標；出價，美式較常用。
+~tough|（肉）老的；困難的，意思相對。
+%溫柔的=40|嫩的=35|投標=25
+b嫩的；溫柔的；投標
+
+density|ˈdensəti|n. 名詞　複數 densities|密度
+1密度|The city has a high population density.|這座城市人口密度高。
+2low density 低密度|This is a low-density housing area.|這是低密度住宅區。
+~dense|稠密的，形容詞。
+~destiny|命運，拼字相似。
+%密度=100
+b密度
+
+ugly|ˈʌɡli|adj. 形容詞　比較級 uglier – ugliest|醜的、難看的
+1難看的|The old sign is ugly.|那塊舊招牌很難看。
+2（情況）不愉快的|The argument turned ugly.|那場爭執變得很難看。
+~beautiful|美麗的，是反義字。
+~unattractive|不好看的，較委婉。
+%醜的=85|不愉快的=15
+b醜的；難看的；（情況）不愉快的
+
+module|ˈmɑːdʒuːl|n. 名詞　複數 modules|（課程）單元、模組
+1單元|The course has five modules.|這門課有五個單元。
+2模組|The software is sold in separate modules.|這套軟體以獨立模組販售。
+~model|型號；模型，拼字相似。
+~unit|單位；單元。
+%單元=50|模組=50
+b（課程）單元；模組
+
+faithfully|ˈfeɪθfəli|adv. 副詞|忠實地
+1Yours faithfully （英式書信結尾）敬上|The letter ended with "Yours faithfully."|那封信以「敬上」結尾。
+2忠實地|He served the company faithfully for 30 years.|他忠心為公司服務三十年。
+g 英式：開頭是 Dear Sir or Madam 時用 Yours faithfully；知道姓名用 Yours sincerely。
+~faithful|忠實的，形容詞。
+~sincerely|真誠地；（書信結尾）敬上。
+%（書信）敬上=55|忠實地=45
+b忠實地；（英式書信結尾）敬上
+
+autumn|ˈɔːtəm|n. 名詞　複數 autumns|秋天
+p n 不發音。
+1秋天|The leaves turn red in autumn.|樹葉在秋天轉紅。
+2this autumn 今年秋天|The new line comes out this autumn.|新系列今年秋天推出。
+g 美式多用 fall。
+~fall|秋天（美式）；落下。
+~spring|春天。
+%秋天=100
+b秋天
+
+cheek|tʃiːk|n. 名詞　複數 cheeks|臉頰
+1臉頰|Her cheeks turned red.|她的臉頰變紅了。
+2kiss on the cheek 親臉頰|He kissed her on the cheek.|他親了她的臉頰。
+~check|檢查；支票，拼字相似。
+~chin|下巴。
+%臉頰=100
+b臉頰
+
+attachment|əˈtætʃmənt|n. 名詞　複數 attachments|附件、依附（感情）
+1附件|Please open the attachment.|請打開附件。
+2感情|She has a strong attachment to her hometown.|她對家鄉有很深的感情。
+~attach|動詞「附上」。
+~enclosure|（信件的）隨函附件。
+%附件=65|感情=35
+b附件；依附（感情）
+
+holder|ˈhoʊldər|n. 名詞　複數 holders|持有人、支架
+1持有人|Ticket holders can enter at six.|持票者六點可入場。
+2支架、架子|There is a cup holder next to the seat.|座位旁有杯架。
+~hold|動詞「拿；舉辦」。
+~folder|資料夾，拼字相似。
+%持有人=75|支架=25
+b持有人；支架
+
+grin|ɡrɪn|v. 動詞／n. 名詞　三態 grin – grinned – grinned　複數 grins|咧嘴笑
+1咧嘴笑|He grinned when he heard the news.|他聽到消息時咧嘴笑了。
+2with a grin 笑著|"I got the job," she said with a grin.|她笑著說：「我錄取了。」
+~smile|微笑。
+~green|綠色（的），拼字相似。
+%咧嘴笑=100
+b咧嘴笑
+
+rose|roʊz|n. 名詞　複數 roses|玫瑰、（rise 的過去式）上升
+1玫瑰|He bought a dozen roses.|他買了一打玫瑰。
+2上升（rise 的過去式）|Prices rose by five percent.|價格上漲了百分之五。
+~rise|上升（原形）。
+~row|排，拼字相似。
+%上升（rise 的過去式）=60|玫瑰=40
+b玫瑰；上升（rise 的過去式）
+
+noun|naʊn|n. 名詞　複數 nouns|名詞
+1名詞|"Table" is a noun.|table 是名詞。
+2countable noun 可數名詞|"Book" is a countable noun.|book 是可數名詞。
+~pronoun|代名詞。
+~verb|動詞。
+%名詞=100
+b名詞
+
+fortunate|ˈfɔːrtʃənət|adj. 形容詞|幸運的
+1fortunate to 有幸|We are fortunate to have you on our team.|有你加入團隊是我們的榮幸。
+2幸運的|It was fortunate that no one was hurt.|幸好沒有人受傷。
+~fortunately|副詞「幸運地」。
+~lucky|幸運的，日常用語。
+%幸運的=100
+b幸運的
+
+alright|ɔːlˈraɪt|adj. 形容詞／adv. 副詞|沒問題的、還可以的
+1沒問題的|Is it alright if I sit here?|我坐這裡可以嗎？
+2好（回應）|Alright, let's begin.|好，我們開始吧。
+g 正式寫作用 all right（兩個字）較保險。
+~all right|意思相同，較正式的拼法。
+~OK|好、可以，口語。
+%沒問題的=65|好（回應）=35
+b沒問題的；還可以的；好（回應）
+
+lazy|ˈleɪzi|adj. 形容詞　比較級 lazier – laziest|懶惰的、悠閒的
+1懶惰的|He is smart but lazy.|他聰明但懶惰。
+2悠閒的|We had a lazy Sunday at home.|我們在家過了個悠閒的週日。
+~crazy|瘋狂的，拼字相似。
+~hardworking|勤奮的，是反義字。
+%懶惰的=85|悠閒的=15
+b懶惰的；悠閒的
+
+hello|həˈloʊ|int. 感嘆詞／n. 名詞　複數 hellos|哈囉、你好
+1你好|Hello, this is Amy from accounting.|您好，我是會計部的 Amy。
+2say hello to 代為問候|Please say hello to your family.|請代我問候你的家人。
+~hi|嗨，較隨意。
+~goodbye|再見。
+%你好=100
+b哈囉；你好；（電話）喂
+
+hunger|ˈhʌŋɡər|n. 名詞／v. 動詞|飢餓、渴望
+1飢餓|The charity fights world hunger.|這個慈善機構致力消除全球飢餓。
+2hunger for 對…的渴望|She has a hunger for success.|她渴望成功。
+~hungry|飢餓的，形容詞。
+~hanger|衣架，拼字相似。
+%飢餓=80|渴望=20
+b飢餓；渴望
+
+insure|ɪnˈʃʊr|v. 動詞　三態 insure – insured – insured|為…投保
+1為…投保|You should insure your car.|你應該為車子投保。
+2be insured against / for 有投保|The building is insured against fire.|這棟大樓有保火險。
+~insurance|名詞「保險」。
+~ensure|確保，拼字相似。
+%投保=100
+b為…投保
+
+ashamed|əˈʃeɪmd|adj. 形容詞|羞愧的
+1ashamed of 為…感到羞愧|He was ashamed of his mistake.|他為自己的錯誤感到羞愧。
+2ashamed to 不好意思|I'm ashamed to say I forgot.|說來慚愧，我忘了。
+g 不放在名詞前。
+~shame|名詞「羞愧；可惜」。
+~embarrassed|尷尬的，語氣較輕。
+%羞愧的=100
+b羞愧的
+
+blog|blɑːɡ|n. 名詞／v. 動詞　複數 blogs　三態 blog – blogged – blogged|部落格
+1部落格|She writes a travel blog.|她寫旅遊部落格。
+2blog post 部落格文章|I read your blog post.|我讀了你的部落格文章。
+~website|網站。
+~block|街區；阻擋，拼字相似。
+%部落格=100
+b部落格
+
+thirst|θɜːrst|n. 名詞|口渴、渴望
+1口渴|Water is best for thirst.|解渴最好喝水。
+2thirst for 對…的渴望|He has a thirst for knowledge.|他渴求知識。
+~thirsty|口渴的，形容詞。
+~first|第一，拼字相似。
+%口渴=70|渴望=30
+b口渴；渴望
