@@ -13466,3 +13466,1482 @@ g 也寫成兩個字 video conference。
 ~conference|（大型）會議。
 %視訊會議=100
 b視訊會議
+
+have|hæv|v. 動詞　三態 have – had – had　第三人稱單數 has|有、吃喝、已經（完成式）
+1有|We have two offices in Taipei.|我們在台北有兩間辦公室。
+2吃、喝|Let's have lunch together.|我們一起吃午餐吧。
+3have + 過去分詞 已經…（完成式）|I have finished the report.|我已經完成報告了。
+4have to 必須|I have to leave now.|我現在必須離開。
+5have + 人 + 原形動詞 請某人做…|I'll have my assistant call you.|我會請助理打給你。
+g 使役用法：have 人 + 原形動詞；have 物 + 過去分詞（have the car repaired 把車送修）。
+~own|擁有，強調所有權。
+~there is|某處有…；have 是「某人有」。
+%有=40|完成式=30|必須（have to）=15|吃喝等=15
+b有；吃、喝；必須（have to）
+
+get|ɡet|v. 動詞　三態 get – got – gotten / got|得到、變得、到達
+1得到、收到|Did you get my email?|你收到我的信了嗎？
+2變得|It gets dark early in winter.|冬天很早就變暗。
+3到達|What time did you get to the office?|你幾點到辦公室的？
+4去拿、買|Can you get me some coffee?|你可以幫我拿杯咖啡嗎？
+5get + 人 + to 做事 說服、叫某人做…|I got him to help us.|我請他來幫我們。
+g 過去分詞美式用 gotten，英式用 got。
+~receive|收到，較正式。
+~become|變成，較正式。
+%得到=45|變得=25|到達=15|去拿、買=15
+b得到；變得；到達
+
+make|meɪk|v. 動詞　三態 make – made – made|做、製造、使
+1做、製造|This company makes office chairs.|這家公司生產辦公椅。
+2使、讓|The news made her happy.|這個消息讓她很開心。
+3make + 名詞 做（決定、預約等）|I need to make a reservation.|我需要訂位。
+4make it 趕上、能到|I can't make it to the meeting.|我沒辦法參加會議。
+g 使役用法：make 人 + 原形動詞（make me wait），不加 to。
+~do|做（工作、事情）；make 強調「產生出東西」。
+~produce|生產。
+%做、製造=60|使=30|趕上=10
+b做；製造；使
+
+take|teɪk|v. 動詞　三態 take – took – taken|拿、搭乘、花（時間）
+1拿、帶走|Please take an umbrella with you.|請帶把傘。
+2搭乘|I take the train to work.|我搭火車上班。
+3花（時間）|It takes 20 minutes to get there.|到那裡要二十分鐘。
+4take + 名詞 做（休息、照片等）|Let's take a break.|休息一下吧。
+~bring|帶來（往說話的地方）；take 是帶走。
+~spend|花（時間、錢），主詞是人。
+%拿、帶走=35|花（時間）=25|搭乘=15|其他搭配=25
+b拿；帶走；搭乘；花（時間）
+
+come|kʌm|v. 動詞　三態 come – came – come|來
+1來|Can you come to my office?|你可以來我辦公室嗎？
+2come with 附有…|The printer comes with a free cable.|這台印表機附贈一條線。
+3come from 來自…|She comes from Canada.|她來自加拿大。
+4come up with 想出|He came up with a good idea.|他想出一個好點子。
+~go|去，方向相反。
+~arrive|到達。
+%來=70|來自=15|附有、出現等=15
+b來
+
+go|ɡoʊ|v. 動詞　三態 go – went – gone|去、進行
+1去|I go to the gym after work.|我下班後去健身房。
+2進行|The interview went well.|面試很順利。
+3be going to 將要…|We are going to open a new store.|我們要開一家新店。
+4go + V-ing 去做…|They go shopping on Sundays.|他們星期天去購物。
+g have gone to 是「去了還沒回來」；have been to 是「去過」。
+~come|來，方向相反。
+~leave|離開。
+%去=50|將要（be going to）=35|進行=15
+b去；進行；將要（be going to）
+
+say|seɪ|v. 動詞　三態 say – said – said|說、（標示）寫著
+p says 唸 /sez/，said 唸 /sed/。
+1說|She said the meeting was canceled.|她說會議取消了。
+2（標示、信件）寫著|The sign says "No Parking."|牌子上寫著「禁止停車」。
+g say 後面接說的內容；要接人時用 say to 人，或改用 tell 人。
+~tell|告訴，後面直接接人。
+~speak|說（語言）；發言。
+~talk|談話。
+%說=90|寫著=10
+b說
+
+one|wʌn|數詞／pron. 代名詞　複數 ones|一、（同類的）一個
+1一|I have one question.|我有一個問題。
+2（代替前面提過的）一個|This cup is dirty. Can I have a clean one?|這個杯子是髒的，可以給我乾淨的嗎？
+3one of 其中之一|One of our staff will help you.|我們其中一位員工會協助你。
+g one of 後面接複數名詞，動詞用單數。
+~once|一次；曾經。
+~won|win 的過去式，發音相同。
+%一=65|（代替名詞的）一個=35
+b一；（同類的）一個
+
+can|kæn|助動詞　過去式 could|能、可以
+1能、會|I can speak a little Japanese.|我會說一點日文。
+2可以（允許、請求）|Can I sit here?|我可以坐這裡嗎？
+3罐頭（名詞）|He bought a can of soup.|他買了一罐湯。
+g 後面接原形動詞；否定是 cannot 或 can't。
+~could|can 的過去式；請求時更客氣。
+~may|可以（較正式）；可能。
+%能、會=60|可以=37|罐頭=3
+b能；可以
+
+know|noʊ|v. 動詞　三態 know – knew – known|知道、認識
+p k 不發音。
+1知道|Do you know where the station is?|你知道車站在哪裡嗎？
+2認識|I have known her for ten years.|我認識她十年了。
+3let 人 know 告訴某人|Please let me know if you can come.|能來的話請告訴我。
+g 不用進行式，不說 I am knowing。
+~now|現在，拼字相似。
+~learn|學習；得知。
+%知道=85|認識=15
+b知道；認識
+
+more|mɔːr|adj. 形容詞／adv. 副詞|更多的、更
+1更多的|We need more chairs.|我們需要更多椅子。
+2更（構成比較級）|This model is more expensive.|這款比較貴。
+3more than 超過|More than 100 people came.|來了超過一百人。
+g 是 many、much 的比較級。
+~most|最多的；最。
+~less|較少的，是反義字。
+%更多的=55|更=45
+b更多的；更
+
+like|laɪk|v. 動詞／prep. 介系詞　三態 like – liked – liked|喜歡、像
+1喜歡|I like this color.|我喜歡這個顏色。
+2像（介系詞）|It looks like rain.|看起來要下雨了。
+3would like 想要（禮貌）|I would like a cup of tea.|我想要一杯茶。
+g would like 後面接 to + 原形動詞；問 What is it like? 是「它怎麼樣？」
+~alike|相像的，不放在名詞前。
+~as|作為；像…一樣。
+%像=45|喜歡=30|想要（would like）=25
+b喜歡；像；想要（would like）
+
+when|wen|adv. 副詞／conj. 連接詞|什麼時候、當…時
+1什麼時候|When does the store open?|這家店什麼時候開？
+2當…時|Call me when you arrive.|到了打給我。
+g when 引導「當…時」的子句，未來的事用現在式：when you arrive，不用 will arrive。
+~while|當…的時候，強調一段時間；而。
+~where|哪裡，拼字相似。
+%當…時=70|什麼時候=30
+b什麼時候；當…時
+
+think|θɪŋk|v. 動詞　三態 think – thought – thought|想、認為
+1認為|I think the price is too high.|我認為價格太高了。
+2想、考慮|Let me think about it.|讓我想一想。
+3think of 想到|I can't think of his name.|我想不起他的名字。
+g 否定通常放在 think：I don't think it's right.（我覺得不對）
+~thank|謝謝，發音相似。
+~consider|考慮，後面接 V-ing。
+%認為=70|想=30
+b想；認為
+
+time|taɪm|n. 名詞　複數 times|時間、次
+1時間（不可數）|We don't have much time.|我們時間不多。
+2次（可數）|I have been there three times.|我去過那裡三次。
+3on time 準時|The train arrived on time.|火車準時到達。
+g on time 是「準時」；in time 是「及時、來得及」。
+~hour|小時。
+~period|一段時間。
+%時間=80|次=20
+b時間；次
+
+see|siː|v. 動詞　三態 see – saw – seen|看見、見面、了解
+1看見|I can see the sea from here.|我從這裡看得到海。
+2見面、看（醫生）|You should see a doctor.|你應該去看醫生。
+3了解|I see what you mean.|我懂你的意思。
+~look|看（刻意去看），用 look at。
+~watch|觀看（會動的東西）。
+~sea|海，發音相同。
+%看見=55|了解=20|見面=25
+b看見；見面；了解
+
+other|ˈʌðər|adj. 形容詞／pron. 代名詞　複數 others|其他的
+1其他的|Do you have any other questions?|你還有其他問題嗎？
+2the other（兩者中的）另一個|One is red, and the other is blue.|一個是紅的，另一個是藍的。
+3other than 除了…之外|No one other than the staff may enter.|除了員工，其他人不能進入。
+g other 後面接複數名詞；單數用 another。
+~another|另一個，後面接單數。
+~others|其他人、其他東西（當代名詞用）。
+%其他的=80|另一個=20
+b其他的
+
+good|ɡʊd|adj. 形容詞　比較級 better – best|好的
+1好的|This is a good restaurant.|這是家好餐廳。
+2be good at 擅長|She is good at math.|她擅長數學。
+3有效的（票券）|This coupon is good for one week.|這張優惠券有效一週。
+g good 是形容詞，副詞是 well。
+~well|好地；健康的。
+~goods|商品，固定用複數。
+%好的=92|有效的=3|擅長=5
+b好的
+
+people|ˈpiːpl|n. 名詞（複數）|人們
+1人們|Many people work from home now.|現在很多人在家工作。
+2數字 + people …個人|The room holds 50 people.|這個房間可以容納五十人。
+g people 本身就是複數，動詞用複數；單數是 person。
+~person|（一個）人。
+~persons|人（複數），只用在法律、公告。
+%人們=95|民族=5
+b人們
+
+year|jɪr|n. 名詞　複數 years|年
+1年|She joined the company last year.|她去年進公司。
+2…歲|My son is five years old.|我兒子五歲。
+g 當形容詞時用單數並加連字號：a five-year contract（五年合約）。
+~yearly|每年的。
+~ear|耳朵，拼字相似。
+%年=85|…歲=15
+b年
+
+well|wel|adv. 副詞／adj. 形容詞　比較級 better – best|很好地、健康的
+1很好地|The team works well together.|這個團隊合作得很好。
+2健康的|I don't feel well today.|我今天不舒服。
+3as well 也|I'd like some soup as well.|我也想要一點湯。
+4嗯、這個嘛（開頭語）|Well, let me check.|嗯，我查一下。
+g as well as 是「以及」。
+~good|好的，形容詞。
+~will|將要；遺囑，拼字相似。
+%很好地=55|也、以及=20|開頭語=17|健康的=8
+b很好地；健康的
+
+come up|ˌkʌm ˈʌp|v. 動詞片語　三態 come up – came up – come up|（事情）突然發生、即將到來
+1突然發生|Something came up, so I have to cancel.|臨時有事，所以我得取消。
+2即將到來|The holidays are coming up.|假期快到了。
+g 想出點子要說 come up with。
+~come up with|想出（點子）。
+~show up|出現、到場。
+%突然發生=50|即將到來=50
+b突然發生；即將到來
+
+work|wɜːrk|v. 動詞／n. 名詞　三態 work – worked – worked|工作、運作
+1工作（動詞）|He works for a bank.|他在銀行工作。
+2（機器）運作、有效|The printer isn't working.|印表機壞了。
+3工作（名詞，不可數）|I have a lot of work today.|我今天有很多工作。
+4作品（名詞，可數）|The museum shows works by local artists.|博物館展出當地藝術家的作品。
+g 指「工作」時不可數，不說 a work；要數就用 a job。
+~job|工作、職務，可數。
+~walk|走路，發音相似。
+%工作=75|運作=20|作品=5
+b工作；運作；作品
+
+use|juːz|v. 動詞／n. 名詞　三態 use – used – used|使用
+p 動詞唸 /juːz/；名詞唸 /juːs/。
+1使用（動詞）|You can use this computer.|你可以用這台電腦。
+2用途、使用（名詞）|The room is for staff use only.|這個房間只供員工使用。
+3used to 以前常…|I used to live in Tokyo.|我以前住在東京。
+g used to + 原形動詞是「以前常…」；be used to + V-ing 是「習慣…」。
+~usage|使用量；用法。
+~apply|應用；申請。
+%使用=80|以前常（used to）=20
+b使用；以前常（used to）
+
+now|naʊ|adv. 副詞|現在
+1現在|The office is closed now.|辦公室現在沒開。
+2right now 現在、馬上|I'm busy right now.|我現在很忙。
+3now that 既然|Now that you are here, let's start.|既然你來了，我們開始吧。
+~know|知道，拼字相似。
+~currently|目前，較正式。
+%現在=100
+b現在
+
+also|ˈɔːlsoʊ|adv. 副詞|也
+1也|She also speaks French.|她也會說法文。
+2not only A but also B 不只 A，還有 B|He is not only smart but also kind.|他不只聰明，人也很好。
+g 放在一般動詞前、be 動詞後；放句尾要用 too 或 as well。
+~too|也；太，放句尾。
+~either|否定句的「也」。
+%也=100
+b也
+
+look|lʊk|v. 動詞／n. 名詞　三態 look – looked – looked|看、看起來
+1look at 看…|Please look at the chart.|請看這張圖表。
+2看起來|You look tired.|你看起來很累。
+3look for 尋找|I'm looking for my keys.|我在找鑰匙。
+4look forward to 期待|I look forward to meeting you.|我期待和你見面。
+g look forward to 的 to 是介系詞，後面接 V-ing。
+~see|看見。
+~watch|觀看。
+%看=50|看起來=25|尋找=15|期待等=10
+b看；看起來
+
+want|wɑːnt|v. 動詞　三態 want – wanted – wanted|想要
+1想要|I want a new phone.|我想要一支新手機。
+2want to 想要做…|Do you want to join us?|你想加入我們嗎？
+3want + 人 + to 要某人做…|My boss wants me to finish it today.|老闆要我今天完成。
+g 不用 that 子句，不說 I want that you…。
+~would like|想要，較禮貌。
+~won't|will not 的縮寫，發音相似。
+%想要=100
+b想要
+
+give|ɡɪv|v. 動詞　三態 give – gave – given|給
+1給|Please give me your name.|請告訴我你的名字。
+2give + 名詞 做（演講、簡報等）|She gave a great speech.|她做了很棒的演講。
+3give up 放棄|Don't give up.|不要放棄。
+g give 人 東西 = give 東西 to 人。
+~offer|提供、提議給。
+~provide|提供，用 provide 人 with 物。
+%給=80|做（演講等）=12|放棄=8
+b給
+
+first|fɜːrst|adj. 形容詞／adv. 副詞|第一的、首先
+1第一的|This is my first day at work.|今天是我第一天上班。
+2首先|First, turn on the power.|首先，打開電源。
+3at first 起初|At first, I didn't like the job.|起初我不喜歡這份工作。
+g at first 是「起初（後來不同）」；first 是「首先」。
+~firstly|第一點，列舉時用。
+~last|最後的，是反義字。
+%第一的=70|首先=30
+b第一的；首先
+
+new|nuː|adj. 形容詞　比較級 newer – newest|新的
+1新的|We bought a new copier.|我們買了一台新影印機。
+2new to 剛接觸…|I'm new to this job.|我剛接這份工作。
+~news|新聞，不可數。
+~knew|know 的過去式，發音相同。
+~old|舊的，是反義字。
+%新的=100
+b新的
+
+way|weɪ|n. 名詞　複數 ways|方法、路
+1方法|There is a better way to do this.|有更好的方法做這件事。
+2路、方向|Could you tell me the way to the station?|可以告訴我去車站怎麼走嗎？
+3on the way 在路上|He is on the way to the office.|他正在來辦公室的路上。
+4by the way 順便一提|By the way, the meeting is at two.|順便一提，會議是兩點。
+~away|離開、在遠處。
+~method|方法，較正式。
+%方法=65|路=35
+b方法；路
+
+find|faɪnd|v. 動詞　三態 find – found – found|找到、覺得
+1找到|I can't find my wallet.|我找不到錢包。
+2覺得|I find this book useful.|我覺得這本書很有用。
+3find out 查明|Please find out when he will arrive.|請查一下他什麼時候到。
+g 過去式 found 和動詞 found（創立，過去式 founded）拼字相同。
+~look for|尋找，強調過程；find 是找到。
+~fine|好的；罰款，拼字相似。
+%找到=75|覺得=15|查明=10
+b找到；覺得
+
+day|deɪ|n. 名詞　複數 days|日、天
+1日、天|The store is open seven days a week.|這家店每週營業七天。
+2the day after tomorrow 後天|We leave the day after tomorrow.|我們後天出發。
+3day off 休假日|Friday is my day off.|星期五我休假。
+~date|日期。
+~daily|每天的。
+%日、天=100
+b日；天
+
+thing|θɪŋ|n. 名詞　複數 things|東西、事情
+1事情|I have many things to do.|我有很多事要做。
+2東西|Please put your things in the locker.|請把東西放進置物櫃。
+~think|想，發音相似。
+~something|某事物。
+%事情=65|東西=35
+b東西；事情
+
+need|niːd|v. 動詞／n. 名詞　三態 need – needed – needed　複數 needs|需要
+1需要（動詞）|We need more time.|我們需要更多時間。
+2need to 必須|You need to sign here.|你必須在這裡簽名。
+3需求（名詞）|We can meet your needs.|我們能滿足您的需求。
+g need + V-ing 有被動意思：The car needs washing.（車子該洗了）
+~necessary|必要的。
+~want|想要；need 是非有不可。
+%需要=85|需求=15
+b需要；需求
+
+right|raɪt|adj. 形容詞／adv. 副詞／n. 名詞　複數 rights|正確的、右邊、權利
+1正確的|That is the right answer.|那是正確答案。
+2右邊的、向右|Turn right at the bank.|在銀行右轉。
+3right + 副詞 就、立刻|I'll be right back.|我馬上回來。
+4權利|You have the right to ask for a refund.|你有權利要求退款。
+~light|光；輕的，發音要分清楚。
+~write|寫，發音相同。
+~wrong|錯的，是反義字。
+%正確的=45|右邊=20|就、立刻=25|權利=10
+b正確的；右邊；權利
+
+back|bæk|adv. 副詞／n. 名詞　複數 backs|回來、後面、背部
+1回來、回去|I'll call you back later.|我晚點回電給你。
+2後面|There are seats in the back.|後面有座位。
+3背部|My back hurts.|我背痛。
+~front|前面，是反義字。
+~bag|袋子，發音相似。
+%回來=65|後面=25|背部=10
+b回來；後面；背部
+
+mean|miːn|v. 動詞　三態 mean – meant – meant|意思是
+p 過去式 meant 唸 /ment/。
+1意思是|What does this word mean?|這個字是什麼意思？
+2mean to 打算、故意|I didn't mean to be late.|我不是故意遲到的。
+3刻薄的（形容詞）|Don't be mean to him.|別對他刻薄。
+~means|方法、工具，by means of 是「藉由」。
+~average|平均（日常用語）；mean 在統計學指「平均數」。
+%意思是=85|打算=10|刻薄的=5
+b意思是；打算
+
+last|læst|adj. 形容詞／v. 動詞　三態 last – lasted – lasted|上一個、最後的、持續
+1上一個|I met him last week.|我上週見過他。
+2最後的|This is the last bus.|這是最後一班公車。
+3持續（動詞）|The meeting lasted two hours.|會議持續兩小時。
+g last week 前面不加介系詞；the last week 是「最後一週／過去這一週」。
+~latest|最新的，不是「最後的」。
+~past|過去的。
+%上一個=55|最後的=30|持續=15
+b上一個；最後的；持續
+
+child|tʃaɪld|n. 名詞　複數 children|小孩
+p 複數 children 唸 /ˈtʃɪldrən/。
+1小孩|This ticket is for one child.|這張是一張兒童票。
+2children 小孩（複數）|Every child gets a free drink.|每個小孩都能免費喝一杯飲料。
+g 複數不規則：children，不說 childs。
+~kid|小孩，較口語。
+~adult|成人。
+%小孩=100
+b小孩
+
+tell|tel|v. 動詞　三態 tell – told – told|告訴
+1告訴|Please tell me your phone number.|請告訴我你的電話號碼。
+2tell + 人 + to 叫某人做…|She told me to wait here.|她叫我在這裡等。
+3tell A from B 分辨 A 和 B|I can't tell the real one from the copy.|我分不出真品和複製品。
+g 後面直接接人，不加 to：tell me，不說 tell to me。
+~say|說，後面接內容。
+~teller|銀行櫃員。
+%告訴=85|叫某人做=10|分辨=5
+b告訴
+
+really|ˈriːəli|adv. 副詞|真的、非常
+1非常|The food is really good.|食物非常好吃。
+2真的|Do you really want to go?|你真的想去嗎？
+g not really 是「不太…」：Not really.（不太是）
+~real|真的，形容詞。
+~very|非常，不能直接修飾動詞；really 可以。
+%非常=50|真的=50
+b真的；非常
+
+call|kɔːl|v. 動詞／n. 名詞　三態 call – called – called　複數 calls|打電話、稱為
+1打電話（動詞）|Please call me tomorrow.|請明天打電話給我。
+2電話（名詞）|You have a call on line two.|二線有你的電話。
+3稱為|The new product is called EasyClean.|新產品叫做 EasyClean。
+4call off 取消|They called off the meeting.|他們取消了會議。
+g 後面直接接人，不加 to：call me。
+~phone|電話；打電話。
+~name|命名。
+%打電話=55|電話=25|稱為=20
+b打電話；電話；稱為
+
+company|ˈkʌmpəni|n. 名詞　複數 companies|公司、陪伴
+1公司|She works for a small company.|她在小公司工作。
+2陪伴（不可數）|I enjoyed your company.|很高興有你陪伴。
+~firm|公司、事務所。
+~accompany|動詞「陪同」。
+~campaign|（宣傳）活動，拼字相似。
+e 拉丁文 com-（一起）+ panis（麵包），一起吃麵包的人。
+%公司=97|陪伴=3
+b公司
+
+show|ʃoʊ|v. 動詞／n. 名詞　三態 show – showed – shown　複數 shows|給…看、顯示、表演
+1給…看、出示|Please show your ticket.|請出示票券。
+2顯示|The report shows a rise in sales.|報告顯示業績上升。
+3表演、節目（名詞）|The show starts at eight.|表演八點開始。
+4show up 出現、到場|Only five people showed up.|只有五個人到場。
+~exhibit|展示；展覽品。
+~shower|淋浴；陣雨。
+%給…看=40|顯示=35|表演=25
+b給…看；顯示；表演
+
+life|laɪf|n. 名詞　複數 lives|生活、生命
+1生活|She enjoys city life.|她喜歡都市生活。
+2生命|He saved my life.|他救了我的命。
+3（產品的）使用時間|This battery has a long life.|這顆電池很耐用。
+g 複數 lives 唸 /laɪvz/；動詞 live 的第三人稱 lives 唸 /lɪvz/。
+~live|住、活著，動詞唸 /lɪv/。
+~lifetime|一生。
+%生活=65|生命=30|使用時間=5
+b生活；生命
+
+man|mæn|n. 名詞　複數 men|男人
+1男人|A man is standing by the door.|一名男子站在門邊。
+2young man 年輕男子|The young man is carrying a box.|那個年輕男子搬著箱子。
+g 複數 men 唸 /men/，母音不同。
+~woman|女人。
+~human|人類。
+%男人=95|人類=5
+b男人
+
+change|tʃeɪndʒ|v. 動詞／n. 名詞　三態 change – changed – changed　複數 changes|改變、零錢
+1改變、更換|We changed the meeting time.|我們更改了會議時間。
+2改變（名詞）|There is a change in the schedule.|行程有變動。
+3零錢（不可數）|Do you have change for a dollar?|你有一美元的零錢可以換嗎？
+4換（車、衣服）|You need to change trains here.|你要在這裡換車。
+~chance|機會，拼字相似。
+~exchange|交換；換貨。
+%改變=90|零錢=10
+b改變；更換；零錢
+
+place|pleɪs|n. 名詞／v. 動詞　複數 places　三態 place – placed – placed|地方、放置
+1地方|This is a good place to eat.|這是吃飯的好地方。
+2take place 舉行、發生|The event takes place in May.|活動在五月舉行。
+3放置|Please place your bag on the table.|請把包包放在桌上。
+4place an order 下訂單|I'd like to place an order.|我想下訂單。
+g take place 不用被動，不說 is taken place。
+~plate|盤子，拼字相似。
+~replace|更換。
+%地方=65|舉行（take place）=15|放置=20
+b地方；放置
+
+long|lɔːŋ|adj. 形容詞／adv. 副詞　比較級 longer – longest|長的、久
+1長的|There is a long line.|隊伍很長。
+2久|How long will it take?|要花多久？
+3as long as 只要|You can stay as long as you like.|你想待多久都可以。
+4no longer 不再|This model is no longer available.|這款已經買不到了。
+~length|名詞「長度」。
+~along|沿著，拼字相似。
+%長的=45|久=55
+b長的；久
+
+feel|fiːl|v. 動詞　三態 feel – felt – felt|覺得、感覺
+1感覺|I feel tired today.|我今天覺得很累。
+2認為|We feel that the plan is too risky.|我們認為這個計畫風險太高。
+3feel like + V-ing 想要…|I don't feel like cooking tonight.|我今晚不想煮飯。
+4feel free to 請隨意…|Please feel free to call me.|請隨時打給我。
+g 後面接形容詞：feel good，不說 feel well（除非指身體健康）。
+~fill|填滿，發音相似。
+~fall|跌落，過去式 fell，和 felt 不同。
+%感覺=75|認為=25
+b覺得；感覺
+
+problem|ˈprɑːbləm|n. 名詞　複數 problems|問題
+1問題、麻煩|There is a problem with my order.|我的訂單有問題。
+2No problem. 沒問題、不客氣|"Can you help me?" "No problem."|「你可以幫我嗎？」「沒問題。」
+g 說「…的問題」用 problem with。
+~question|（要回答的）問題。
+~issue|議題；問題；（刊物的）一期。
+%問題=100
+b問題；麻煩
+
+write|raɪt|v. 動詞　三態 write – wrote – written|寫
+p w 不發音。
+1寫|Please write your name here.|請在這裡寫名字。
+2write down 寫下|I wrote down the address.|我把地址寫下來了。
+3write to 寫信給|I am writing to ask about the job.|我寫信來詢問這份工作。
+~right|正確的；右邊，發音相同。
+~writing|寫作；in writing 是「以書面形式」。
+%寫=100
+b寫
+
+great|ɡreɪt|adj. 形容詞　比較級 greater – greatest|很棒的、大的
+1很棒的|That's a great idea.|那是個很棒的主意。
+2大量的、很大的|It was a great success.|那是很大的成功。
+~grate|刨絲；爐柵，發音相同。
+~large|大的，指尺寸、數量。
+~greet|迎接、打招呼，拼字相似。
+%很棒的=65|大的=35
+b很棒的；大的
+
+try|traɪ|v. 動詞／n. 名詞　三態 try – tried – tried|嘗試、試
+1try to 努力做…|I will try to finish today.|我會盡量今天完成。
+2試用、品嘗|Would you like to try our new coffee?|您想試試我們的新咖啡嗎？
+3try on 試穿|Can I try on this jacket?|我可以試穿這件外套嗎？
+g try to + 動詞是「努力去做」；try + V-ing 是「試試看」。
+~attempt|嘗試，較正式。
+~tray|托盤，拼字相似。
+%努力做=60|試=40
+b嘗試；試
+
+leave|liːv|v. 動詞／n. 名詞　三態 leave – left – left|離開、留下、休假
+1離開|The train leaves at nine.|火車九點開。
+2留下、忘了帶|I left my phone at home.|我把手機忘在家裡。
+3讓…保持|Please leave the door open.|請讓門開著。
+4休假（名詞）|She is on sick leave.|她請病假。
+g leave for + 地點是「前往」：leave for Tokyo（出發去東京）。
+~live|住，發音要分清楚。
+~left|左邊；leave 的過去式。
+%離開=50|留下=30|休假=10|讓…保持=10
+b離開；留下；休假
+
+number|ˈnʌmbər|n. 名詞　複數 numbers|號碼、數量
+1號碼|What is your phone number?|你的電話號碼是幾號？
+2數量|The number of visitors is growing.|訪客數量正在增加。
+3a number of 許多|A number of people complained.|很多人抱怨。
+g a number of + 複數名詞，動詞用複數；the number of + 複數名詞，動詞用單數。
+~amount|量，接不可數名詞。
+~figure|數字；人物。
+%號碼=45|數量=55
+b號碼；數量
+
+own|oʊn|adj. 形容詞／v. 動詞　三態 own – owned – owned|自己的、擁有
+1自己的|She has her own office.|她有自己的辦公室。
+2擁有（動詞）|He owns two restaurants.|他擁有兩家餐廳。
+3on one's own 獨自|I did it on my own.|我自己一個人完成的。
+g 自己的前面要有所有格：my own，不說 an own。
+~owe|欠，拼字相似。
+~owner|擁有者。
+%自己的=75|擁有=25
+b自己的；擁有
+
+part|pɑːrt|n. 名詞　複數 parts|部分、零件
+1部分|This is the best part of the trip.|這是旅程最棒的部分。
+2零件|We ordered a new part for the machine.|我們替機器訂了新零件。
+3take part in 參加|Over 50 people took part in the event.|超過五十人參加了活動。
+~apart|分開地；a part 是「一部分」。
+~party|派對；（合約的）一方。
+%部分=80|零件=12|參加=8
+b部分；零件
+
+point|pɔɪnt|n. 名詞／v. 動詞　複數 points　三態 point – pointed – pointed|重點、點、指
+1重點、論點|That's a good point.|你說得很有道理。
+2分數、點數|You earn one point for each dollar.|每消費一美元累積一點。
+3指（動詞）|A woman is pointing at the screen.|一名女子正指著螢幕。
+4point out 指出|He pointed out a mistake.|他指出一個錯誤。
+~appoint|任命，拼字相似。
+~dot|圓點。
+%重點=55|點數、時刻等=25|指=20
+b重點；點；指
+
+help|help|v. 動詞／n. 名詞　三態 help – helped – helped|幫助
+1幫助（動詞）|Can you help me with this box?|你可以幫我搬這個箱子嗎？
+2幫助（名詞，不可數）|Thank you for your help.|謝謝你的幫忙。
+3help yourself to 請自行取用|Please help yourself to coffee.|咖啡請自行取用。
+g help 人 (to) 做事，to 可以省略；help 人 with 事物。
+~assist|協助，較正式。
+~helpful|有幫助的。
+%幫助（動詞）=70|幫助（名詞）=30
+b幫助
+
+ask|æsk|v. 動詞　三態 ask – asked – asked|問、要求
+1問|May I ask you a question?|我可以問你一個問題嗎？
+2ask + 人 + to 請某人做…|She asked me to call back.|她請我回電。
+3ask for 要求|He asked for a refund.|他要求退款。
+g 後面直接接人，不加 to：ask me。
+~request|請求，較正式。
+~require|要求、需要。
+%問=50|請某人做=30|要求=20
+b問；要求
+
+meet|miːt|v. 動詞　三態 meet – met – met|見面、開會、符合
+1見面、認識|Nice to meet you.|很高興認識你。
+2開會|The team meets every Monday.|團隊每週一開會。
+3符合、滿足|This product meets our needs.|這項產品符合我們的需求。
+4meet a deadline 趕上期限|We must meet the deadline.|我們必須趕上截止期限。
+~meat|肉，發音相同。
+~meeting|會議。
+%見面=65|符合、滿足=20|開會=15
+b見面；開會；符合
+
+start|stɑːrt|v. 動詞／n. 名詞　三態 start – started – started　複數 starts|開始
+1開始（動詞）|The class starts at seven.|課七點開始。
+2start + V-ing / to 開始做…|I started working here in May.|我五月開始在這裡工作。
+3開始（名詞）|We had a good start.|我們有好的開始。
+~begin|開始，較正式。
+~star|星星；明星，拼字相似。
+%開始（動詞）=85|開始（名詞）=15
+b開始
+
+talk|tɔːk|v. 動詞／n. 名詞　三態 talk – talked – talked　複數 talks|談話、演講
+p l 不發音。
+1談話|I need to talk to my manager.|我需要跟經理談談。
+2演講（名詞）|She gave a talk on safety.|她做了一場關於安全的演講。
+g talk to / with 人；talk about 事。
+~speak|說話，較正式；說（語言）。
+~take|拿，拼字相似。
+%談話=85|演講=15
+b談話；演講
+
+put|pʊt|v. 動詞　三態 put – put – put|放
+1放|Put the box on the table.|把箱子放在桌上。
+2put off 延後|They put off the meeting.|他們延後了會議。
+3put on 穿上|He put on his coat.|他穿上外套。
+4put together 組裝、整理|She put together a report.|她整理出一份報告。
+g 三態同形：put, put, put。
+~place|放置，較正式。
+~postpone|延後，等於 put off。
+%放=70|穿上=10|延後=10|組裝等=10
+b放
+
+become|bɪˈkʌm|v. 動詞　三態 become – became – become|變成、成為
+1成為|She became a manager last year.|她去年當上經理。
+2變得|It is becoming more popular.|它變得越來越受歡迎。
+~get|變得，較口語。
+~come|來。
+%成為=50|變得=50
+b變成；成為
+
+country|ˈkʌntri|n. 名詞　複數 countries|國家、鄉下
+1國家|We sell to over 30 countries.|我們銷售到三十多個國家。
+2the country 鄉下|They have a house in the country.|他們在鄉下有一棟房子。
+~county|縣、郡，少一個 r。
+~countryside|鄉間。
+%國家=90|鄉下=10
+b國家；鄉下
+
+old|oʊld|adj. 形容詞　比較級 older – oldest|老的、舊的
+1舊的|The old printer is still working.|舊印表機還能用。
+2老的|He is older than me.|他年紀比我大。
+3…歲|How old is your company?|你們公司成立多久了？
+~former|以前的，指職位。
+~cold|冷的，拼字相似。
+%舊的=40|老的=35|…歲=25
+b老的；舊的
+
+school|skuːl|n. 名詞　複數 schools|學校
+1學校|The school is near the park.|學校在公園附近。
+2graduate school 研究所|He is in graduate school.|他在念研究所。
+g go to school（去上學）不加 the；go to the school 是「去那所學校（辦事）」。
+~college|大學、學院。
+~scholar|學者，拼字相似。
+%學校=100
+b學校
+
+high|haɪ|adj. 形容詞／adv. 副詞　比較級 higher – highest|高的
+1（價格、程度）高的|The price is too high.|價格太高了。
+2（位置）高的|Put it on a high shelf.|把它放在高的架子上。
+g 形容人的身高用 tall，不用 high。
+~tall|（人、建築物）高的。
+~highly|非常地，抽象用法：highly recommended（強力推薦）。
+%程度高的=75|位置高的=25
+b高的
+
+off|ɔːf|adv. 副詞／prep. 介系詞|關掉、離開、休假、折扣
+1關掉|Please turn off the lights.|請關燈。
+2離開、從…下來|He got off the bus.|他下了公車。
+3休假|I have Monday off.|我星期一休假。
+4…折扣|All shoes are 20 percent off.|所有鞋子打八折。
+g 20 percent off 是「減 20%」，中文是「八折」，不是「兩折」。
+~of|…的，只差一個 f。
+~on|在…上；開著，是反義字。
+%離開=45|關掉=20|休假=15|折扣=20
+b關掉；離開；休假；折扣
+
+end|end|n. 名詞／v. 動詞　複數 ends　三態 end – ended – ended|結束、末端
+1結束、末尾|Please finish it by the end of the week.|請在這週結束前完成。
+2末端|The office is at the end of the hall.|辦公室在走廊盡頭。
+3結束（動詞）|The sale ends on Sunday.|特賣星期天結束。
+4end up 最後…|We ended up taking a taxi.|我們最後搭了計程車。
+g in the end 是「最後、終於」；at the end of 是「在…的結尾」。
+~finish|完成。
+~and|和，發音相似。
+%結束（名詞）=55|結束（動詞）=30|末端=15
+b結束；末端
+
+live|lɪv|v. 動詞／adj. 形容詞　三態 live – lived – lived|住、現場的
+p 動詞唸 /lɪv/；形容詞「現場的」唸 /laɪv/。
+1住|I live near the station.|我住在車站附近。
+2現場的（形容詞）|The café has live music on Fridays.|這家咖啡館星期五有現場音樂。
+3活著|Fish cannot live without water.|魚沒有水不能活。
+~leave|離開，發音要分清楚。
+~alive|活著的，不放在名詞前。
+%住=70|現場的=15|活著=15
+b住；活著；現場的
+
+play|pleɪ|v. 動詞／n. 名詞　三態 play – played – played　複數 plays|玩、演奏、戲劇
+1玩、打（球）|They play tennis on weekends.|他們週末打網球。
+2演奏、播放|She plays the piano well.|她鋼琴彈得很好。
+3戲劇（名詞）|We saw a play last night.|我們昨晚看了一齣戲。
+4play a role in 在…扮演角色|Price plays a big role in our decision.|價格對我們的決定影響很大。
+g 球類不加 the（play tennis）；樂器加 the（play the piano）。
+~pray|祈禱，拼字相似。
+~drama|戲劇。
+%玩、打（球）=50|演奏、播放=25|戲劇=10|扮演角色=15
+b玩；演奏；戲劇
+
+week|wiːk|n. 名詞　複數 weeks|週
+1週、星期|The office is closed next week.|辦公室下週不開。
+2a week 每週|I go to the gym twice a week.|我每週去健身房兩次。
+~weak|虛弱的，發音相同。
+~weekly|每週的。
+~weekday|平日（週一到週五）。
+%週=100
+b週；星期
+
+world|wɜːrld|n. 名詞　複數 worlds|世界
+1世界|We have customers all over the world.|我們的客戶遍布全世界。
+2…界|She is famous in the business world.|她在商界很有名。
+~word|字，發音要分清楚。
+~worldwide|全球的、在全球。
+%世界=90|…界=10
+b世界
+
+might|maɪt|助動詞|可能、也許
+1可能|It might rain this afternoon.|今天下午可能會下雨。
+2might want to 建議你…（委婉）|You might want to call first.|你最好先打個電話。
+g 後面接原形動詞；把握比 may 稍低，兩者常可互換。
+~may|可能；可以。
+~night|夜晚，字尾相同。
+%可能=100
+b可能；也許
+
+must|mʌst|助動詞|必須、一定
+1必須|All visitors must sign in.|所有訪客都必須登記。
+2一定（推測）|You must be tired after the long flight.|飛了那麼久，你一定很累。
+3mustn't 禁止|You mustn't smoke here.|這裡禁止吸菸。
+g mustn't 是「不可以」；don't have to 是「不必」，意思不同。
+~have to|必須，日常用語。
+~should|應該，語氣較弱。
+%必須=80|一定（推測）=20
+b必須；一定
+
+home|hoʊm|n. 名詞／adv. 副詞　複數 homes|家、回家
+1家|I left my wallet at home.|我把錢包忘在家裡。
+2回家（副詞）|I went home early.|我提早回家了。
+g home 當副詞時前面不加 to：go home，不說 go to home。
+~house|房子，指建築物。
+~hometown|家鄉。
+%家=70|回家=30
+b家；回家
+
+never|ˈnevər|adv. 副詞|從不
+1從不、從未|I have never been to London.|我從沒去過倫敦。
+2絕不|Never share your password.|絕不要告訴別人密碼。
+g never 本身有否定意思，不再加 not。
+~ever|曾經，用於問句。
+~hardly|幾乎不。
+%從不=100
+b從不；從未
+
+include|ɪnˈkluːd|v. 動詞　三態 include – included – included|包含
+1包含|The price includes breakfast.|價格包含早餐。
+2be included in 包含在…裡|Tax is included in the total.|總金額已含稅。
+g 不用進行式。
+~including|包括，介系詞。
+~exclude|排除，是反義字。
+%包含=100
+b包含
+
+course|kɔːrs|n. 名詞　複數 courses|課程、一道菜
+1課程|I am taking a computer course.|我正在上電腦課程。
+2一道菜|We had a three-course dinner. The main course was fish.|我們吃了三道菜的晚餐，主菜是魚。
+3of course 當然|"Can I sit here?" "Of course."|「我可以坐這裡嗎？」「當然。」
+~class|課堂；班級。
+~coarse|粗糙的，發音相同。
+%課程=55|當然（of course）=35|一道菜=10
+b課程；一道菜；當然（of course）
+
+house|haʊs|n. 名詞／v. 動詞　複數 houses　三態 house – housed – housed|房子、容納
+p 名詞唸 /haʊs/；動詞唸 /haʊz/。
+1房子|They bought a new house.|他們買了新房子。
+2容納、設有（動詞）|The building houses three companies.|這棟大樓有三家公司進駐。
+~home|家，有情感。
+~housing|住宅（總稱），不可數。
+%房子=95|容納=5
+b房子；容納
+
+report|rɪˈpɔːrt|n. 名詞／v. 動詞　複數 reports　三態 report – reported – reported|報告、報導、通報
+1報告|Please send me the sales report.|請把業績報告寄給我。
+2通報（動詞）|Report any problems to your manager.|有任何問題請向主管通報。
+3report to 隸屬於、向…報告|I report to the sales director.|我的直屬主管是業務總監。
+~reporter|記者。
+~reportedly|據報導。
+%報告=65|通報=25|隸屬於=10
+b報告；報導；通報
+
+group|ɡruːp|n. 名詞　複數 groups|群、團體
+1群、組|A group of people is waiting outside.|一群人正在外面等。
+2團體|We offer group discounts.|我們提供團體折扣。
+~team|團隊，一起合作的。
+~grow|成長，拼字相似。
+%群、組=70|團體=30
+b群；團體
+
+case|keɪs|n. 名詞　複數 cases|情況、案件、箱子
+1情況|In that case, let's meet tomorrow.|那樣的話，我們明天見吧。
+2in case 以防、萬一|Take an umbrella in case it rains.|帶把傘，以防下雨。
+3箱子、盒子|She put her glasses in the case.|她把眼鏡放進眼鏡盒。
+4案件|The lawyer won the case.|這位律師打贏了官司。
+g in case + 句子；in case of + 名詞（in case of fire 發生火災時）。
+~cast|演員陣容；投擲，拼字相似。
+~cash|現金，拼字相似。
+%情況=55|案件=20|箱子=25
+b情況；案件；箱子
+
+woman|ˈwʊmən|n. 名詞　複數 women|女人
+p 單數 woman 唸 /ˈwʊmən/；複數 women 唸 /ˈwɪmɪn/。
+1女人|A woman is reading a newspaper.|一名女子正在看報紙。
+2women 女人（複數）|Two women are shaking hands.|兩名女子正在握手。
+~man|男人。
+~female|女性的。
+%女人=100
+b女人
+
+around|əˈraʊnd|prep. 介系詞／adv. 副詞|大約、在…周圍、到處
+1大約|I'll be there around three.|我大約三點到。
+2在…周圍|They are sitting around the table.|他們圍坐在桌子旁。
+3到處|Let me show you around.|我帶你四處看看。
+~round|圓的。
+~about|大約；關於。
+%大約=35|在…周圍=35|到處=30
+b大約；在…周圍；到處
+
+book|bʊk|n. 名詞／v. 動詞　複數 books　三態 book – booked – booked|書、預訂
+1書|I'm reading a book about history.|我正在看一本歷史書。
+2預訂（動詞）|I'd like to book a room for two nights.|我想訂兩晚的房間。
+3fully booked 訂滿了|The hotel is fully booked.|飯店客滿了。
+~reserve|預訂。
+~booking|預訂（名詞）。
+%書=60|預訂=40
+b書；預訂
+
+family|ˈfæməli|n. 名詞　複數 families|家庭、家人
+1家庭、家人|My family lives in Taipei.|我的家人住在台北。
+2family business 家族企業|It is a family business.|那是家族企業。
+~familiar|熟悉的，拼字相似。
+~relative|親戚。
+%家庭、家人=100
+b家庭；家人
+
+seem|siːm|v. 動詞　三態 seem – seemed – seemed|似乎
+1似乎|He seems busy today.|他今天似乎很忙。
+2seem to 似乎…|There seems to be a mistake.|似乎有錯誤。
+g 後面接形容詞或 to + 原形動詞，不用進行式。
+~seen|see 的過去分詞，拼字相似。
+~look|看起來，憑外表判斷。
+%似乎=100
+b似乎
+
+let|let|v. 動詞　三態 let – let – let|讓
+1讓|Please let me help you.|讓我來幫你。
+2let's 我們一起…吧|Let's take a short break.|我們休息一下吧。
+3let 人 know 告訴某人|Let me know when you arrive.|到了跟我說一聲。
+g let + 人 + 原形動詞，不加 to。
+~allow|允許，用 allow 人 to 做事。
+~rent|租；let 在英式英文也有「出租」的意思。
+%讓=100
+b讓
+
+again|əˈɡen|adv. 副詞|再、又
+1再一次|Could you say that again?|可以再說一次嗎？
+2again and again 一再|He asked again and again.|他一再地問。
+~against|反對；靠著，拼字相似。
+~once more|再一次。
+%再一次=100
+b再；又
+
+kind|kaɪnd|n. 名詞／adj. 形容詞　複數 kinds　比較級 kinder – kindest|種類、親切的
+1種類|What kind of food do you like?|你喜歡哪一種食物？
+2親切的|She is very kind to guests.|她對客人很親切。
+3kind of 有點（口語）|I'm kind of tired.|我有點累。
+~type|種類。
+~kindly|親切地；敬請。
+%種類=65|親切的=20|有點（kind of）=15
+b種類；親切的
+
+keep|kiːp|v. 動詞　三態 keep – kept – kept|保持、保留、持續
+1保持|Please keep the door closed.|請保持關門。
+2保留|Keep your receipt.|請保留收據。
+3keep + V-ing 持續、一直做…|He keeps asking the same question.|他一直問同一個問題。
+4keep in mind 記住|Please keep in mind that the store closes early today.|請記得這家店今天提早打烊。
+~remain|保持，較正式。
+~hold|握著；舉辦。
+%保持=45|保留=30|持續=25
+b保持；保留；持續
+
+hear|hɪr|v. 動詞　三態 hear – heard – heard|聽見、聽說
+p 過去式 heard 唸 /hɜːrd/。
+1聽見|I can't hear you.|我聽不到你說話。
+2聽說|I heard that he got the job.|我聽說他得到那份工作了。
+3hear from 收到…的消息|I look forward to hearing from you.|期待收到您的回覆。
+~listen|（專心）聽，用 listen to。
+~here|這裡，發音相同。
+%聽見=55|聽說=25|收到消息=20
+b聽見；聽說
+
+system|ˈsɪstəm|n. 名詞　複數 systems|系統
+1系統|The computer system is down.|電腦系統當機了。
+2制度|The country has a good health system.|這個國家的醫療制度很好。
+~method|方法。
+~systematic|有系統的。
+%系統=80|制度=20
+b系統；制度
+
+question|ˈkwestʃən|n. 名詞／v. 動詞　複數 questions　三態 question – questioned – questioned|問題、質疑
+1問題|Does anyone have a question?|有人有問題嗎？
+2質疑（動詞）|Some people questioned the results.|有些人質疑這個結果。
+3out of the question 不可能|A pay raise is out of the question this year.|今年不可能加薪。
+~problem|（要解決的）問題、麻煩。
+~quest|追尋，拼字相似。
+%問題=92|質疑=8
+b問題；質疑
+
+big|bɪɡ|adj. 形容詞　比較級 bigger – biggest|大的
+1大的|We need a bigger office.|我們需要更大的辦公室。
+2重大的|This is a big day for us.|今天對我們來說是大日子。
+~large|大的，較正式，指尺寸、數量。
+~bag|袋子，拼字相似。
+%大的=80|重大的=20
+b大的；重大的
+
+set|set|v. 動詞／n. 名詞　三態 set – set – set　複數 sets|設定、放置、一組
+1設定、訂定|We set a new sales goal.|我們訂了新的業績目標。
+2放置|He set the box on the floor.|他把箱子放在地上。
+3一組、一套|I bought a set of dishes.|我買了一套餐具。
+4set up 架設、安排|Can you set up the projector?|你可以架設投影機嗎？
+g 三態同形：set, set, set。
+~seat|座位，發音相似。
+~sit|坐。
+%設定=35|架設、安排（set up）=30|一組=20|放置=15
+b設定；放置；一組
+
+small|smɔːl|adj. 形容詞　比較級 smaller – smallest|小的
+1小的|Do you have this in a smaller size?|這件有小一點的尺寸嗎？
+2small business 小型企業|She runs a small business.|她經營一家小公司。
+~little|小的（帶有可愛的感覺）；少的。
+~smell|聞；氣味，拼字相似。
+%小的=100
+b小的
+
+study|ˈstʌdi|v. 動詞／n. 名詞　三態 study – studied – studied　複數 studies|讀書、研究
+1讀書、學習|She is studying for a test.|她正在為考試念書。
+2研究（名詞）|The study shows that sleep is important.|研究顯示睡眠很重要。
+~research|研究，不可數。
+~student|學生。
+~sturdy|堅固的，拼字相似。
+%讀書=60|研究=40
+b讀書；研究
+
+follow|ˈfɑːloʊ|v. 動詞　三態 follow – followed – followed|跟隨、遵循
+1遵循|Please follow the instructions.|請遵照說明。
+2跟隨|Follow me, please.|請跟我來。
+3follow up 後續追蹤|I will follow up with the client.|我會再跟客戶聯絡後續。
+4as follows 如下|The rules are as follows.|規定如下。
+~following|接下來的；在…之後。
+~hollow|中空的，拼字相似。
+%遵循=45|跟隨=35|後續追蹤=20
+b遵循；跟隨
+
+begin|bɪˈɡɪn|v. 動詞　三態 begin – began – begun|開始
+1開始|The tour begins at ten.|導覽十點開始。
+2begin + to / V-ing 開始做…|It began to rain.|開始下雨了。
+g 過去式 began，過去分詞 begun，母音不同。
+~start|開始，較口語。
+~beginning|開頭。
+%開始=100
+b開始
+
+important|ɪmˈpɔːrtnt|adj. 形容詞|重要的
+1重要的|I have an important meeting today.|我今天有重要的會議。
+2it is important to …很重要|It is important to save your work.|記得存檔很重要。
+~importance|名詞「重要性」。
+~import|進口，拼字相似。
+%重要的=100
+b重要的
+
+run|rʌn|v. 動詞／n. 名詞　三態 run – ran – run　複數 runs|跑、經營、運作
+1經營|She runs a small hotel.|她經營一家小旅館。
+2跑|He runs every morning.|他每天早上跑步。
+3（交通工具）行駛、（機器）運轉|The bus runs every ten minutes.|公車每十分鐘一班。
+4run out of 用完|We ran out of paper.|我們的紙用完了。
+~operate|操作；經營。
+~jog|慢跑。
+%經營=30|跑=30|行駛、運轉=25|用完=15
+b跑；經營；運作
+
+turn|tɜːrn|v. 動詞／n. 名詞　三態 turn – turned – turned　複數 turns|轉、輪到的機會
+1轉彎、轉動|Turn left at the corner.|在轉角左轉。
+2turn on / off 打開／關掉|Please turn off your phone.|請關手機。
+3輪到的機會（名詞）|It's your turn.|輪到你了。
+4turn down 拒絕|He turned down the offer.|他拒絕了這個提議。
+~term|條款；學期，拼字相似。
+~return|歸還；返回。
+%轉=45|開關=30|輪到=15|拒絕等=10
+b轉；輪到的機會
+
+early|ˈɜːrli|adj. 形容詞／adv. 副詞　比較級 earlier – earliest|早的、早地
+1早地|I got to work early today.|我今天提早到公司。
+2早的|We caught an early flight.|我們搭了早班飛機。
+g 字尾是 -ly，但同時是形容詞和副詞。
+~late|晚的，是反義字。
+~yearly|每年的，拼字相似。
+%早地=55|早的=45
+b早的；早地
+
+hand|hænd|n. 名詞／v. 動詞　複數 hands　三態 hand – handed – handed|手、遞交
+1手|Please raise your hand if you have a question.|有問題請舉手。
+2hand in 繳交|Please hand in your report by Friday.|請在星期五前交報告。
+3hand out 分發|She handed out the schedules.|她發了時間表。
+4on the other hand 另一方面|On the other hand, it is cheaper.|另一方面，它比較便宜。
+~handle|處理；把手。
+~arm|手臂。
+%手=60|遞交、分發=30|方面=10
+b手；遞交
+
+state|steɪt|n. 名詞／v. 動詞　複數 states　三態 state – stated – stated|州、狀態、陳述
+1州|She lives in the state of Texas.|她住在德州。
+2狀態|The building is in a poor state.|這棟大樓狀況很差。
+3陳述、寫明（動詞）|The contract states the delivery date.|合約寫明了交貨日期。
+~statement|聲明；對帳單。
+~estate|地產，拼字相似。
+%州=50|陳述=30|狀態=20
+b州；狀態；陳述
+
+move|muːv|v. 動詞　三態 move – moved – moved|移動、搬家
+1移動|Can you move your car?|你可以移一下車嗎？
+2搬家、搬遷|We are moving to a new office.|我們要搬到新辦公室。
+3感動|I was moved by her story.|她的故事讓我很感動。
+~remove|移除。
+~movie|電影，拼字相似。
+%移動=50|搬遷=45|感動=5
+b移動；搬遷
+
+money|ˈmʌni|n. 名詞（不可數）|錢
+1錢|How much money do you need?|你需要多少錢？
+2save money 省錢、存錢|You can save money by booking early.|提早預訂可以省錢。
+g 不可數，用 much，不用 many。
+~cash|現金。
+~monkey|猴子，拼字相似。
+%錢=100
+b錢
+
+fact|fækt|n. 名詞　複數 facts|事實
+1事實|Please check the facts first.|請先確認事實。
+2in fact 事實上|In fact, sales went up.|事實上，業績上升了。
+~factor|因素，拼字相似。
+~truth|真相。
+%事實=100
+b事實
+
+however|haʊˈevər|adv. 副詞|然而
+1然而|The hotel is old. However, it is clean.|這家飯店很舊，不過很乾淨。
+2無論多麼|However hard I tried, I couldn't open it.|不管我多用力，就是打不開。
+g 不是連接詞，不能直接連接兩個句子；前面用句點或分號，後面加逗號。
+~but|但是，連接詞，可以連接兩個句子。
+~therefore|因此。
+%然而=95|無論多麼=5
+b然而
+
+area|ˈeriə|n. 名詞　複數 areas|地區、區域
+1地區|There are many shops in this area.|這一帶有很多商店。
+2（活動的）區域|Please wait in the waiting area.|請在等候區等待。
+3領域|Marketing is her area of work.|行銷是她的工作領域。
+~region|（較大的）地區。
+~arena|競技場，拼字相似。
+%地區=60|區域=30|領域=10
+b地區；區域；領域
+
+name|neɪm|n. 名詞／v. 動詞　複數 names　三態 name – named – named|名字、命名、任命
+1名字|What is your name?|你叫什麼名字？
+2命名（動詞）|They named the store after their daughter.|他們用女兒的名字替店命名。
+3任命（動詞）|She was named the new director.|她被任命為新主任。
+~surname|姓。
+~nominate|提名。
+%名字=85|命名=8|任命=7
+b名字；命名；任命
+
+read|riːd|v. 動詞　三態 read – read – read|閱讀
+p 過去式和過去分詞拼法不變，但唸 /red/。
+1閱讀|A man is reading a newspaper.|一名男子正在看報紙。
+2（標示）寫著|The sign reads "Closed."|牌子上寫著「休息中」。
+~red|紅色，和 read 的過去式發音相同。
+~reader|讀者。
+%閱讀=97|寫著=3
+b閱讀
+
+friend|frend|n. 名詞　複數 friends|朋友
+1朋友|I had dinner with a friend.|我和朋友吃了晚餐。
+2a friend of mine 我的一個朋友|A friend of mine works there.|我有個朋友在那裡工作。
+~friendly|友善的，是形容詞。
+~friendship|友誼。
+%朋友=100
+b朋友
+
+month|mʌnθ|n. 名詞　複數 months|月
+1月|I pay the rent every month.|我每個月付房租。
+2in a month 一個月後|The shop will open in a month.|這家店一個月後開幕。
+~monthly|每月的。
+~mouth|嘴巴，拼字相似。
+%月=100
+b月
+
+large|lɑːrdʒ|adj. 形容詞　比較級 larger – largest|大的
+1大的|I'd like a large coffee, please.|我要一杯大杯咖啡。
+2a large number of 大量的|A large number of people came.|來了很多人。
+~big|大的，較口語。
+~largely|大部分、主要地。
+%大的=100
+b大的
+
+business|ˈbɪznəs|n. 名詞　複數 businesses|生意、公司
+1生意、商業（不可數）|Business is good this month.|這個月生意不錯。
+2公司（可數）|She started her own business.|她自己創業。
+3on business 出差|He is in Tokyo on business.|他在東京出差。
+~busy|忙碌的，字根相同。
+~company|公司。
+%生意=65|公司=35
+b生意；公司
+
+without|wɪˈðaʊt|prep. 介系詞|沒有
+1沒有|You can't enter without a ticket.|沒有票不能進場。
+2without + V-ing 沒做…就…|He left without saying goodbye.|他沒說再見就走了。
+g 後面接名詞或 V-ing，不接原形動詞。
+~with|和…一起；有。
+~within|在…之內，拼字相似。
+%沒有=100
+b沒有
+
+information|ˌɪnfərˈmeɪʃn|n. 名詞（不可數）|資訊
+1資訊|For more information, visit our website.|更多資訊請見我們的網站。
+2a piece of information 一則資訊|She gave me a useful piece of information.|她給了我一則有用的資訊。
+g 不可數，不說 informations 或 an information。
+~inform|動詞「通知」。
+~data|數據。
+%資訊=100
+b資訊
+
+open|ˈoʊpən|v. 動詞／adj. 形容詞　三態 open – opened – opened|打開、營業中的
+1打開、開門（動詞）|The bank opens at nine.|銀行九點開門。
+2營業中的、開著的|Is the store open on Sundays?|這家店星期天有開嗎？
+3open to 開放給…|The event is open to everyone.|活動開放所有人參加。
+g 說「現在有開」用形容詞 open，不說 opened：We are open.
+~opening|開幕；職缺。
+~closed|沒開的。
+%打開=50|營業中的=50
+b打開；營業中的
+
+government|ˈɡʌvərnmənt|n. 名詞　複數 governments|政府
+1政府|The government built a new road.|政府蓋了一條新道路。
+2government office 政府機關|He works in a government office.|他在政府機關工作。
+~govern|動詞「治理」。
+~governor|州長。
+%政府=100
+b政府
+
+order|ˈɔːrdər|n. 名詞／v. 動詞　複數 orders　三態 order – ordered – ordered|訂單、點餐、順序
+1訂單|Your order will arrive on Monday.|您的訂單星期一會到。
+2訂購、點餐（動詞）|Are you ready to order?|您準備好點餐了嗎？
+3順序|The names are in alphabetical order.|名字按字母順序排列。
+4in order to 為了|I left early in order to catch the train.|為了趕火車，我提早離開。
+5out of order 故障|The elevator is out of order.|電梯故障了。
+~border|邊界，拼字相似。
+~purchase|購買。
+%訂單=40|訂購、點餐=35|順序=15|故障等=10
+b訂單；訂購；順序
+
+word|wɜːrd|n. 名詞　複數 words|字、話
+1字|What does this word mean?|這個字是什麼意思？
+2in other words 換句話說|In other words, we need more money.|換句話說，我們需要更多錢。
+3a word 簡短的談話|Can I have a word with you?|我可以跟你談一下嗎？
+~world|世界，拼字相似。
+~vocabulary|字彙（總稱）。
+%字=85|話=15
+b字；話
+
+issue|ˈɪʃuː|n. 名詞／v. 動詞　複數 issues　三態 issue – issued – issued|問題、期數、發布
+1問題、議題|We discussed several issues at the meeting.|我們在會議上討論了幾個問題。
+2（刊物的）一期|The article is in the May issue.|這篇文章刊在五月號。
+3發布、核發（動詞）|The office will issue you a new card.|辦公室會核發新卡給你。
+~problem|問題、麻煩。
+~tissue|面紙，字尾相同。
+%問題=55|發布、核發=30|（刊物的）一期=15
+b問題；（刊物的）一期；發布
+
+market|ˈmɑːrkɪt|n. 名詞／v. 動詞　複數 markets　三態 market – marketed – marketed|市場、行銷
+1市場|There is a big market for this product.|這項產品的市場很大。
+2市集|I buy vegetables at the market.|我在市場買菜。
+3行銷（動詞）|We market our products online.|我們在網路上行銷產品。
+~marketing|行銷（名詞）。
+~mark|標記，拼字相似。
+%市場=75|市集=17|行銷=8
+b市場；行銷
+
+pay|peɪ|v. 動詞／n. 名詞　三態 pay – paid – paid|付錢、薪水
+1付錢|Can I pay by credit card?|可以用信用卡付嗎？
+2薪水（名詞，不可數）|The pay is good, but the hours are long.|薪水不錯，但工時很長。
+3pay attention to 注意|Please pay attention to the signs.|請注意標示。
+4pay off 還清、有回報|Her hard work paid off.|她的努力有了回報。
+g pay for + 東西；pay + 人／金額：pay $10 for the ticket。
+~payment|付款。
+~salary|（月薪、年薪制的）薪水。
+%付錢=80|薪水=12|注意等=8
+b付錢；薪水
+
+build|bɪld|v. 動詞　三態 build – built – built|建造、建立
+1建造|They are building a new bridge.|他們正在蓋新橋。
+2建立|We want to build a strong team.|我們想建立堅強的團隊。
+~building|建築物、大樓。
+~construct|建造，較正式。
+%建造=70|建立=30
+b建造；建立
+
+hold|hoʊld|v. 動詞　三態 hold – held – held|舉辦、拿著、容納
+1舉辦|The meeting will be held on Monday.|會議將在星期一舉行。
+2拿著|She is holding a cup.|她拿著一個杯子。
+3容納|The room holds 100 people.|這個房間可容納一百人。
+4hold on 稍等（電話中）|Hold on, please. I'll get her.|請稍等，我去叫她。
+~keep|保持；保留。
+~fold|摺疊，拼字相似。
+%舉辦=35|拿著=35|容納=15|稍等=15
+b舉辦；拿著；容納
+
+service|ˈsɜːrvɪs|n. 名詞／v. 動詞　複數 services　三態 service – serviced – serviced|服務、維修保養
+1服務|The service at this hotel is excellent.|這家飯店的服務很棒。
+2（交通）班次、服務|There is no train service on Sundays.|星期天沒有火車行駛。
+3維修保養（動詞）|The car needs to be serviced.|這台車需要保養。
+~serve|動詞「服務；供應」。
+~server|（餐廳）服務生；伺服器。
+%服務=88|維修保養=12
+b服務；維修保養
+
+against|əˈɡenst|prep. 介系詞|反對、靠著
+1反對|Most staff are against the plan.|大多數員工反對這項計畫。
+2靠著|A ladder is leaning against the wall.|一架梯子靠在牆上。
+3against the law 違法|It is against the law to park here.|在這裡停車是違法的。
+~again|再一次，拼字相似。
+~for|贊成；為了，是反義字。
+%反對=55|靠著=30|違反=15
+b反對；靠著
+
+believe|bɪˈliːv|v. 動詞　三態 believe – believed – believed|相信、認為
+1相信|I can't believe it.|真不敢相信。
+2認為|I believe he is right.|我認為他是對的。
+3believe in 信任、相信…的價值|We believe in good service.|我們重視好的服務。
+~belief|名詞「信念」。
+~relieve|減輕，拼字相似。
+%相信=55|認為=45
+b相信；認為
+
+second|ˈsekənd|adj. 形容詞／n. 名詞　複數 seconds|第二的、秒
+1第二的|Our office is on the second floor.|我們的辦公室在二樓。
+2秒|It takes only ten seconds.|只要十秒鐘。
+3一下子|Can you wait a second?|可以等一下嗎？
+~secondary|次要的。
+~section|部分；區，拼字相似。
+%第二的=70|秒=30
+b第二的；秒
+
+though|ðoʊ|conj. 連接詞／adv. 副詞|雖然、不過
+1雖然|Though it was late, she kept working.|雖然很晚了，她還是繼續工作。
+2不過（放句尾）|The food was good. It was expensive, though.|食物很好吃，不過很貴。
+g 用了 though 就不再用 but。
+~through|穿過；透過，拼字相似。
+~although|雖然，意思相同，不能放句尾。
+~thought|想法；think 的過去式。
+%雖然=65|不過=35
+b雖然；不過
+
+yes|jes|adv. 副詞|是、好的
+1是、好的|Yes, that is correct.|是的，沒錯。
+2回答否定問句時|"Don't you like it?" "Yes, I do."|「你不喜歡嗎？」「不，我喜歡。」
+g 英文不管怎麼問，只要事實是肯定的就答 Yes；和中文習慣相反。
+~yet|還（沒）；然而，拼字相似。
+~no|不。
+%是=100
+b是；好的
+
+love|lʌv|v. 動詞／n. 名詞　三態 love – loved – loved|愛、很喜歡
+1很喜歡|I love this restaurant.|我很喜歡這家餐廳。
+2愛（名詞）|He has a love of music.|他熱愛音樂。
+3would love to 很樂意|I would love to join you.|我很樂意加入你們。
+~like|喜歡，程度較弱。
+~glove|手套，拼字相似。
+%很喜歡、愛=80|愛（名詞）=20
+b愛；很喜歡
+
+increase|ɪnˈkriːs|v. 動詞／n. 名詞　三態 increase – increased – increased　複數 increases|增加
+p 動詞重音在後 /ɪnˈkriːs/；名詞重音在前 /ˈɪnkriːs/。
+1增加（動詞）|Sales increased by 10 percent.|業績成長了一成。
+2增加（名詞）|There was an increase in price.|價格上漲了。
+g by 接增加的幅度；to 接增加後的數字；名詞後面用 in。
+~decrease|減少，是反義字。
+~raise|提高，後面要接受詞；加薪。
+%增加（動詞）=65|增加（名詞）=35
+b增加
+
+job|dʒɑːb|n. 名詞　複數 jobs|工作
+1工作、職位|She is looking for a new job.|她正在找新工作。
+2（該做的）工作、職責|You did a good job.|你做得很好。
+g job 可數；work 不可數。
+~work|工作，不可數。
+~career|職涯。
+%工作=100
+b工作
+
+plan|plæn|n. 名詞／v. 動詞　複數 plans　三態 plan – planned – planned|計畫、打算
+1計畫|We need a new plan.|我們需要新計畫。
+2plan to 打算…|They plan to open a new store.|他們打算開新店。
+3（建築）平面圖|The floor plan is on the wall.|平面圖貼在牆上。
+g 動詞變化重複 n：planned, planning；plan to + 原形動詞。
+~plane|飛機，拼字相似。
+~plant|植物；工廠，拼字相似。
+%計畫=60|打算=40
+b計畫；打算
+
+result|rɪˈzʌlt|n. 名詞／v. 動詞　複數 results　三態 result – resulted – resulted|結果、導致
+1結果|The test results will be ready tomorrow.|檢查結果明天會出來。
+2as a result 因此|The road was closed. As a result, we were late.|道路封閉了，因此我們遲到。
+3result in 導致|The mistake resulted in a delay.|這個錯誤導致延誤。
+g result in + 結果；result from + 原因。
+~effect|影響、效果。
+~cause|導致；原因。
+%結果=75|導致=25
+b結果；導致
+
+away|əˈweɪ|adv. 副詞|離開、不在
+1離開、不在|She is away on business this week.|她這週出差不在。
+2（距離）…遠|The station is two miles away.|車站在兩英里外。
+3right away 馬上|I'll send it right away.|我馬上寄過去。
+~way|方法；路。
+~far|遠的。
+%離開、不在=50|（距離）…遠=30|馬上=20
+b離開；不在
+
+example|ɪɡˈzæmpl|n. 名詞　複數 examples|例子
+1例子|Can you give me an example?|你可以給我一個例子嗎？
+2for example 例如|We sell fruit, for example, apples and pears.|我們賣水果，例如蘋果和梨子。
+3set an example 樹立榜樣|Managers should set a good example.|主管應該樹立好榜樣。
+~sample|樣品，字尾相似。
+~such as|例如，後面直接接名詞。
+%例子=95|榜樣=5
+b例子
+
+happen|ˈhæpən|v. 動詞　三態 happen – happened – happened|發生
+1發生|What happened to the printer?|印表機怎麼了？
+2happen to 碰巧|Do you happen to know his number?|你剛好知道他的電話嗎？
+g 不用被動，不說 was happened。
+~occur|發生，較正式。
+~take place|舉行、發生。
+%發生=90|碰巧=10
+b發生；碰巧
+
+offer|ˈɔːfər|v. 動詞／n. 名詞　三態 offer – offered – offered　複數 offers|提供、提議、優惠
+1提供|We offer free delivery.|我們提供免運費。
+2（工作）邀約、提議（名詞）|She accepted the job offer.|她接受了工作邀約。
+3優惠（名詞）|This special offer ends today.|這項特惠今天結束。
+4offer to 主動表示要…|He offered to help.|他主動說要幫忙。
+~provide|提供，用 provide 人 with 物。
+~office|辦公室，拼字相似。
+%提供=60|邀約、提議=25|優惠=15
+b提供；提議；優惠
+
+young|jʌŋ|adj. 形容詞　比較級 younger – youngest|年輕的
+1年輕的|The shop is popular with young people.|這家店很受年輕人歡迎。
+2younger 較年輕的|My younger brother is a teacher.|我弟弟是老師。
+~youth|年輕（時期）；年輕人。
+~old|老的，是反義字。
+%年輕的=100
+b年輕的
+
+close|kloʊz|v. 動詞／adj. 形容詞　三態 close – closed – closed　比較級 closer – closest|關閉、靠近的
+p 動詞字尾唸 /z/；形容詞、副詞「靠近」字尾唸 /s/（/kloʊs/）。
+1關閉|The store closes at nine.|這家店九點打烊。
+2靠近的|The hotel is close to the beach.|飯店離海灘很近。
+3close a deal 談成生意|We closed the deal yesterday.|我們昨天談成了這筆生意。
+~near|靠近，後面不加 to；close 要加 to。
+~clothes|衣服，發音相似。
+%關閉=60|靠近的=35|談成=5
+b關閉；靠近的
+
+program|ˈproʊɡræm|n. 名詞／v. 動詞　複數 programs　三態 program – programmed – programmed|計畫、節目、程式
+1計畫、課程|The company has a training program.|公司有訓練課程。
+2節目|My favorite TV program is on tonight.|我最喜歡的電視節目今晚播出。
+3程式|This program checks your spelling.|這個程式會檢查拼字。
+~project|專案。
+~progress|進展，拼字相似。
+%計畫、課程=55|節目=20|程式=25
+b計畫；節目；程式
+
+lead|liːd|v. 動詞／n. 名詞　三態 lead – led – led　複數 leads|帶領、導致
+p 當金屬「鉛」時唸 /led/。
+1帶領|She leads a team of ten people.|她帶領十人團隊。
+2lead to 導致、通往|This road leads to the airport.|這條路通往機場。
+3領先|Our company leads the market.|我們公司在市場上領先。
+g lead to 的 to 是介系詞，後面接名詞或 V-ing。
+~leader|領導者。
+~led|lead 的過去式，和「鉛」發音相同。
+%帶領=50|導致、通往=35|領先=15
+b帶領；導致；領先
+
+buy|baɪ|v. 動詞／n. 名詞　三態 buy – bought – bought|買
+1買|I bought a new laptop.|我買了一台新筆電。
+2a good buy 划算的東西（名詞）|This jacket is a good buy.|這件外套很划算。
+g 過去式 bought 唸 /bɔːt/，和 bring 的過去式 brought 不同。
+~purchase|購買，較正式。
+~sell|賣，是反義字。
+%買=100
+b買
+
+understand|ˌʌndərˈstænd|v. 動詞　三態 understand – understood – understood|了解
+1了解、明白|I don't understand this question.|我不懂這個問題。
+2I understand that 我聽說、據我了解|I understand that you are looking for a job.|我聽說你在找工作。
+g 不用進行式。
+~misunderstand|誤解。
+~realize|意識到。
+%了解=100
+b了解；明白
