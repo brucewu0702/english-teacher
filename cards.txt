@@ -6818,7 +6818,7 @@ b短缺；不足
 
 spacious|ˈspeɪʃəs|adj. 形容詞|寬敞的
 1寬敞的|The apartment has a spacious kitchen.|這間公寓的廚房很寬敞。
-2spacious room 寬敞的房間|All our rooms are spacious rooms with a view.|我們的房間都很寬敞而且有景觀。
+2spacious room 寬敞的房間|All our rooms are spacious and have a view.|我們的房間都很寬敞而且有景觀。
 ~space|空間。
 ~special|特別的，拼字相似。
 ~specious|似是而非的，只差一個字母，很少用。

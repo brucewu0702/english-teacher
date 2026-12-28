@@ -59,7 +59,7 @@ header{display:none}
 .en{cursor:pointer}.en::after{content:"▶";font-size:.68em;color:var(--teal);margin-left:8px;vertical-align:2px}
 .say{background:var(--soft);border-radius:4px}
 .start{padding-top:8vh}.start h2{font-size:24px;margin:0 0 6px}.start p{margin:0 0 14px;color:var(--mute)}
-.start .bar button{font-size:16px;padding:8px 14px}
+.start .bar button{font-size:16px;padding:8px 14px;text-align:left;white-space:normal;max-width:100%;overflow-wrap:anywhere}.start .kind{font-size:12px;color:var(--mute);margin-right:8px}.start .bar .more{color:var(--mute);background:none}
 #setMsg{white-space:pre-line}
 #key{-webkit-text-security:disc}
 #install{background:var(--soft);border-radius:10px;padding:10px 14px;margin-bottom:14px}
@@ -404,8 +404,33 @@ function show(q,it){const ui=bubble(q);finish(ui,it,it.img?null:()=>run(q,{force
 const touch=matchMedia('(pointer:coarse)').matches;
 function clear(){turns=[];$('msgs').textContent='';document.body.classList.remove('open')} // 看舊紀錄時，正在查的繼續查完並存檔
 function fresh(){batch=-1;if(ctl)ctl.abort();turns=[];document.body.classList.remove('open');$('msgs').innerHTML='<div class="start" id="start"><h2>想問什麼英文？</h2><p>一次貼多個單字，一行一個，會逐張做卡。</p><div class="bar"></div></div>';
-  for(const q of ['negotiate','valley 峽谷','The meeting has been put off until Friday.','affect 和 effect 差在哪？']){const b=document.createElement('button');b.textContent=q;b.onclick=()=>send(q);$('start').lastElementChild.append(b)}
-  if(!touch)$('in').focus()}
+  ideas();if(!touch)$('in').focus()}
+
+/* ---------- 首頁建議：每次換一批，全部看過一輪才會重複，點了直接看內建解答 ---------- */
+const KINDS={字:'單字',句:'看句子',比:'易混淆',考:'填空',說:'怎麼說'};
+// tips.txt：空行分隔；第一行 類別|問題，= 結論，+ 英文|中文，! 提醒
+let tips=null;const loadTips=()=>tips??=fetch('tips.txt').then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>t.trim().split(/\n\s*\n/).map(x=>{const L=x.split('\n'),i=L[0].indexOf('|');return{kind:L[0].slice(0,i),q:L[0].slice(i+1),L:L.slice(1)}})).catch(()=>{tips=null;return[]});
+const uses=src=>src.trim().split('\n').filter(l=>/^\d/.test(l)).map(l=>l.slice(1).split('|').map(x=>x.trim()));
+async function pickIdeas(){const[c,t,L]=await Promise.all([loadCards(),loadTips(),loadRanks()]),seen=getJ('seen',{}),done=new Set(items.map(x=>x.k)),out=[];
+  const toeic=c&&L?L.T.filter(w=>c.c.has(w)):[],pool={字:toeic.filter(w=>!done.has('w:'+w)),句:toeic.flatMap(w=>uses(c.c.get(w)).map(u=>u[1]).filter(e=>e.length>24&&e.length<64))};
+  for(const x of t)(pool[x.kind]??=[]).push(x.q);
+  for(const k in KINDS){const all=pool[k]||[];if(!all.length)continue;let old=new Set(seen[k]),left=all.filter(q=>!old.has(q));
+    if(!left.length){old=new Set();left=all}const q=left[Math.floor(Math.random()*left.length)];seen[k]=[...old,q].slice(-1500);out.push([k,q])}
+  setJ('seen',seen);for(let i=out.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[out[i],out[j]]=[out[j],out[i]]}return out}
+// 下一批先挑好存著，打開時不用等單字檔下載
+async function ideas(){const box=$('start')?.lastElementChild;if(!box)return;let l=getJ('next',null);setJ('next',null);if(!l?.length)l=await pickIdeas();
+  if(box.isConnected){box.textContent='';for(const[k,q]of l){const b=document.createElement('button'),s=document.createElement('span');s.className='kind';s.textContent=KINDS[k];b.append(s,q);b.onclick=()=>send(q);box.append(b)}
+    if(l.length){const m=document.createElement('button');m.className='more';m.textContent='換一批';m.onclick=ideas;box.append(m)}}
+  const n=await pickIdeas();if(n.length)setJ('next',n)}
+// 首頁題目和單字卡例句的現成解答；不是這些就回空字串，照常問 Gemini
+async function answer(q){const t=(await loadTips()).find(x=>norm(x.q)===q);
+  if(t){const g=c=>t.L.filter(l=>l[0]===c).map(l=>l.slice(1)),say=t.kind==='說';
+    return`## ${say?'最自然的說法':t.kind==='考'?'解答':'結論'}\n${say?'### ':''}${g('=')[0]}\n\n## ${say?'相關說法':'例句'}\n`+g('+').map(l=>{const[a,b]=l.split('|');return`### ${a}\n${b}`}).join('\n\n')+`\n\n## 提醒\n${g('!').join('\n')}`}
+  if(!/^[A-Z"].* /.test(q))return'';const c=await loadCards();if(!c)return'';
+  for(const src of c.c.values()){if(!src.includes(q))continue;const U=uses(src),u=U.find(x=>norm(x[1]||'')===q);if(!u)continue;
+    const[w,ipa,pos,main]=src.trim().split('\n')[0].split('|').map(x=>x.trim()),g=src.split('\n').filter(l=>l[0]==='g').map(l=>l.slice(1).trim()),rest=U.filter(x=>x!==u);
+    return`## 中文\n### ${u[1]}\n${u[2]}\n\n## 這句的重點\n### ${w}\n/${ipa}/　${pos}\n${main}\n\n用法：${u[0]}\n${g.join('\n')}\n\n`+(rest.length?`## ${w} 的其他用法\n`+rest.map(x=>`### ${x[0]}\n${x[1]}\n${x[2]}`).join('\n\n'):'')}
+  return''}
 
 /* ---------- 字典 ---------- */
 async function page(w){try{
@@ -585,6 +610,8 @@ async function run(q,o={}){const{img,force,alone}=o;let lite=o.lite;
     const a=await builtin(n);if(ctl)return false;
     if(a){const it={k:wk,q:n,a:fixRatio(a),m:BUILTIN,s:0,d:false,img:false,t:Date.now()};show(n,it);await keep(it);return true}
     if(hit&&!strongLeft()){show(n,hit);return true}}
+  if(!img&&!force){const a=await answer(n);if(ctl)return false;
+    if(a){const k='q:'+n,hit=items.find(x=>x.k===k),it=hit&&hit.m!==BUILTIN?hit:{k,q,a,m:BUILTIN,s:0,d:false,img:false,t:Date.now()};show(q,it);if(it!==hit)await keep(it);return true}}
   if(!ls.getItem('key')){openSet();return false}
   const ui=bubble(q,img),my=ctl=new AbortController(),t0=Date.now();let stage='查字典',got=false,pre='',checking=false;
   const tick=()=>{if(got)return;if(!ui.a.querySelector('.wait')||ui.a.dataset.pre!==pre){ui.a.dataset.pre=pre;ui.a.innerHTML=(pre?md(pre,true):'')+'<p class="small wait"></p>'}
@@ -669,6 +696,7 @@ async function start(){loadCards();drawUsed();fresh();loadItems().then(()=>{let 
 // 更新完全在背景處理，不跳提示：每次打開本來就會拿最新版；一直沒關的話，離開 10 分鐘以上或停在首頁時，回來會自動換新並回到原本那張卡
 const AWAY=600000,mine=Date.parse(document.lastModified);let leftAt=0;
 document.addEventListener('visibilitychange',async()=>{if(document.hidden){leftAt=Date.now();return}
+  if($('start')&&Date.now()-leftAt>30000)ideas(); // iPhone 從主畫面切回來不會重新載入，也換一批
   const long=leftAt&&Date.now()-leftAt>AWAY,calm=()=>!ctl&&!$('in').value&&!pic&&!$('set').open&&($('start')||long);if(!calm())return;
   try{const r=await fetch(location.pathname,{method:'HEAD',cache:'no-cache'}),v=Date.parse(r.headers.get('last-modified'));
     if(!r.ok||!(v>mine+1000)||sessionStorage.getItem('tried')===String(v)||!calm()||document.activeElement===$('in')&&!$('start'))return;

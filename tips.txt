@@ -1,0 +1,770 @@
+比|affect 和 effect 差在哪？
+=affect 是動詞「影響」；effect 是名詞「效果、影響」。
++The delay will affect our schedule.|延誤會影響我們的時程。
++The new policy had a positive effect on sales.|新政策對銷售有正面效果。
+!常用搭配是 have an effect on，等於 affect。
+
+比|borrow 和 lend 差在哪？
+=borrow 是「借進來」，lend 是「借出去」，看東西往哪邊走。
++Can I borrow your pen?|我可以跟你借筆嗎？
++Can you lend me your pen?|你可以借我筆嗎？
+!borrow A from 人；lend 人 A，或 lend A to 人。
+
+比|rise 和 raise 差在哪？
+=rise 是「自己上升」，後面不接受詞；raise 是「把某物提高」，後面一定有受詞。
++Prices rose last month.|上個月價格上漲。
++The company raised prices.|公司調高了價格。
+!三態：rise – rose – risen；raise – raised – raised。raise 當名詞是「加薪」。
+
+比|until 和 by 差在哪？
+=until 是「一直持續到」，by 是「最晚在…之前完成」。
++The store is open until nine.|這家店營業到九點。
++Please send the report by Friday.|請在週五前寄出報告。
+!看動詞：能持續的（stay、wait、open）用 until；一次做完的（finish、send、submit）用 by。
+
+比|for 和 since 差在哪？
+=for 後面接「多久」，since 後面接「從哪個時間點開始」。
++I have worked here for three years.|我在這裡工作三年了。
++I have worked here since 2023.|我從 2023 年起在這裡工作。
+!兩個都常搭配現在完成式 have / has + 過去分詞。
+
+比|during 和 while 差在哪？
+=意思都是「在…期間」。during 後面接名詞，while 後面接句子（主詞 + 動詞）。
++Please turn off your phone during the meeting.|開會時請關手機。
++My phone rang while I was talking.|我說話時手機響了。
+!看到空格後面是名詞就選 during，是主詞加動詞就選 while。
+
+比|between 和 among 差在哪？
+=between 用在「兩者之間」或明確分開的個體，among 用在「一群之中」。
++The bank is between the hotel and the station.|銀行在飯店和車站之間。
++The app is popular among young people.|這款 App 很受年輕人歡迎。
+!between A and B 是固定搭配。
+
+比|fewer 和 less 差在哪？
+=fewer 接可數名詞複數，less 接不可數名詞。
++We received fewer complaints this year.|我們今年收到較少客訴。
++This method takes less time.|這個方法花的時間較少。
+!同樣的道理：many / few 接可數，much / little 接不可數。
+
+比|economic 和 economical 差在哪？
+=economic 是「經濟的」，economical 是「省錢的」。
++Economic growth has slowed.|經濟成長已放緩。
++A small car is more economical.|小車比較省錢。
+!economics 是「經濟學」，economy 是「經濟」。
+
+比|complement 和 compliment 差在哪？
+=complement 是「和…很搭、互補」，compliment 是「稱讚」。
++The curtains complement the furniture.|窗簾和家具很搭。
++She complimented him on his work.|她稱讚他的工作表現。
+!complimentary 還有「免費贈送的」的意思，例如 complimentary breakfast（免費早餐）。
+
+比|principal 和 principle 差在哪？
+=principal 是「主要的」或「校長」，principle 是「原則」。
++The principal reason is cost.|主要原因是成本。
++It is against our principles.|這違反我們的原則。
+!兩個字發音完全相同，只能靠意思和位置判斷。principle 只能當名詞。
+
+比|stationary 和 stationery 差在哪？
+=stationary 是「靜止不動的」，stationery 是「文具、信紙」。
++The bus was stationary when the car hit it.|車子撞上時，公車是靜止的。
++The office ordered new stationery.|辦公室訂了新文具。
+!記法：stationery 的 e 想成 envelope（信封）。
+
+比|personal 和 personnel 差在哪？
+=personal 是形容詞「個人的」，personnel 是名詞「全體員工、人事」。
++Please do not share personal information.|請勿分享個人資料。
++Only authorized personnel may enter.|僅限獲授權的人員進入。
+!personnel 重音在最後 /ˌpɜːrsəˈnel/，personal 重音在最前面。
+
+比|advice 和 advise 差在哪？
+=advice 是名詞「建議」，advise 是動詞「建議」。
++Thank you for your advice.|謝謝你的建議。
++We advise you to book early.|我們建議您提早預訂。
+!advice 不可數，不能說 an advice，要說 a piece of advice。
+
+比|hard 和 hardly 差在哪？
+=hard 當副詞是「努力地」，hardly 是「幾乎不」，意思完全不同。
++She works hard.|她工作很努力。
++She hardly works on weekends.|她週末幾乎不工作。
+!hardly 本身已有否定，不要再加 not。
+
+比|late 和 lately 差在哪？
+=late 是「遲、晚」，形容詞和副詞同形；lately 是「最近」。
++The train arrived late.|火車晚到了。
++Business has been good lately.|最近生意不錯。
+!lately 常搭配現在完成式。
+
+比|interested 和 interesting 差在哪？
+=人「感到」有興趣用 interested；事物「令人」感興趣用 interesting。
++I am interested in the position.|我對這個職位有興趣。
++The job sounds interesting.|這份工作聽起來很有趣。
+!同類：bored / boring、confused / confusing、disappointed / disappointing。
+
+比|beside 和 besides 差在哪？
+=beside 是「在…旁邊」，besides 是「除了…之外還有」或「而且」。
++The printer is beside the window.|印表機在窗戶旁邊。
++Besides English, she speaks French.|除了英文，她還會說法文。
+!except 是「除了…以外都」，意思是排除掉，和 besides 相反。
+
+比|despite 和 although 差在哪？
+=意思都是「儘管」。despite 後面接名詞或 V-ing，although 後面接句子。
++Despite the rain, the event went well.|儘管下雨，活動仍很順利。
++Although it rained, the event went well.|雖然下雨，活動仍很順利。
+!in spite of 等於 despite。沒有 despite of 這種說法。
+
+比|because 和 because of 差在哪？
+=because 後面接句子，because of 後面接名詞。
++We stayed home because it was raining.|因為在下雨，我們待在家。
++The flight was delayed because of fog.|班機因濃霧延誤。
+!due to 和 owing to 用法和 because of 一樣，後面都接名詞。
+
+比|in time 和 on time 差在哪？
+=on time 是「準時」，照時刻表；in time 是「及時」，趕得上、還有餘裕。
++The meeting started on time.|會議準時開始。
++We arrived just in time for the show.|我們剛好趕上表演。
+!in time for + 名詞；in time to + 原形動詞。
+
+比|used to 和 be used to 差在哪？
+=used to + 原形動詞是「以前常…，現在沒有了」；be used to + V-ing 或名詞是「習慣於」。
++I used to work in Tokyo.|我以前在東京工作。
++I am used to working late.|我習慣加班了。
+!be used to 的 to 是介系詞，所以後面接 V-ing。
+
+比|remember to do 和 remember doing 差在哪？
+=remember to do 是「記得去做」，還沒做；remember doing 是「記得做過」，已經做了。
++Remember to lock the door.|記得鎖門。
++I remember locking the door.|我記得有鎖門。
+!forget 也是一樣的分法：forget to do 忘了去做，forget doing 忘了做過。
+
+比|stop to do 和 stop doing 差在哪？
+=stop doing 是「停止做」這件事；stop to do 是「停下來，去做」另一件事。
++He stopped talking.|他不說話了。
++He stopped to talk to a customer.|他停下來和顧客說話。
+!後面的動作有沒有發生，剛好相反。
+
+比|other 和 another 差在哪？
+=another 是「另外一個」，接單數；other 是「其他的」，接複數或不可數。
++Would you like another cup of coffee?|要再來一杯咖啡嗎？
++Do you have other questions?|您還有其他問題嗎？
+!只有兩個時，剩下的那個用 the other。another 前面不加 the。
+
+比|each 和 every 差在哪？
+=兩個都接單數名詞和單數動詞。each 強調「一個一個看」，every 強調「全部都」。
++Each room has its own bathroom.|每間房都有自己的浴室。
++Every employee must attend.|所有員工都必須參加。
+!可以說 each of the rooms，不能說 every of the rooms。
+
+比|ensure、assure 和 insure 差在哪？
+=ensure 是「確保某事」，assure 是「向某人保證」，insure 是「為…投保」。
++Please ensure that the door is locked.|請確保門已鎖好。
++I assure you that it is safe.|我向您保證這很安全。
++We insured the package for 500 dollars.|我們為包裹投保五百美元。
+!看後面：接「人」多半是 assure，和保險有關是 insure。
+
+比|refund 和 reimburse 差在哪？
+=refund 是「退款」，店家退給買家；reimburse 是「報銷」，先墊錢再由公司還你。
++The store refunded my money.|店家退錢給我了。
++The company will reimburse you for your travel expenses.|公司會報銷你的差旅費。
+!搭配：reimburse 人 for 費用；get a full refund 全額退款。
+
+比|price、cost、fee 和 fare 差在哪？
+=price 是商品「標價」，cost 是「花費、成本」，fee 是服務或手續的「費用」，fare 是「車票、機票錢」。
++The price of the bag is 50 dollars.|這個包包的售價是五十美元。
++There is a fee for late payment.|逾期付款要付手續費。
++The bus fare went up.|公車票價漲了。
+!另外 toll 是「過路費」，tuition 是「學費」。
+
+比|salary 和 wage 差在哪？
+=salary 是固定「月薪、年薪」，wage 是按時或按日算的「工資」。
++Her annual salary is 60,000 dollars.|她的年薪是六萬美元。
++The hourly wage is 15 dollars.|時薪是十五美元。
+!compensation 是「整體薪酬」，把獎金和福利都算進去。
+
+比|client 和 customer 差在哪？
+=customer 是「買東西的顧客」，client 是「接受專業服務的客戶」，例如律師、廣告公司的客戶。
++The store has many regular customers.|這家店有很多常客。
++The lawyer is meeting a client.|律師正在見客戶。
+!住飯店的客人叫 guest，看病的人叫 patient。
+
+比|cancel 和 postpone 差在哪？
+=cancel 是「取消」，不辦了；postpone 是「延期」，之後還會辦。
++The concert was canceled.|演唱會取消了。
++The concert was postponed until May.|演唱會延到五月。
+!put off = postpone；call off = cancel。
+
+比|considerable 和 considerate 差在哪？
+=considerable 是「相當多的」，considerate 是「體貼的」。
++We saved a considerable amount of money.|我們省下相當多的錢。
++It was considerate of you to call.|你還打電話來，真體貼。
+!副詞 considerably（相當地）常用來加強比較級，例如 considerably cheaper。
+
+比|successful 和 successive 差在哪？
+=successful 是「成功的」，successive 是「連續的」。
++The event was very successful.|活動非常成功。
++Sales rose for three successive months.|銷售額連續三個月上升。
+!consecutive 也是「連續的」，用法和 successive 相近。
+
+比|sensible 和 sensitive 差在哪？
+=sensible 是「明智的」，sensitive 是「敏感的」。
++That is a sensible decision.|那是明智的決定。
++This file contains sensitive information.|這份檔案含有敏感資訊。
+!be sensitive to 對…敏感，例如 sensitive to light 對光敏感。
+
+比|lose 和 loose 差在哪？
+=lose 是動詞「失去、輸掉」，loose 是形容詞「鬆的」。
++Don't lose your ticket.|別弄丟你的票。
++These pants are too loose.|這條褲子太鬆了。
+!發音不同：lose 字尾唸 /z/，loose 字尾唸 /s/。
+
+比|access 和 assess 差在哪？
+=access 是「使用權、進入」，assess 是動詞「評估」。
++Employees have access to the parking lot.|員工可以使用停車場。
++We need to assess the damage.|我們需要評估損害。
+!名詞 access 後面接 to；動詞 access 直接接受詞，例如 access the file。
+
+比|adapt 和 adopt 差在哪？
+=adapt 是「適應、改編」，adopt 是「採用、領養」。
++She adapted quickly to the new job.|她很快就適應新工作。
++The company adopted a new system.|公司採用了新系統。
+!adapt to 適應…；adopt 直接接受詞。
+
+比|historic 和 historical 差在哪？
+=historic 是「有歷史意義的、重大的」，historical 是「和歷史有關的」。
++They signed a historic agreement.|他們簽了具歷史意義的協議。
++She writes historical novels.|她寫歷史小說。
+!歷史古蹟用 historic site，歷史資料用 historical data。
+
+比|job 和 work 差在哪？
+=job 可數，指「一份工作、職位」；work 不可數，指「工作這件事」。
++He found a new job.|他找到新工作了。
++I have a lot of work today.|我今天工作很多。
+!不能說 a work。works 用複數時常指「作品」。
+
+比|bring 和 take 差在哪？
+=bring 是「帶來」，朝說話的人或目的地；take 是「帶走」。
++Please bring your ID to the interview.|面試時請帶身分證件來。
++Take an umbrella with you.|帶把傘去吧。
+!看方向：來用 bring，走用 take。
+
+比|say、tell、speak 和 talk 差在哪？
+=say 後面接「說的內容」，tell 後面接「人」，speak 接「語言」或指正式發言，talk 是「交談」。
++She said that she was busy.|她說她很忙。
++She told me that she was busy.|她告訴我她很忙。
++He speaks three languages.|他會說三種語言。
+!say to me 可以，say me 不行；tell me 不加 to。
+
+比|see、look 和 watch 差在哪？
+=see 是「看到」，look at 是「刻意去看」，watch 是「盯著會動的東西看」。
++I saw your email.|我看到你的信了。
++Please look at the chart.|請看這張圖表。
++They are watching a presentation.|他們正在看簡報。
+!look 後面有受詞時一定要加 at。
+
+比|respectful、respective 和 respectable 差在哪？
+=respectful 是「有禮貌、尊重人的」，respective 是「各自的」，respectable 是「值得尊敬的、體面的」。
++Please be respectful of others.|請尊重他人。
++They returned to their respective offices.|他們回到各自的辦公室。
++He has a respectable job.|他有一份體面的工作。
+!副詞 respectively 是「依序分別」，常放在句尾。
+
+比|adverse 和 averse 差在哪？
+=adverse 是「不利的」，修飾事物；averse 是「不喜歡、反對的」，形容人的態度。
++Adverse weather delayed the flight.|惡劣天氣使班機延誤。
++He is averse to risk.|他不愛冒險。
+!averse 用在 be averse to，後面接名詞或 V-ing。
+
+比|farther 和 further 差在哪？
+=farther 指實際「距離更遠」；further 可以指距離，也可以指「進一步的」。
++The station is farther than I thought.|車站比我想的還遠。
++For further information, call us.|如需進一步資訊，請來電。
+!「進一步的資訊、通知」只能用 further，例如 until further notice（直到另行通知）。
+
+比|staff 和 employee 差在哪？
+=staff 是「全體員工」，是一群人；employee 是「一名員工」，可數。
++Our staff is happy to help you.|我們的員工很樂意協助您。
++The company has 200 employees.|公司有兩百名員工。
+!一名員工是 a staff member，不說 a staff。
+
+比|almost 和 most 差在哪？
+=most 是「大部分的」，直接接名詞；almost 是副詞「幾乎」，接 all、every、動詞或數字。
++Most employees live nearby.|大部分員工住在附近。
++Almost all employees live nearby.|幾乎所有員工都住在附近。
+!不能說 almost employees。也可以說 most of the employees。
+
+考|選哪個？We look forward to ___ from you. (hear / hearing)
+=答案：hearing
++We look forward to hearing from you.|我們期待收到您的回覆。
+!look forward to 的 to 是介系詞，後面接名詞或 V-ing。同類：be used to、be committed to、object to。
+
+考|選哪個？The report must ___ by Friday. (submit / be submitted)
+=答案：be submitted
++The report must be submitted by Friday.|報告必須在週五前交出。
+!報告是「被交出」，要用被動：助動詞 + be + 過去分詞。submit 後面沒有受詞也是線索。
+
+考|選哪個？She speaks English ___. (fluent / fluently)
+=答案：fluently
++She speaks English fluently.|她英文說得很流利。
+!修飾動詞 speaks 要用副詞。fluent 是形容詞，用在 She is fluent in English.
+
+考|選哪個？All employees ___ required to wear a badge. (is / are)
+=答案：are
++All employees are required to wear a badge.|所有員工都必須配戴識別證。
+!主詞 employees 是複數。be required to + 原形動詞是「必須」。
+
+考|選哪個？Each of the rooms ___ a view. (has / have)
+=答案：has
++Each of the rooms has a view.|每間房都有景觀。
+!真正的主詞是 each，單數。不要被中間的 rooms 騙了。
+
+考|選哪個？The hotel ___ we stayed was near the beach. (where / which)
+=答案：where
++The hotel where we stayed was near the beach.|我們住的飯店在海灘附近。
+!空格後面 we stayed 已經完整，缺的是地點，用 where（等於 in which）。如果是 The hotel ___ we booked，缺受詞，才用 which。
+
+考|選哪個？___ the bad weather, the flight left on time. (Despite / Although)
+=答案：Despite
++Despite the bad weather, the flight left on time.|儘管天氣不佳，班機仍準時起飛。
+!the bad weather 是名詞，用介系詞 Despite。Although 後面要接主詞 + 動詞。
+
+考|選哪個？If you ___ any questions, please call us. (have / will have)
+=答案：have
++If you have any questions, please call us.|如有任何問題，請來電。
+!if 表示條件時，子句用現在式代替未來。when、before、after、as soon as 也一樣。
+
+考|選哪個？The manager asked everyone ___ on time. (be / to be)
+=答案：to be
++The manager asked everyone to be on time.|經理要求大家準時。
+!ask 人 to V。同類：tell、remind、encourage、allow、require。
+
+考|選哪個？The manager let us ___ early. (leave / to leave)
+=答案：leave
++The manager let us leave early.|經理讓我們提早離開。
+!let、make、have 後面接「人 + 原形動詞」。help 接原形或 to V 都可以。
+
+考|選哪個？We need to finish ___ the files today. (organizing / to organize)
+=答案：organizing
++We need to finish organizing the files today.|我們今天必須整理完檔案。
+!finish 後面接 V-ing。同類：enjoy、avoid、consider、suggest、recommend、postpone。
+
+考|選哪個？They decided ___ the project. (delaying / to delay)
+=答案：to delay
++They decided to delay the project.|他們決定延後專案。
+!decide 後面接 to V。同類：plan、agree、hope、offer、refuse、expect、fail。
+
+考|選哪個？This model is ___ than the old one. (more cheap / cheaper)
+=答案：cheaper
++This model is cheaper than the old one.|這款比舊款便宜。
+!短的形容詞加 -er。要加強語氣可以用 much、far、even，例如 much cheaper，不能用 very。
+
+考|選哪個？It is the ___ building in the city. (taller / tallest)
+=答案：tallest
++It is the tallest building in the city.|這是全市最高的建築。
+!前面有 the，後面有範圍 in the city，用最高級。
+
+考|選哪個？He has worked here ___ 2015. (for / since)
+=答案：since
++He has worked here since 2015.|他從 2015 年起在這裡工作。
+!2015 是起點，用 since。如果是一段時間，例如 ten years，用 for。
+
+考|選哪個？The conference ___ last week. (was held / has been held)
+=答案：was held
++The conference was held last week.|會議在上週舉行。
+!有 last week 這種明確的過去時間，用過去式，不用現在完成式。
+
+考|選哪個？By next June, she ___ here for ten years. (will work / will have worked)
+=答案：will have worked
++By next June, she will have worked here for ten years.|到明年六月，她就在這裡工作滿十年了。
+!By + 未來時間，表示「到那時已經」，用未來完成式 will have + 過去分詞。
+
+考|選哪個？The ___ of the new store is next Monday. (open / opening)
+=答案：opening
++The opening of the new store is next Monday.|新店下週一開幕。
+!the ___ of 中間要放名詞。opening 是名詞「開幕」，也有「職缺」的意思。
+
+考|選哪個？We offer a ___ range of products. (wide / widely)
+=答案：wide
++We offer a wide range of products.|我們提供各式各樣的產品。
+!修飾名詞 range 要用形容詞。a wide range of 是固定搭配，「各式各樣的」。
+
+考|選哪個？The prices are ___ reasonable. (surprising / surprisingly)
+=答案：surprisingly
++The prices are surprisingly reasonable.|價格出乎意料地合理。
+!修飾形容詞 reasonable 要用副詞。順序是 be 動詞 + 副詞 + 形容詞。
+
+考|選哪個？Please keep the documents ___. (safe / safely)
+=答案：safe
++Please keep the documents safe.|請把文件保管好。
+!keep + 受詞 + 形容詞，形容詞是在說明 documents 的狀態。同類：make、find、leave。
+
+考|選哪個？Mr. Lee completed the project by ___. (him / himself)
+=答案：himself
++Mr. Lee completed the project by himself.|李先生獨力完成了這個專案。
+!by oneself 是「獨自、靠自己」。on his own 意思相同。
+
+考|選哪個？Both the price ___ the quality are important. (and / or)
+=答案：and
++Both the price and the quality are important.|價格和品質都很重要。
+!成對出現：both A and B、either A or B、neither A nor B、not only A but also B。
+
+考|選哪個？Neither the manager nor the employees ___ informed. (was / were)
+=答案：were
++Neither the manager nor the employees were informed.|經理和員工都沒有接到通知。
+!either…or、neither…nor 的動詞跟著「離它最近」的主詞，這裡是 employees。
+
+考|選哪個？The number of visitors ___ increased. (has / have)
+=答案：has
++The number of visitors has increased.|訪客人數增加了。
+!the number of（…的數量）是單數；a number of（許多）接複數動詞，例如 A number of visitors have complained.
+
+考|選哪個？___ of the staff attended the training. (Most / Almost)
+=答案：Most
++Most of the staff attended the training.|大部分員工都參加了訓練。
+!almost 是副詞，不能直接接 of。要用 almost 得說 almost all of the staff。
+
+考|選哪個？The meeting was so long ___ we missed lunch. (that / than)
+=答案：that
++The meeting was so long that we missed lunch.|會議開太久，我們錯過了午餐。
+!so + 形容詞 + that + 句子：「太…以至於」。接名詞時用 such，例如 such a long meeting that。
+
+考|選哪個？The box is ___ heavy to lift. (so / too)
+=答案：too
++The box is too heavy to lift.|這箱子太重，搬不動。
+!too + 形容詞 + to V 是「太…而不能」，後面沒有 not，但意思是否定。
+
+考|選哪個？I'd rather ___ by train. (go / to go)
+=答案：go
++I'd rather go by train.|我寧可搭火車去。
+!would rather 後面接原形動詞。had better 也是，例如 You had better call first.
+
+考|選哪個？She suggested that he ___ a doctor. (sees / see)
+=答案：see
++She suggested that he see a doctor.|她建議他去看醫生。
+!suggest、recommend、request、insist 後面的 that 子句用原形動詞，等於省略了 should。
+
+考|選哪個？Customers ___ order online get free shipping. (who / which)
+=答案：who
++Customers who order online get free shipping.|線上訂購的顧客享免運費。
+!前面是人，後面缺主詞，用 who。前面是事物才用 which；that 兩個都可以。
+
+考|選哪個？The woman ___ car was damaged called the police. (who / whose)
+=答案：whose
++The woman whose car was damaged called the police.|車子受損的那位女士報了警。
+!空格後面直接接名詞 car，表示「她的車」，用所有格 whose。
+
+考|選哪個？The schedule is subject to ___. (change / changing)
+=答案：change
++The schedule is subject to change.|時程可能會變動。
+!be subject to + 名詞是「可能會、須經」。常見：subject to change 可能變動；subject to approval 須經核准。
+
+考|選哪個？Please contact us ___ email. (by / with)
+=答案：by
++Please contact us by email.|請用電子郵件與我們聯絡。
+!by + 方式，中間不加冠詞：by email、by phone、by credit card、by bus。
+
+考|選哪個？The train arrives ___ 9:15. (at / on)
+=答案：at
++The train arrives at 9:15.|火車九點十五分到。
+!幾點用 at，哪天用 on（on Monday），月份、年份用 in（in May、in 2027）。
+
+考|選哪個？We are responsible ___ customer service. (for / of)
+=答案：for
++We are responsible for customer service.|我們負責客戶服務。
+!be responsible for 負責。同類：be eligible for 有資格、be known for 以…聞名、apply for 申請。
+
+考|選哪個？Our products comply ___ safety rules. (to / with)
+=答案：with
++Our products comply with safety rules.|我們的產品符合安全規定。
+!comply with 遵守。意思相近的 adhere to、conform to 用 to。
+
+考|選哪個？The room can ___ 50 people. (accommodate / accompany)
+=答案：accommodate
++The room can accommodate 50 people.|這個房間可容納五十人。
+!accommodate 是「容納、配合需求」，accompany 是「陪同」。
+
+考|選哪個？The office is ___ located near the station. (convenient / conveniently)
+=答案：conveniently
++The office is conveniently located near the station.|辦公室位於車站附近，很方便。
+!be 動詞和過去分詞 located 之間放副詞。conveniently located 是租屋、飯店廣告常見的固定說法。
+
+考|選哪個？___ finished the report, he went home. (Having / Had)
+=答案：Having
++Having finished the report, he went home.|他完成報告後就回家了。
+!Having + 過去分詞放句首，表示「先做完這件事」，等於 After he had finished the report。
+
+考|選哪個？The ___ report is on your desk. (attaching / revised)
+=答案：revised
++The revised report is on your desk.|修訂過的報告在你桌上。
+!報告是「被修訂」，用過去分詞當形容詞。同類：the attached file 附件、the enclosed form 隨信附上的表格。
+
+考|選哪個？We need someone ___ can speak Japanese. (who / whom)
+=答案：who
++We need someone who can speak Japanese.|我們需要會說日文的人。
+!空格後面是動詞 can speak，缺主詞，用 who。whom 是受詞，後面會接主詞 + 動詞。
+
+考|選哪個？Not only ___ late, but he also forgot the files. (he was / was he)
+=答案：was he
++Not only was he late, but he also forgot the files.|他不但遲到，還忘了帶檔案。
+!Not only 放在句首時要倒裝：助動詞或 be 動詞移到主詞前。
+
+考|選哪個？Please let me know ___ you can attend. (whether / that)
+=答案：whether
++Please let me know whether you can attend.|請告訴我您能否出席。
+!還不確定的「是否」用 whether 或 if；that 用在已確定的事實。
+
+說|「會議延後到週五」英文怎麼說？
+=The meeting has been postponed until Friday.
++The meeting has been put off until Friday.|會議延後到週五。（put off 較口語）
++The meeting has been rescheduled for Friday.|會議改到週五。（改時間，不一定是延後）
+!延後用 until，改期用 rescheduled for。提前則是 The meeting has been moved up to Wednesday.
+
+說|「我想確認一下訂單」英文怎麼說？
+=I'd like to check on my order.
++I'm calling to check the status of my order.|我打來詢問訂單的狀態。
++Could you confirm my order, please?|可以請您確認我的訂單嗎？
+!check on 是「看看進度」；confirm 是「確定內容無誤」。
+
+說|「附件是您要的檔案」英文怎麼說？
+=Please find attached the file you requested.
++I've attached the file you asked for.|我附上了您要的檔案。（較自然、口語）
++Attached is the updated schedule.|附件是更新後的時程表。
+!少說 Attached please find，聽起來老派。寄出前別忘了真的附上檔案。
+
+說|「抱歉這麼晚才回信」英文怎麼說？
+=I'm sorry for the late reply.
++I apologize for the delay in getting back to you.|很抱歉延遲回覆您。（較正式）
++Thank you for your patience.|感謝您的耐心等候。（語氣較正面）
+!get back to 人 是「回覆某人」。for 後面接名詞或 V-ing。
+
+說|「我會盡快回覆你」英文怎麼說？
+=I'll get back to you as soon as possible.
++I'll get back to you by the end of the day.|我今天下班前回覆你。（有明確時間，更專業）
++Let me check and get back to you.|我確認一下再回覆你。
+!as soon as possible 縮寫 ASAP，對別人說「請 ASAP」容易顯得在催，對客戶少用。
+
+說|「你方便什麼時候開會？」英文怎麼說？
+=When would be a good time for you to meet?
++Are you available on Thursday afternoon?|您週四下午有空嗎？
++Does 3 p.m. work for you?|下午三點您可以嗎？
+!不要說 When are you convenient?，convenient 不能用來形容人。要說 When is it convenient for you?
+
+說|「我想請一天假」英文怎麼說？
+=I'd like to take a day off.
++May I take next Friday off?|我下週五可以請假嗎？
++I need to take a sick day today.|我今天要請病假。
+!請假是 take … off；病假 sick leave，特休 paid leave 或 annual leave。
+
+說|「這個可以打折嗎？」英文怎麼說？
+=Can you give me a discount on this?
++Is this on sale?|這個有特價嗎？
++Do you offer a discount for large orders?|大量訂購有折扣嗎？
+!discount on 商品，discount for 對象或條件。「打八折」是 20 percent off，不是 80 percent off。
+
+說|「我們缺貨了」英文怎麼說？
+=We are out of stock.
++That item is currently out of stock.|該商品目前缺貨。
++It will be back in stock next week.|下週會補到貨。
+!in stock 有現貨；sold out 賣完了。
+
+說|「我要退貨」英文怎麼說？
+=I'd like to return this.
++I'd like to get a refund.|我想要退款。
++Can I exchange this for a larger size?|可以換大一號嗎？
+!return 退貨、refund 退款、exchange A for B 換貨。發票、收據是 receipt。
+
+說|「他現在不在座位上」英文怎麼說？
+=He's not at his desk right now.
++May I take a message?|要我幫您留言嗎？
++He's in a meeting. Can he call you back?|他在開會，可以請他回電嗎？
+!留言給別人是 leave a message，幫別人記下留言是 take a message。
+
+說|「請稍等，我幫您轉接」英文怎麼說？
+=Please hold while I transfer your call.
++Hold on, please. I'll put you through.|請稍等，我幫您轉接。
++I'll connect you to the sales department.|我幫您轉接業務部。
+!put 人 through (to) 是電話用語「轉接」。hold 是「不要掛斷」。
+
+說|「我們同意你的看法」英文怎麼說？
+=We agree with you.
++I couldn't agree more.|我非常同意。（不是「不能同意」）
++We are on the same page.|我們想法一致。
+!agree 是動詞，不能說 I am agree。agree with 人或看法，agree to 提議或條件。
+
+說|「我想應徵這個職位」英文怎麼說？
+=I'd like to apply for this position.
++I'm writing to apply for the position of sales manager.|我來信應徵業務經理一職。
++I'm interested in the job opening on your website.|我對貴公司網站上的職缺有興趣。
+!apply for 職位，apply to 公司。「應徵者」是 applicant 或 candidate。
+
+說|「我負責客戶服務」英文怎麼說？
+=I'm in charge of customer service.
++I'm responsible for customer service.|我負責客戶服務。
++I handle customer complaints.|我處理客訴。
+!in charge of 帶有「主管」的意味；responsible for 是「職責包含」。
+
+說|「班機延誤兩小時」英文怎麼說？
+=The flight has been delayed by two hours.
++The flight is two hours behind schedule.|班機比時刻表晚兩小時。
++Our flight was delayed because of bad weather.|我們的班機因天候不佳延誤。
+!behind schedule 落後、ahead of schedule 提前、on schedule 照預定。
+
+說|「塞車，我會晚到十分鐘」英文怎麼說？
+=I'm stuck in traffic. I'll be ten minutes late.
++I'm running about ten minutes late.|我大概會晚十分鐘。
++Please start without me.|請先開始，不用等我。
+!run late 是「（快要）遲到了」。traffic 不可數，不說 a traffic。
+
+說|「我想訂一間雙人房」英文怎麼說？
+=I'd like to book a double room.
++I'd like to reserve a room for two nights.|我想訂兩晚的房間。
++Is breakfast included?|有含早餐嗎？
+!double room 是一張雙人床，twin room 是兩張單人床。
+
+說|「我想要靠走道的座位」英文怎麼說？
+=I'd like an aisle seat, please.
++Could I have a window seat?|可以給我靠窗的座位嗎？
++Are there any seats available together?|還有連在一起的座位嗎？
+!aisle 的 s 不發音，唸 /aɪl/。
+
+說|「可以幫我結帳嗎？」英文怎麼說？
+=Could we have the check, please?
++Can we get separate checks?|可以分開結帳嗎？
++Do you take credit cards?|可以刷卡嗎？
+!美式用 check，英式用 bill。請客是 It's on me.（我請客。）
+
+說|「這台機器故障了」英文怎麼說？
+=This machine is out of order.
++The copier isn't working.|影印機壞了。
++The elevator has broken down.|電梯故障了。
+!out of order 多用在公用設備，貼公告常見。車子、機器「拋錨」用 break down。
+
+說|「請在這裡簽名」英文怎麼說？
+=Please sign here.
++Please fill out this form and sign at the bottom.|請填寫這份表格並在底部簽名。
++We need your signature on page three.|第三頁需要您簽名。
+!sign 是動詞；名詞「簽名」是 signature，不是 sign。
+
+說|「我們趕不上截止日期」英文怎麼說？
+=We won't be able to meet the deadline.
++Could we have an extension?|可以延長期限嗎？
++We need two more days to finish.|我們還需要兩天才能完成。
+!趕上期限用 meet the deadline，錯過用 miss the deadline。
+
+說|「我們超出預算了」英文怎麼說？
+=We are over budget.
++The project went over budget by 10 percent.|這個專案超出預算一成。
++We need to stay within budget.|我們必須控制在預算內。
+!over budget 超出、under budget 低於、within budget 在預算內，中間都不加 the。
+
+說|「請把音量調小」英文怎麼說？
+=Could you turn down the volume, please?
++Please turn it down.|請把它關小聲。
++Could you turn up the air conditioner?|可以把冷氣開強一點嗎？
+!turn on 開、turn off 關、turn up 調大、turn down 調小（也有「拒絕」的意思）。
+
+說|「我們換個時間吧」英文怎麼說？
+=Let's reschedule.
++Can we move our meeting to Tuesday?|我們的會議可以改到週二嗎？
++Something came up. Can we do it another time?|我臨時有事，可以改天嗎？
+!Something came up 是婉轉說「臨時有事」，不必交代原因。
+
+說|「你可以幫我一個忙嗎？」英文怎麼說？
+=Could you do me a favor?
++Could you give me a hand with these boxes?|可以幫我搬這些箱子嗎？
++Would you mind opening the window?|你介意開一下窗嗎？
+!Would you mind + V-ing。回答「不介意」要說 No, not at all.
+
+說|「我不太確定，我查一下」英文怎麼說？
+=I'm not sure. Let me check.
++Let me look into it.|讓我了解一下狀況。
++I'll find out and let you know.|我查清楚後告訴你。
+!look into 是「調查、了解」。聽不清楚時可說 Could you say that again?
+
+說|「歡迎有問題隨時聯絡我」英文怎麼說？
+=Please feel free to contact me if you have any questions.
++Please don't hesitate to contact us.|請儘管與我們聯絡。（較正式）
++Let me know if you need anything else.|還需要什麼請告訴我。（較口語）
+!contact 是及物動詞，直接接人，不能說 contact to me 或 contact with me。
+
+說|「感謝您的耐心等候」英文怎麼說？
+=Thank you for your patience.
++Thank you for waiting.|謝謝您的等候。
++We appreciate your understanding.|感謝您的諒解。
+!appreciate 後面接「事」，不接人：I appreciate your help.，不說 I appreciate you help me.
+
+說|「我們公司成立於 1990 年」英文怎麼說？
+=Our company was founded in 1990.
++Our company was established in 1990.|本公司成立於 1990 年。
++We have been in business for over 30 years.|我們營業超過三十年了。
+!found（創立）的三態是 found – founded – founded，不要和 find 的過去式 found 搞混。
+
+說|「業績成長了一成」英文怎麼說？
+=Sales increased by 10 percent.
++Sales went up 10 percent last quarter.|上一季銷售額成長一成。
++Profits fell from 5 million to 4 million dollars.|獲利從五百萬降到四百萬美元。
+!by 是「增減了多少」，to 是「到達多少」，差一個字意思差很多。
+
+說|「開會時我會做紀錄」英文怎麼說？
+=I'll take notes during the meeting.
++I'll take the minutes.|我來做會議紀錄。
++I'll send out the minutes this afternoon.|我下午會寄出會議紀錄。
+!minutes 用複數時是「會議紀錄」，不是「分鐘」。議程是 agenda。
+
+說|「請確認收到這封信」英文怎麼說？
+=Please confirm that you have received this email.
++Please let me know when you get this.|收到請告訴我。
++I confirm receipt of your email.|我確認已收到您的來信。
+!confirm receipt of 是正式書信用語，receipt 在這裡是「收到」，不是「收據」。
+
+說|「產品有兩年保固」英文怎麼說？
+=The product comes with a two-year warranty.
++The warranty covers parts and labor.|保固包含零件和工資。
++Is this still under warranty?|這個還在保固期內嗎？
+!two-year 當形容詞時 year 不加 s，中間有連字號。
+
+說|「運費是免費的嗎？」英文怎麼說？
+=Is shipping free?
++Shipping is free on orders over 50 dollars.|訂單滿五十美元免運費。
++How long does delivery take?|送貨要多久？
+!shipping 多指運送和運費，delivery 著重「送到」。宅配到府是 home delivery。
+
+說|「我想升級我的方案」英文怎麼說？
+=I'd like to upgrade my plan.
++I'd like to cancel my subscription.|我想取消訂閱。
++When does my contract expire?|我的合約什麼時候到期？
+!續約是 renew，到期是 expire。
+
+說|「這裡可以停車嗎？」英文怎麼說？
+=Can I park here?
++Is there a parking lot nearby?|附近有停車場嗎？
++Is parking included?|有包含停車嗎？
+!parking lot 是平面停車場，parking garage 是停車大樓或室內停車場。
+
+說|「公司提供哪些福利？」英文怎麼說？
+=What benefits does the company offer?
++The job comes with health insurance and paid vacation.|這份工作有醫療保險和帶薪休假。
++Is there room for promotion?|有升遷機會嗎？
+!benefits 用複數時指員工「福利」。
+
+說|「我們需要更多人手」英文怎麼說？
+=We are short of staff.
++We are understaffed this month.|我們這個月人手不足。
++We need to hire two more people.|我們需要再請兩個人。
+!short of 或 short on 都是「缺少」。be understaffed 是「人手不足」。
+
+說|「我先走一步」英文怎麼說？
+=I have to get going.
++I'm heading out. See you tomorrow.|我先走了，明天見。
++I'm leaving for the day.|我今天先下班了。
+!下班回家說 I'm off 或 I'm leaving for the day。get off work 是「下班」。
+
+說|「辛苦了」英文怎麼說？
+=Great job today. Thank you for your hard work.
++Thanks for all your hard work on this project.|這個專案辛苦你了。
++I really appreciate your effort.|真的很感謝你的付出。
+!英文沒有完全對應的說法，要看情境：道謝用 Thank you for your hard work，道別用 See you tomorrow。
+
+說|「麻煩你了」英文怎麼說？
+=Thank you for your help.
++Thanks in advance for your help.|先謝謝你的幫忙。
++Sorry to bother you, but could you check this?|抱歉打擾，可以幫我看一下這個嗎？
+!拜託之前用 Sorry to bother you；事後道謝用 Thank you for your help。
