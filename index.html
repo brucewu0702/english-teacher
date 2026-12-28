@@ -517,9 +517,10 @@ function cardOf(src){const L=src.trim().split('\n'),[w,ipa,pos,main]=L[0].split(
     +sec('多益比例',(o.r?o.r.join('')+' ':'')+'以下比例是估計，不是官方統計：\nRATIO|'+o['%'][0])+`## 最佳中文\n${o.b[0]}`}
 function loadCards(){return ready??=fetch('cards.txt').then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{const c=new Map(),f=new Map();
   for(const src of t.split(/\n\s*\n/)){if(!src.trim())continue;const[w,,pos]=src.trim().split('\n')[0].split('|');c.set(w.trim().toLowerCase(),src);
-    for(const x of (pos.match(/[A-Za-z][A-Za-z'-]*(?![A-Za-z.])/g)||[]))if(x.length>2&&!f.has(x.toLowerCase()))f.set(x.toLowerCase(),w.trim().toLowerCase())}
+    for(const x of (pos.match(/(?<![A-Za-z])[A-Za-z][A-Za-z'-]*(?![A-Za-z.'-])/g)||[]))if(x.length>2&&x!=='pro'&&!f.has(x.toLowerCase()))f.set(x.toLowerCase(),w.trim().toLowerCase())}
   return{c,f}}).catch(()=>{ready=null;return null})}
-async function builtin(q){const b=await loadCards();if(!b)return'';const all=q.toLowerCase().split(/\s*[,/]\s*/),find=x=>{if(b.c.has(x))return x;if(b.f.has(x))return b.f.get(x);
+async function builtin(q){const b=await loadCards();if(!b)return'';const all=q.toLowerCase().split(/\s*[,/]\s*/),find=x=>{if(b.c.has(x))return x;if(x==='overalls')return''; // 吊帶工作褲，不是 overall 的變化形
+   if(b.f.has(x))return b.f.get(x);
     const m=x.match(/^(.{3,}?)(ies|es|s|ied|ed|d|ing)$/);if(!m)return'';
     for(const[r,to]of[[/ies$|ied$/,'y'],[/(es|s|ed|ing)$/,''],[/(ed|ing|es)$/,'e'],[/s$/,''],[/(.)\1(ed|ing)$/,'$1']]){const y=x.replace(r,to);if(y!==x&&b.c.has(y))return y}return''};
   const w=find(all[0]);if(!w||all.some(x=>find(x)!==w))return'';
