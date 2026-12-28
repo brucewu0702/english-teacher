@@ -16836,7 +16836,7 @@ main|meɪn|adj. 形容詞|主要的
 %主要的=100
 b主要的
 
-die|daɪ|v. 動詞　三態 die – died – died|死亡、（電池）沒電
+die|daɪ|v. 動詞　三態 die – died – died　現在分詞 dying|死亡、（電池）沒電
 1死亡|The plant died because no one watered it.|沒人澆水，植物枯死了。
 2（機器、電池）停止運作、沒電|My phone battery died.|我的手機沒電了。
 g 現在分詞是 dying；形容詞「死的」是 dead。
@@ -17937,7 +17937,7 @@ complete|kəmˈpliːt|v. 動詞／adj. 形容詞　三態 complete – completed
 %完成=65|完整的=35
 b完成；完整的
 
-lie|laɪ|v. 動詞／n. 名詞　三態 lie – lay – lain　複數 lies|躺、位於、說謊
+lie|laɪ|v. 動詞／n. 名詞　三態 lie – lay – lain　現在分詞 lying　複數 lies|躺、位於、說謊
 1躺、平放|A dog is lying on the floor.|一隻狗躺在地板上。
 2位於|The town lies near the coast.|這座小鎮靠近海岸。
 3說謊（三態 lie – lied – lied）|He lied about his age.|他謊報年齡。
@@ -18324,3 +18324,563 @@ simply|ˈsɪmpli|adv. 副詞|只要、簡單地
 ~simplify|簡化。
 %只要、只是=70|簡單地=30
 b只要；簡單地
+
+bank|bæŋk|n. 名詞　複數 banks|銀行、河岸
+1銀行|The bank opens at nine.|銀行九點開門。
+2bank account 銀行帳戶|I opened a bank account.|我開了銀行帳戶。
+3河岸|People are sitting on the bank of the river.|人們坐在河岸上。
+~banker|銀行家。
+~blank|空白的，拼字相似。
+%銀行=95|河岸=5
+b銀行；河岸
+
+firm|fɜːrm|n. 名詞／adj. 形容詞　複數 firms　比較級 firmer – firmest|公司、堅定的、堅硬的
+1公司、事務所|She works for a law firm.|她在律師事務所工作。
+2堅定的、確定的|We need a firm answer.|我們需要確定的答覆。
+3堅硬的|I like a firm bed.|我喜歡硬一點的床。
+~film|電影，拼字相似。
+~form|表格，拼字相似。
+%公司=80|堅定的=12|堅硬的=8
+b公司；事務所；堅定的
+
+cell|sel|n. 名詞　複數 cells|細胞、手機（cell phone）
+1cell phone 手機|Please turn off your cell phone.|請關手機。
+2細胞|The body is made of cells.|身體由細胞組成。
+~sell|賣，發音相同。
+~cellar|地下室。
+%手機（cell phone）=60|細胞=40
+b細胞；手機（cell phone）
+
+article|ˈɑːrtɪkl|n. 名詞　複數 articles|文章、物品
+1文章|I read an article about the company.|我看了一篇關於那家公司的文章。
+2an article of clothing 一件衣物|Each article of clothing has a tag.|每件衣物都有標籤。
+~essay|短文、論說文。
+~artist|藝術家，拼字相似。
+%文章=92|物品=8
+b文章；（一件）物品
+
+fast|fæst|adj. 形容詞／adv. 副詞　比較級 faster – fastest|快的、快地
+1快地|He drives too fast.|他開車太快。
+2快的|This is the fastest way.|這是最快的方法。
+g 副詞也是 fast，沒有 fastly 這個字。
+~quick|快的，指時間短。
+~fasten|繫緊，拼字相似。
+%快地=50|快的=50
+b快的；快地
+
+attack|əˈtæk|n. 名詞／v. 動詞　複數 attacks　三態 attack – attacked – attacked|攻擊、（疾病）發作
+1攻擊|The website was under attack.|網站遭到攻擊。
+2heart attack 心臟病發作|He had a heart attack last year.|他去年心臟病發作。
+3攻擊（動詞）|The dog attacked a man.|那隻狗攻擊了一個人。
+~attach|附上，拼字相似。
+~attract|吸引，拼字相似。
+%攻擊=80|發作=20
+b攻擊；（疾病）發作
+
+foreign|ˈfɔːrən|adj. 形容詞|外國的
+p g 不發音。
+1外國的|Do you speak any foreign languages?|你會說外語嗎？
+2foreign currency 外幣|You can change foreign currency here.|這裡可以兌換外幣。
+~foreigner|外國人。
+~overseas|海外的、在海外。
+%外國的=100
+b外國的
+
+surprise|sərˈpraɪz|n. 名詞／v. 動詞　複數 surprises　三態 surprise – surprised – surprised|驚喜、使驚訝
+1驚喜、意外的事|We have a surprise for you.|我們有個驚喜要給你。
+2使驚訝（動詞）|The news surprised everyone.|這個消息讓大家很驚訝。
+3to one's surprise 令某人驚訝的是|To my surprise, he agreed.|令我驚訝的是，他同意了。
+g surprised 形容人感到驚訝，surprising 形容事情令人驚訝。
+~amaze|使驚奇，程度較強。
+~supervise|監督，拼字相似。
+%驚喜=50|使驚訝=50
+b驚喜；使驚訝
+
+feature|ˈfiːtʃər|n. 名詞／v. 動詞　複數 features　三態 feature – featured – featured|特色、以…為特色
+1特色、功能|The phone has many new features.|這支手機有很多新功能。
+2以…為特色、由…主打（動詞）|The show features local artists.|這場展覽以當地藝術家為主。
+3（報章）專題報導|The magazine ran a feature on our store.|雜誌刊登了我們店的專題報導。
+~future|未來，拼字相似。
+~characteristic|特徵。
+%特色、功能=60|以…為特色=35|專題報導=5
+b特色；功能；以…為特色
+
+factor|ˈfæktər|n. 名詞　複數 factors|因素
+1因素|Price is an important factor.|價格是重要因素。
+2key factor 關鍵因素|Location was a key factor in our choice.|地點是我們選擇的關鍵因素。
+~factory|工廠，多一個 y。
+~actor|演員，拼字相似。
+%因素=100
+b因素
+
+pretty|ˈprɪti|adv. 副詞／adj. 形容詞　比較級 prettier – prettiest|相當、漂亮的
+1相當（口語）|The test was pretty easy.|考試相當簡單。
+2漂亮的|What a pretty dress!|好漂亮的洋裝！
+~quite|相當，較正式。
+~beautiful|美麗的，程度較強。
+%相當=65|漂亮的=35
+b相當；漂亮的
+
+recently|ˈriːsntli|adv. 副詞|最近
+1最近|We recently moved to a new office.|我們最近搬到新辦公室。
+2until recently 直到最近|Until recently, she worked in sales.|直到最近，她都在業務部工作。
+g 用過去式或現在完成式，不用現在式。
+~recent|形容詞「最近的」。
+~lately|最近，多用現在完成式。
+%最近=100
+b最近
+
+affect|əˈfekt|v. 動詞　三態 affect – affected – affected|影響
+1影響|The weather affected our sales.|天氣影響了我們的業績。
+2be affected by 受…影響|Many flights were affected by the storm.|很多班機受到暴風雨影響。
+g affect 是動詞，後面直接接受詞，不加 on；effect 是名詞，用 have an effect on。
+~effect|名詞「影響」。
+~infect|感染，拼字相似。
+%影響=100
+b影響
+
+drop|drɑːp|v. 動詞／n. 名詞　三態 drop – dropped – dropped　複數 drops|掉落、下降、放下
+1下降|Sales dropped last month.|業績上個月下滑。
+2掉落|I dropped my phone.|我的手機掉了。
+3drop off 送交、放下（人）|Please drop off the form at the front desk.|請把表格交到櫃台。
+4下降（名詞）|There was a drop in price.|價格下跌了。
+~drip|滴下，拼字相似。
+~fall|下降；掉落。
+%下降=50|掉落=20|送交=30
+b下降；掉落；送交（drop off）
+
+recent|ˈriːsnt|adj. 形容詞|最近的
+1最近的|Please bring a recent photo.|請帶一張近照。
+2in recent years 近年來|In recent years, prices have gone up.|近年來物價上漲了。
+~recently|副詞「最近」。
+~resent|怨恨，拼字相似。
+%最近的=100
+b最近的
+
+relate|rɪˈleɪt|v. 動詞　三態 relate – related – related|有關聯
+1related to 和…有關|This problem is related to the new system.|這個問題和新系統有關。
+2relate to 有關（動詞）|The question relates to your order.|這個問題和您的訂單有關。
+~related|相關的，形容詞。
+~relative|親戚；相對的。
+%有關聯=95|理解、認同=5
+b有關聯（relate to）
+
+official|əˈfɪʃl|adj. 形容詞／n. 名詞　複數 officials|正式的、官員
+1正式的、官方的|This is the official website.|這是官方網站。
+2官員（名詞）|City officials will visit the site.|市府官員會來視察現場。
+~officially|副詞「正式地」。
+~officer|主管人員；警官。
+%正式的=65|官員=35
+b正式的；官方的；官員
+
+financial|faɪˈnænʃl|adj. 形容詞|財務的
+1財務的、金融的|The company has financial problems.|這家公司有財務問題。
+2financial report 財務報告|The financial report is due on Friday.|財務報告星期五要交。
+~finance|名詞「財務」。
+~financially|副詞「在財務上」。
+%財務的=100
+b財務的；金融的
+
+miss|mɪs|v. 動詞　三態 miss – missed – missed|錯過、想念
+1錯過|I missed the last train.|我錯過了末班車。
+2想念|We will miss you.|我們會想念你。
+3漏掉、缺（missing 不見的）|A page is missing. I must have missed it.|少了一頁，我一定是漏掉了。
+g miss 後面接 V-ing：miss seeing the show。
+~Miss|小姐（未婚女性的稱呼）。
+~mess|雜亂，拼字相似。
+%錯過=65|想念=20|漏掉=15
+b錯過；想念；漏掉
+
+art|ɑːrt|n. 名詞　複數 arts|藝術
+1藝術（品）|The museum has a lot of modern art.|這間博物館有很多現代藝術品。
+2art gallery 畫廊|There is an art gallery near here.|這附近有一家畫廊。
+~artist|藝術家。
+~arm|手臂，拼字相似。
+%藝術=100
+b藝術（品）
+
+campaign|kæmˈpeɪn|n. 名詞／v. 動詞　複數 campaigns　三態 campaign – campaigned – campaigned|宣傳活動
+p g 不發音。
+1（廣告、宣傳）活動|We started a new advertising campaign.|我們展開了新的廣告宣傳。
+2競選、宣傳（動詞）|He is campaigning for mayor.|他正在競選市長。
+~company|公司，拼字相似。
+~event|（單次的）活動。
+%宣傳活動=88|競選=12
+b（廣告、宣傳）活動；競選
+
+private|ˈpraɪvət|adj. 形容詞|私人的
+1私人的|This is private property.|這裡是私人土地。
+2in private 私下|Can we talk in private?|我們可以私下談嗎？
+~privacy|名詞「隱私」。
+~public|公共的，是反義字。
+%私人的=100
+b私人的
+
+pause|pɔːz|v. 動詞／n. 名詞　三態 pause – paused – paused　複數 pauses|暫停
+1暫停（動詞）|She paused for a moment.|她停頓了一下。
+2暫停、停頓（名詞）|There was a short pause.|停頓了一會兒。
+~stop|停止。
+~pose|擺姿勢；造成（問題），發音相似。
+%暫停（動詞）=65|暫停（名詞）=35
+b暫停；停頓
+
+everyone|ˈevriwʌn|pron. 代名詞|每個人
+1每個人|Everyone is here.|大家都到了。
+2everyone else 其他所有人|Everyone else has left.|其他人都離開了。
+g 當單數用，動詞加 s。every one（分開寫）要接 of：every one of them。
+~everybody|每個人，意思相同。
+~someone|某人。
+%每個人=100
+b每個人；大家
+
+forget|fərˈɡet|v. 動詞　三態 forget – forgot – forgotten|忘記
+1忘記|I forgot his name.|我忘了他的名字。
+2forget to 忘記去做…|Don't forget to sign the form.|別忘了在表格上簽名。
+g forget to + 動詞是「忘了去做」；forget + V-ing 是「忘了做過」。
+~remember|記得，是反義字。
+~leave|把東西「忘在某處」要用 leave：I left it at home.
+%忘記=100
+b忘記
+
+page|peɪdʒ|n. 名詞／v. 動詞　複數 pages　三態 page – paged – paged|頁、廣播呼叫
+1頁|Please turn to page ten.|請翻到第十頁。
+2（用廣播）呼叫（動詞）|Please page Dr. Lee.|請廣播呼叫李醫師。
+~cage|籠子，拼字相似。
+~web page|網頁。
+%頁=95|呼叫=5
+b頁
+
+worry|ˈwɜːri|v. 動詞／n. 名詞　三態 worry – worried – worried　複數 worries|擔心
+1擔心|Don't worry. We have time.|別擔心，我們有時間。
+2be worried about 擔心…|I'm worried about the cost.|我擔心費用。
+~concerned|擔心的，較正式。
+~sorry|抱歉的，拼字相似。
+%擔心=100
+b擔心
+
+summer|ˈsʌmər|n. 名詞　複數 summers|夏天
+1夏天|The hotel is busy in the summer.|這家飯店夏天很忙。
+2summer vacation 暑假|We went to Japan during summer vacation.|我們暑假去了日本。
+~summary|摘要，拼字相似。
+~winter|冬天。
+%夏天=100
+b夏天
+
+drink|drɪŋk|v. 動詞／n. 名詞　三態 drink – drank – drunk　複數 drinks|喝、飲料
+1喝|I drink two cups of coffee a day.|我每天喝兩杯咖啡。
+2飲料（名詞）|Would you like a drink?|你想喝點什麼嗎？
+~beverage|飲料，較正式。
+~drunk|喝醉的；drink 的過去分詞。
+%喝=60|飲料=40
+b喝；飲料
+
+opinion|əˈpɪnjən|n. 名詞　複數 opinions|意見
+1意見、看法|What is your opinion?|你的意見是什麼？
+2in my opinion 我認為|In my opinion, the price is too high.|我認為價格太高了。
+~view|看法。
+~onion|洋蔥，拼字相似。
+%意見=100
+b意見；看法
+
+park|pɑːrk|n. 名詞／v. 動詞　複數 parks　三態 park – parked – parked|公園、停車
+1停車（動詞）|You can park behind the store.|你可以把車停在店後面。
+2公園|They are walking in the park.|他們正在公園散步。
+3parking lot 停車場|The parking lot is full. We parked on the street.|停車場滿了，我們停在路邊。
+~parking|停車（位），不可數。
+~pack|打包，拼字相似。
+%停車=55|公園=45
+b公園；停車
+
+represent|ˌreprɪˈzent|v. 動詞　三態 represent – represented – represented|代表
+1代表|She represents our company in Japan.|她在日本代表我們公司。
+2相當於、表示|This represents a 10 percent increase.|這表示成長了一成。
+~representative|名詞「代表；業務代表」。
+~present|呈現；出席的，拼字相似。
+%代表=80|表示=20
+b代表；表示
+
+key|kiː|n. 名詞／adj. 形容詞　複數 keys|鑰匙、關鍵的、按鍵
+1鑰匙|I lost my room key.|我弄丟了房間鑰匙。
+2關鍵的|She played a key role in the project.|她在這個專案中扮演關鍵角色。
+3the key to …的關鍵|Service is the key to success.|服務是成功的關鍵。
+~quay|碼頭，發音相同。
+~keyboard|鍵盤。
+%鑰匙=45|關鍵的=50|按鍵=5
+b鑰匙；關鍵的
+
+inside|ɪnˈsaɪd|prep. 介系詞／adv. 副詞|在…裡面、在室內
+1在…裡面|Your ticket is inside the envelope.|你的票在信封裡。
+2在室內|Let's wait inside.|我們在裡面等吧。
+~outside|在外面，是反義字。
+~indoors|在室內。
+%在裡面=100
+b在…裡面；在室內
+
+manager|ˈmænɪdʒər|n. 名詞　複數 managers|經理
+1經理、主管|I'd like to speak to the manager.|我想找經理。
+2assistant manager 副理|He is the assistant manager.|他是副理。
+~manage|動詞「管理」。
+~manner|方式，拼字相似。
+%經理=100
+b經理；主管
+
+international|ˌɪntərˈnæʃnəl|adj. 形容詞|國際的
+1國際的|This is an international company.|這是國際企業。
+2international flight 國際航班|Arrive three hours early for international flights.|搭國際航班請提早三小時到。
+~national|國家的、全國的。
+~domestic|國內的，和「國際的」相對。
+%國際的=100
+b國際的
+
+contain|kənˈteɪn|v. 動詞　三態 contain – contained – contained|包含、裝有
+1裝有、含有|This box contains office supplies.|這個箱子裝有辦公用品。
+2含有（成分）|The cake contains nuts.|這個蛋糕含有堅果。
+g 不用進行式。
+~container|容器。
+~include|包含（是其中一部分）；contain 指「裡面裝著」。
+%包含=100
+b包含；裝有
+
+notice|ˈnoʊtɪs|n. 名詞／v. 動詞　複數 notices　三態 notice – noticed – noticed|通知、注意到
+1通知、告示|There is a notice on the door.|門上有一張告示。
+2注意到（動詞）|I noticed a mistake in the bill.|我注意到帳單有錯。
+3short notice 臨時通知|Thank you for coming on such short notice.|謝謝你臨時接到通知還趕來。
+4（離職）預告|She gave two weeks' notice.|她提前兩週提出離職。
+~note|筆記；注意。
+~notify|動詞「通知」。
+%通知=60|注意到=40
+b通知；告示；注意到
+
+wonder|ˈwʌndər|v. 動詞／n. 名詞　三態 wonder – wondered – wondered　複數 wonders|想知道、奇觀
+1想知道|I wonder why he is late.|我想知道他為什麼遲到。
+2I was wondering if 不知道您能否…（禮貌請求）|I was wondering if you could help me.|不知道您能不能幫我。
+3no wonder 難怪|No wonder you are tired.|難怪你這麼累。
+~wander|閒逛，拼字、發音相似。
+~wonderful|很棒的。
+%想知道=88|奇觀=12
+b想知道；奇觀
+
+nature|ˈneɪtʃər|n. 名詞|大自然、本質
+1大自然（不可數）|I love being in nature.|我喜歡待在大自然中。
+2性質|The nature of the job has changed.|這份工作的性質變了。
+g 「大自然」前面不加 the。
+~natural|自然的，形容詞。
+~mature|成熟的，拼字相似。
+%大自然=60|性質=40
+b大自然；性質；本質
+
+structure|ˈstrʌktʃər|n. 名詞／v. 動詞　複數 structures　三態 structure – structured – structured|結構、建築物
+1結構|The company changed its structure.|公司調整了組織架構。
+2建築物|The bridge is the oldest structure in the city.|這座橋是全市最古老的建築物。
+~construction|建造、工程，字根相同。
+~sculpture|雕塑，拼字相似。
+%結構=70|建築物=30
+b結構；建築物
+
+section|ˈsekʃn|n. 名詞　複數 sections|部分、區
+1部分|Please read section two.|請閱讀第二部分。
+2（商店、報紙的）區、版|The shoe section is upstairs.|鞋區在樓上。
+~session|（一場）會議、課程，拼字相似。
+~sector|（經濟）部門、產業。
+%部分=60|區=40
+b部分；區
+
+exactly|ɪɡˈzæktli|adv. 副詞|正好、確切地
+1正好、確切地|The bill came to exactly 50 dollars.|帳單剛好五十美元。
+2（口語回應）沒錯|"So we need more staff?" "Exactly."|「所以我們需要更多人手？」「沒錯。」
+~exact|形容詞「確切的」。
+~approximately|大約，意思相反。
+%正好=90|沒錯=10
+b正好；確切地
+
+plant|plænt|n. 名詞／v. 動詞　複數 plants　三態 plant – planted – planted|植物、工廠、種植
+1植物|She is watering the plants.|她正在澆花。
+2工廠|The plant makes car engines.|這家工廠生產汽車引擎。
+3種植（動詞）|They planted trees in the park.|他們在公園種樹。
+~plan|計畫，拼字相似。
+~factory|工廠。
+%植物=45|工廠=40|種植=15
+b植物；工廠；種植
+
+paint|peɪnt|n. 名詞／v. 動詞　三態 paint – painted – painted　複數 paints|油漆、（用顏料）畫
+1油漆（動詞）|They are painting the wall.|他們正在油漆牆壁。
+2油漆（名詞）|The paint is still wet.|油漆還沒乾。
+3（用顏料）畫|He painted a picture of the sea.|他畫了一幅海景。
+~painting|畫作。
+~pain|疼痛，拼字相似。
+%油漆=70|畫=30
+b油漆；（用顏料）畫
+
+worker|ˈwɜːrkər|n. 名詞　複數 workers|員工、工人
+1工人、員工|The workers are building a wall.|工人正在砌牆。
+2office worker 上班族|Many office workers eat here.|很多上班族在這裡吃飯。
+~coworker|同事。
+~employee|員工，指受雇的人。
+%工人、員工=100
+b工人；員工
+
+press|pres|v. 動詞／n. 名詞　三態 press – pressed – pressed　複數 presses|按、新聞界
+1按|Press the green button.|請按綠色按鈕。
+2新聞界（名詞）|She spoke to the press.|她對媒體發言。
+3press release 新聞稿|We sent out a press release.|我們發了新聞稿。
+~push|推；按。
+~pressure|壓力。
+%按=55|新聞界=45
+b按；新聞界；媒體
+
+whatever|wətˈevər|pron. 代名詞|無論什麼
+1無論什麼、任何…的東西|You can order whatever you like.|你想點什麼都可以。
+2不管什麼（引導子句）|Whatever happens, call me.|不管發生什麼事，打給我。
+~whenever|無論何時。
+~whoever|無論誰。
+%無論什麼=100
+b無論什麼
+
+necessary|ˈnesəseri|adj. 形容詞|必要的
+1必要的|A password is necessary.|需要密碼。
+2if necessary 如有必要|I can stay late if necessary.|如有必要，我可以留晚一點。
+g it is necessary to + 動詞；it is necessary that + 人 + 原形動詞。
+~necessarily|必然地，常用在否定句。
+~unnecessary|不必要的，是反義字。
+%必要的=100
+b必要的
+
+region|ˈriːdʒən|n. 名詞　複數 regions|地區
+1地區|This region is famous for its wine.|這個地區以葡萄酒聞名。
+2sales region 銷售區域|He is in charge of the northern sales region.|他負責北部銷售區。
+~regional|地區的，形容詞。
+~religion|宗教，拼字相似。
+%地區=100
+b地區
+
+growth|ɡroʊθ|n. 名詞（不可數）|成長
+1成長|The company is planning for growth.|公司正在為成長做規劃。
+2growth in …的成長|There has been growth in online sales.|線上銷售有所成長。
+~grow|動詞「成長；種植」。
+~increase|增加。
+%成長=100
+b成長
+
+evening|ˈiːvnɪŋ|n. 名詞　複數 evenings|傍晚、晚上
+1晚上|The show is on Friday evening.|表演在星期五晚上。
+2in the evening 在晚上|I study English in the evening.|我晚上讀英文。
+~night|夜晚（較晚、睡覺時間）。
+~even|甚至，拼字相似。
+%晚上=100
+b傍晚；晚上
+
+influence|ˈɪnfluəns|n. 名詞／v. 動詞　複數 influences　三態 influence – influenced – influenced|影響
+1影響（名詞）|She has a lot of influence in the company.|她在公司很有影響力。
+2影響（動詞）|Price influences what people buy.|價格影響人們買什麼。
+g 動詞後面直接接受詞；名詞用 influence on。
+~affect|動詞「影響」。
+~influential|有影響力的。
+%影響（名詞）=60|影響（動詞）=40
+b影響；影響力
+
+respect|rɪˈspekt|n. 名詞／v. 動詞　複數 respects　三態 respect – respected – respected|尊敬、方面
+1尊敬（動詞）|Everyone respects our manager.|大家都尊敬我們的經理。
+2尊重（名詞）|Please show respect for others.|請尊重他人。
+3方面|The two plans are similar in many respects.|這兩個計畫在很多方面很相似。
+~respectful|恭敬的。
+~inspect|檢查，字根相同。
+%尊敬=85|方面=15
+b尊敬；尊重；方面
+
+various|ˈveriəs|adj. 形容詞|各種的
+1各種的|We sell various kinds of tea.|我們賣各種茶。
+2for various reasons 因為種種原因|The event was canceled for various reasons.|活動因種種原因取消。
+g 後面接複數名詞。
+~variety|名詞「多樣性」，a variety of 是「各種」。
+~vary|動詞「變化、有差異」。
+%各種的=100
+b各種的
+
+catch|kætʃ|v. 動詞／n. 名詞　三態 catch – caught – caught|趕上、抓住、感染
+1趕上（車、飛機）|I have to catch a train.|我得趕火車。
+2抓住、接住|He caught the ball.|他接住了球。
+3catch a cold 感冒|I caught a cold last week.|我上週感冒了。
+4聽清楚|Sorry, I didn't catch your name.|抱歉，我沒聽清楚你的名字。
+~cash|現金，發音相似。
+~miss|錯過，和「趕上」相反。
+%趕上=40|抓住=40|感染=12|聽清楚=8
+b趕上；抓住；感染
+
+thus|ðʌs|adv. 副詞|因此
+1因此|He missed the train and thus was late.|他沒趕上火車，因此遲到。
+2thus far 到目前為止|Thus far, we have sold 100 tickets.|到目前為止，我們賣了一百張票。
+g 比 so 正式，多用於書面。
+~therefore|因此。
+~plus|加上，拼字相似。
+%因此=100
+b因此
+
+skill|skɪl|n. 名詞　複數 skills|技能
+1技能|The job requires good computer skills.|這份工作需要良好的電腦技能。
+2communication skill 溝通能力|Communication skills are important.|溝通能力很重要。
+~skilled|有技術的、熟練的。
+~kill|殺，拼字相似。
+%技能=100
+b技能
+
+attempt|əˈtempt|n. 名詞／v. 動詞　複數 attempts　三態 attempt – attempted – attempted|嘗試
+1嘗試（名詞）|This is our second attempt.|這是我們第二次嘗試。
+2attempt to 試圖…|He attempted to open the door.|他試著把門打開。
+3in an attempt to 為了試圖…|Prices were cut in an attempt to raise sales.|為了提升業績而降價。
+~try|嘗試，日常用語。
+~tempt|引誘，拼字相似。
+%嘗試（名詞）=55|試圖（動詞）=45
+b嘗試；試圖
+
+son|sʌn|n. 名詞　複數 sons|兒子
+1兒子|My son is ten years old.|我兒子十歲。
+2youngest son 小兒子|Her youngest son is a doctor.|她的小兒子是醫生。
+~sun|太陽，發音相同。
+~daughter|女兒。
+%兒子=100
+b兒子
+
+simple|ˈsɪmpl|adj. 形容詞　比較級 simpler – simplest|簡單的
+1簡單的|The instructions are simple.|說明很簡單。
+2樸素的|I like the simple design.|我喜歡這個樸素的設計。
+~simply|副詞「只要；簡單地」。
+~sample|樣品，拼字相似。
+%簡單的=90|樸素的=10
+b簡單的
+
+medium|ˈmiːdiəm|adj. 形容詞／n. 名詞　複數 media 或 mediums|中等的、媒介
+1中等的、中號的|I'd like a medium coffee.|我要一杯中杯咖啡。
+2（牛排）五分熟|I'd like my steak medium.|我的牛排要五分熟。
+3媒介（名詞）|TV is a popular advertising medium.|電視是常見的廣告媒介。
+g 複數 media 通常指「媒體」。
+~media|媒體。
+~average|平均的。
+%中等的=80|媒介=20
+b中等的；中號的；媒介
+
+average|ˈævərɪdʒ|adj. 形容詞／n. 名詞／v. 動詞　複數 averages　三態 average – averaged – averaged|平均的、平均
+1平均的|The average price is 20 dollars.|平均價格是二十美元。
+2on average 平均而言|On average, we get 50 calls a day.|我們平均每天接五十通電話。
+3普通的|It was an average movie.|那是部普通的電影。
+~beverage|飲料，字尾相同。
+~mean|平均數；意思是。
+%平均=85|普通的=15
+b平均的；普通的
+
+stock|stɑːk|n. 名詞／v. 動詞　複數 stocks　三態 stock – stocked – stocked|庫存、股票、進貨
+1庫存|This item is out of stock.|這項商品缺貨。
+2股票|She bought some stock in the company.|她買了那家公司的股票。
+3備有、補貨（動詞）|A man is stocking the shelves.|一名男子正在替貨架補貨。
+g in stock 是「有貨」；out of stock 是「缺貨」。
+~stack|一疊，拼字相似。
+~inventory|庫存（清單）。
+%庫存=55|股票=30|補貨=15
+b庫存；股票；補貨
+
+management|ˈmænɪdʒmənt|n. 名詞（不可數）|管理、管理階層
+1管理|She studied hotel management.|她念飯店管理。
+2管理階層、資方|Management approved the plan.|管理階層核准了這項計畫。
+~manage|動詞「管理」。
+~manager|經理。
+%管理=65|管理階層=35
+b管理；管理階層
