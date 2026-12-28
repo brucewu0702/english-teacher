@@ -5582,3 +5582,727 @@ lounge|laʊndʒ|n. 名詞　複數 lounges|休息室
 ~longue|chaise longue 是「躺椅」，字母順序不同。
 %休息室=100
 b休息室；交誼廳
+
+mister|ˈmɪstər|n. 名詞|先生
+1先生（全寫，平常接姓時寫成 Mr.）|"Mister" is usually written as "Mr." before a last name.|Mister 放在姓氏前通常寫成 Mr.。
+2（不知道姓名時）先生|Excuse me, mister. Is this your bag?|先生不好意思，這是你的包包嗎？
+g 書寫時幾乎都用縮寫 Mr.，後面接姓，不接名字。正式稱呼陌生人用 sir 較有禮貌。
+~sir|先生、長官，後面不接姓。
+~master|大師；精通，拼字相似。
+~Ms.|女士，不分已婚未婚。
+%先生=100
+b先生
+
+correctly|kəˈrektli|adv. 副詞|正確地
+1正確地|Please fill out the form correctly.|請正確填寫表格。
+2if I remember correctly 如果我沒記錯|If I remember correctly, the store is closed today.|如果我沒記錯，那家店今天沒開。
+~correct|正確的；改正。
+~correction|名詞「更正」。
+~properly|妥善地、恰當地。
+%正確地=100
+b正確地
+
+oval|ˈoʊvl|adj. 形容詞／n. 名詞　複數 ovals|橢圓形的
+1橢圓形的|They sat around an oval table.|他們圍坐在橢圓形的桌子旁。
+2橢圓形（名詞）|Draw an oval on the paper.|在紙上畫一個橢圓形。
+~round|圓的。
+~oven|烤箱，拼字相似。
+~approval|核准，字尾相似。
+e 拉丁文 ovum（蛋），像蛋的形狀。
+%橢圓形的=75|橢圓形=25
+b橢圓形的；橢圓形
+
+inference|ˈɪnfərəns|n. 名詞　複數 inferences|推論
+1推論|The question asks you to make an inference.|這一題要你做推論。
+2make an inference 做出推論|You can make an inference from the last sentence.|你可以從最後一句話推論。
+~infer|動詞「推論」。
+~reference|參考；推薦人，拼字相似。
+~interference|干擾，拼字相似。
+%推論=100
+b推論
+
+birthday|ˈbɜːrθdeɪ|n. 名詞　複數 birthdays|生日
+1生日|Today is my coworker's birthday.|今天是我同事的生日。
+2birthday party 生日派對|We are planning a birthday party.|我們正在籌備生日派對。
+~birth|出生，date of birth 是「出生日期」。
+~anniversary|週年紀念日。
+%生日=100
+b生日
+
+respondent|rɪˈspɑːndənt|n. 名詞　複數 respondents|（問卷的）受訪者
+1受訪者、填答者|Most respondents liked the new design.|大多數受訪者喜歡新設計。
+2survey respondent 問卷填答者|Each survey respondent will get a coupon.|每位填問卷的人都會拿到優惠券。
+~respond|動詞「回應」，用 respond to。
+~response|名詞「回應」。
+~correspondent|特派記者，拼字相似。
+%受訪者=100
+b受訪者
+
+bookstore|ˈbʊkstɔːr|n. 名詞　複數 bookstores|書店
+1書店|The bookstore opens at ten.|書店十點開門。
+2online bookstore 網路書店|I ordered it from an online bookstore.|我在網路書店訂的。
+~library|圖書館，借書的地方，不要翻成「書店」。
+~bookcase|書櫃。
+%書店=100
+b書店
+
+painter|ˈpeɪntər|n. 名詞　複數 painters|畫家、油漆工
+1油漆工|The painters will finish the walls today.|油漆工今天會把牆面漆完。
+2畫家|He is a famous painter.|他是著名的畫家。
+~paint|油漆；畫（用顏料）。
+~painting|畫作。
+~printer|印表機，拼字相似。
+%油漆工=50|畫家=50
+b油漆工；畫家
+
+patron|ˈpeɪtrən|n. 名詞　複數 patrons|顧客、贊助者
+1（餐廳、圖書館等的）顧客、使用者|Patrons may park behind the restaurant.|顧客可以把車停在餐廳後面。
+2（藝術、慈善的）贊助者|She is a patron of the museum.|她是博物館的贊助者。
+~customer|顧客，最通用。
+~patent|專利，拼字相似。
+~pattern|圖案；模式，拼字相似。
+~patrol|巡邏，只差一個字母。
+e 拉丁文 pater（父親），像父親一樣照顧、支持的人。
+%顧客=65|贊助者=35
+b顧客；贊助者
+
+prescription|prɪˈskrɪpʃn|n. 名詞　複數 prescriptions|處方箋、處方藥
+1處方箋、處方藥|The doctor wrote me a prescription.|醫生開了處方箋給我。
+2fill a prescription 領藥、配藥|You can fill your prescription at any pharmacy.|你可以在任何一家藥局領藥。
+~prescribe|動詞「開藥方」。
+~description|描述，拼字相似。
+~subscription|訂閱，拼字相似。
+e 拉丁文 prae-（事先）+ scribere（寫），醫生事先寫好的指示。
+%處方=100
+b處方箋；處方藥
+
+productive|prəˈdʌktɪv|adj. 形容詞|有效率的、多產的
+1有成效的、有效率的|We had a productive meeting.|我們開了一場很有成效的會議。
+2productive employee 工作效率高的員工|She is our most productive employee.|她是我們效率最高的員工。
+~productivity|名詞「生產力」。
+~product|產品。
+~protective|保護的，拼字相似。
+%有成效的=100
+b有成效的；有效率的
+
+salad|ˈsæləd|n. 名詞　複數 salads|沙拉
+1沙拉|I'll have a salad, please.|我要一份沙拉。
+2salad dressing 沙拉醬|This salad dressing is made with lemon.|這種沙拉醬是用檸檬做的。
+~salary|薪水，拼字相似，字根都和鹽（拉丁文 sal）有關。
+~solid|堅固的，拼字相似。
+%沙拉=100
+b沙拉
+
+stack|stæk|n. 名詞／v. 動詞　複數 stacks　三態 stack – stacked – stacked|一疊、堆疊
+1一疊、一堆（整齊的）|There is a stack of papers on the desk.|桌上有一疊文件。
+2堆疊（動詞）|The boxes are stacked against the wall.|箱子靠牆疊放著。
+~pile|一堆，較不整齊。
+~stock|庫存；股票，只差一個字母。
+~stick|棍子；黏貼，只差一個字母。
+%一疊=50|堆疊=50
+b一疊；堆疊
+
+delegate|ˈdelɪɡət|n. 名詞／v. 動詞　三態 delegate – delegated – delegated|代表、委派
+p 名詞字尾唸 /-ɡət/；動詞字尾唸 /-ɡeɪt/。
+1（會議的）代表|Delegates from ten countries attended.|來自十個國家的代表出席了。
+2委派、把工作交給別人（動詞）|A good manager delegates tasks.|好的經理會把工作分派出去。
+~delegation|代表團；委派。
+~representative|代表；業務代表。
+~delicate|脆弱的；精緻的，拼字相似。
+%代表=60|委派=40
+b代表；委派
+
+salesperson|ˈseɪlzpɜːrsn|n. 名詞　複數 salespeople|銷售人員
+1銷售人員、店員|The salesperson showed us a new model.|銷售人員向我們展示了新機型。
+2top salesperson 業績最好的業務|She was the top salesperson last year.|她是去年業績最好的業務員。
+g 複數是 salespeople。
+~sales representative|業務代表，通常要拜訪客戶。
+~sale|銷售；特賣。
+~clerk|店員。
+%銷售人員=100
+b銷售人員
+
+calculator|ˈkælkjuleɪtər|n. 名詞　複數 calculators|計算機
+1計算機|You may use a calculator.|你可以使用計算機。
+2pocket calculator 口袋型計算機|He keeps a pocket calculator in his bag.|他包包裡放了一台口袋型計算機。
+~calculate|動詞「計算」。
+~calculation|名詞「計算」。
+~computer|電腦。
+%計算機=100
+b計算機
+
+completion|kəmˈpliːʃn|n. 名詞（不可數）|完成
+1完成、完工|The completion of the bridge took two years.|這座橋花了兩年才完工。
+2upon completion of 完成…後|Upon completion of the course, you will get a certificate.|完成課程後，你會拿到證書。
+~complete|完成；完整的。
+~competition|競爭；比賽，拼字相似。
+~completely|副詞「完全地」。
+%完成=100
+b完成；完工
+
+garbage|ˈɡɑːrbɪdʒ|n. 名詞（不可數）|垃圾
+1垃圾|Please take out the garbage.|請把垃圾拿出去。
+2garbage can 垃圾桶|The garbage can is full.|垃圾桶滿了。
+~garage|車庫，拼字相似。
+~trash|垃圾，意思相同。
+~cabbage|高麗菜，字尾相似。
+%垃圾=100
+b垃圾
+
+omit|oʊˈmɪt|v. 動詞　三態 omit – omitted – omitted|遺漏、省略
+1遺漏、省略|His name was omitted from the list.|他的名字被漏掉了。
+2omit A from B 從 B 省略 A|You can omit this part from the report.|你可以在報告中省略這個部分。
+~omission|名詞「遺漏」。
+~emit|排放，只差第一個字母。
+~admit|承認；准許進入。
+%遺漏、省略=100
+b遺漏；省略
+
+spite|spaɪt|n. 名詞（不可數）|儘管（in spite of）
+1in spite of 儘管|In spite of the rain, many people came.|儘管下雨，還是來了很多人。
+2惡意|He said it out of spite.|他那樣說是出於惡意。
+g in spite of 後面接名詞或動名詞，不接完整句子；接句子用 although。
+g正確：in spite of the rain
+g錯誤：in spite of it rained
+~despite|介系詞「儘管」，意思相同，後面不加 of。
+~although|連接詞「雖然」，後面接句子。
+~split|分開、分攤，拼字相似。
+%儘管（in spite of）=93|惡意=7
+b儘管（in spite of）；惡意
+
+bathroom|ˈbæθruːm|n. 名詞　複數 bathrooms|浴室、洗手間
+1浴室、洗手間|The apartment has two bathrooms.|這間公寓有兩間浴室。
+2use the bathroom 上洗手間|May I use the bathroom?|我可以借用洗手間嗎？
+~restroom|公共場所的洗手間。
+~bedroom|臥室，拼字相似。
+%浴室、洗手間=100
+b浴室；洗手間
+
+cab|kæb|n. 名詞　複數 cabs|計程車
+1計程車|Let's take a cab.|我們搭計程車吧。
+2call a cab 叫計程車|Can you call a cab for me?|你可以幫我叫計程車嗎？
+~taxi|計程車，意思相同。
+~cabin|小木屋；機艙。
+~cap|帽子；蓋子，發音相似。
+%計程車=100
+b計程車
+
+correspondence|ˌkɔːrəˈspɑːndəns|n. 名詞（不可數）|信件往來
+1信件、書信往來|Please keep copies of all correspondence.|請保留所有往來信件的副本。
+2business correspondence 商業書信|She handles our business correspondence.|她負責處理我們的商業書信。
+~correspond|動詞「通信；相符」。
+~correspondent|特派記者，指人。
+~letter|信，可數；correspondence 是總稱，不可數。
+%信件往來=100
+b信件；書信往來
+
+ladder|ˈlædər|n. 名詞　複數 ladders|梯子
+1梯子|A man is climbing a ladder.|一名男子正在爬梯子。
+2career ladder 升遷階梯|She is moving up the career ladder.|她在職場上步步高升。
+~later|後來，發音有點像。
+~letter|信；字母。
+~stairs|樓梯，固定在建築物裡。
+%梯子=95|階級=5
+b梯子
+
+photography|fəˈtɑːɡrəfi|n. 名詞（不可數）|攝影
+p 重音在第二音節。
+1攝影、攝影術|She teaches photography.|她教攝影。
+2flash photography 使用閃光燈拍照|Flash photography is not allowed.|禁止使用閃光燈拍照。
+~photograph|照片，可數，重音在前。
+~photographer|攝影師。
+~geography|地理，字尾相同。
+e 希臘文 photo-（光）+ graph（寫、畫），用光作畫。
+%攝影=100
+b攝影
+
+sculpture|ˈskʌlptʃər|n. 名詞　複數 sculptures|雕塑
+1雕塑、雕像|There is a sculpture in the garden.|花園裡有一座雕塑。
+2雕塑藝術（不可數）|He studied sculpture in college.|他大學念雕塑。
+~sculptor|雕塑家。
+~statue|（人或動物的）雕像。
+~culture|文化，字尾相似。
+%雕塑作品=80|雕塑藝術=20
+b雕塑；雕像
+
+anniversary|ˌænɪˈvɜːrsəri|n. 名詞　複數 anniversaries|週年紀念
+1週年紀念日|We are celebrating our tenth anniversary.|我們正在慶祝十週年。
+2anniversary sale 週年慶特賣|The anniversary sale starts on Friday.|週年慶特賣星期五開始。
+~birthday|生日。
+~annual|每年的，字根相同。
+~university|大學，拼字相似。
+e 拉丁文 annus（年）+ vertere（轉），一年轉一圈回來。
+%週年紀念=100
+b週年紀念
+
+buffet|bəˈfeɪ|n. 名詞　複數 buffets|自助餐
+p 字尾的 t 不發音。
+1自助餐|The hotel offers a breakfast buffet.|飯店提供自助式早餐。
+2buffet lunch 自助式午餐|A buffet lunch will be served at noon.|中午會供應自助式午餐。
+~banquet|宴會，有人送餐上桌。
+~cafeteria|員工餐廳、自助餐廳。
+~buffer|緩衝，拼字相似。
+%自助餐=100
+b自助餐
+
+defective|dɪˈfektɪv|adj. 形容詞|有瑕疵的
+1有瑕疵的、有缺陷的|We will replace defective items for free.|瑕疵商品我們會免費更換。
+2defective product 瑕疵品|He returned the defective product.|他退回了瑕疵品。
+~defect|名詞「瑕疵」。
+~effective|有效的，拼字相似，意思完全不同。
+~detective|偵探，只差一個字母。
+%有瑕疵的=100
+b有瑕疵的
+
+ice cream|ˌaɪs ˈkriːm|n. 名詞　複數 ice creams|冰淇淋
+1冰淇淋|I'd like some ice cream.|我想吃點冰淇淋。
+2ice cream shop 冰淇淋店|The ice cream shop is always busy in summer.|冰淇淋店夏天總是很忙。
+~cream|鮮奶油；乳霜。
+~iced|加冰的，例如 iced coffee（冰咖啡）。
+~scream|尖叫，發音相似。
+%冰淇淋=100
+b冰淇淋
+
+leak|liːk|n. 名詞／v. 動詞　三態 leak – leaked – leaked|漏水、洩漏
+1漏水、漏洞|There is a leak in the roof.|屋頂漏水。
+2（液體、氣體）漏出（動詞）|The pipe is leaking.|水管在漏水。
+3洩漏（機密）|Someone leaked the news to the press.|有人把消息洩漏給媒體。
+~leek|韭蔥，發音相同。
+~leap|跳躍，只差一個字母。
+~lick|舔，發音相似。
+%漏水（名詞）=45|漏出（動詞）=40|洩漏=15
+b漏水；漏出；洩漏
+
+occupancy|ˈɑːkjəpənsi|n. 名詞（不可數）|入住、使用
+1（房間、大樓的）入住、使用|The office is ready for occupancy.|辦公室可以進駐使用了。
+2occupancy rate 入住率|The hotel's occupancy rate rose to 80 percent.|飯店入住率提高到八成。
+~occupation|職業；佔領。
+~occupy|動詞「佔用」。
+~occupant|（房屋的）住戶、使用者。
+~vacancy|空房，意思相反。
+%入住、使用=100
+b入住；使用
+
+proficiency|prəˈfɪʃnsi|n. 名詞（不可數）|精通、熟練度
+1熟練程度、能力|The job requires proficiency in English.|這份工作要求精通英文。
+2language proficiency 語言能力|We will test your language proficiency.|我們會測驗你的語言能力。
+~proficient|形容詞「精通的」。
+~efficiency|效率，拼字相似。
+~deficiency|不足、缺乏，拼字相似。
+%熟練程度=100
+b精通；熟練度
+
+renewal|rɪˈnuːəl|n. 名詞　複數 renewals|續約、更新
+1續約、續訂|Your membership is up for renewal.|您的會員資格該續約了。
+2license renewal 換發執照|License renewal takes about a week.|換發執照大約要一週。
+~renew|動詞「續約、更新」。
+~removal|移除，拼字相似。
+~extension|延期、延長。
+%續約、更新=100
+b續約；更新
+
+urgent|ˈɜːrdʒənt|adj. 形容詞|緊急的
+1緊急的|I have an urgent message for you.|我有緊急訊息要告訴你。
+2urgent matter 急事|She left early because of an urgent matter.|她因為有急事先離開了。
+~urgently|副詞「緊急地」。
+~urge|動詞「力勸、催促」。
+~emergency|名詞「緊急狀況」。
+e 拉丁文 urgere（催促）。
+%緊急的=100
+b緊急的
+
+annually|ˈænjuəli|adv. 副詞|每年
+1每年、一年一次|The report is published annually.|這份報告每年出版。
+2be held annually 每年舉辦|The festival is held annually in May.|這個節慶每年五月舉辦。
+~annual|形容詞「每年的」。
+~yearly|每年的、每年，較口語。
+~manually|手動地，拼字相似。
+%每年=100
+b每年
+
+basketball|ˈbæskɪtbɔːl|n. 名詞　複數 basketballs|籃球
+1籃球（運動，不可數）|They play basketball after work.|他們下班後打籃球。
+2籃球（球，可數）|He is holding a basketball.|他正拿著一顆籃球。
+~basket|籃子。
+~baseball|棒球。
+%籃球=100
+b籃球
+
+baseball|ˈbeɪsbɔːl|n. 名詞　複數 baseballs|棒球
+1棒球（運動，不可數）|My son plays baseball on Saturdays.|我兒子每週六打棒球。
+2baseball game 棒球賽|We have tickets for the baseball game.|我們有棒球賽的票。
+~basketball|籃球。
+~base|壘包；基礎。
+%棒球=100
+b棒球
+
+homework|ˈhoʊmwɜːrk|n. 名詞（不可數）|回家作業
+1回家作業|The students did their homework.|學生們做完了回家作業。
+2do one's homework 事先做好功課|Do your homework before the interview.|面試前請先做好功課。
+g 不可數，不能說 homeworks。
+~housework|家事，拼字相似。
+~assignment|作業、任務，可數。
+%回家作業=90|事先準備=10
+b回家作業
+
+memorandum|ˌmeməˈrændəm|n. 名詞　複數 memorandums 或 memoranda|備忘錄
+1（公司內部的）通知、備忘錄|The memorandum was sent to all departments.|通知已發給所有部門。
+2memorandum of understanding 合作備忘錄（MOU）|The two companies signed a memorandum of understanding.|兩家公司簽了合作備忘錄。
+~memo|memorandum 的縮寫，日常都用這個。
+~memorable|難忘的。
+e 拉丁文「該記住的事」。
+%備忘錄=100
+b備忘錄
+
+photocopier|ˈfoʊtoʊkɑːpiər|n. 名詞　複數 photocopiers|影印機
+1影印機|A woman is using the photocopier.|一名女子正在使用影印機。
+2The photocopier is jammed. 影印機卡紙|The photocopier is jammed again.|影印機又卡紙了。
+~copier|影印機，意思相同，較短。
+~photographer|攝影師，拼字相似。
+%影印機=100
+b影印機
+
+delete|dɪˈliːt|v. 動詞　三態 delete – deleted – deleted|刪除
+1刪除|I deleted the file by mistake.|我不小心刪除了檔案。
+2delete A from B 從 B 刪除 A|Please delete my name from the list.|請把我的名字從名單上刪除。
+~remove|移除，也可用在實體的東西。
+~complete|完成，字尾相似。
+e 拉丁文 delere（抹去）。
+%刪除=100
+b刪除
+
+illogical|ɪˈlɑːdʒɪkl|adj. 形容詞|不合邏輯的
+1不合邏輯的、不合理的|His answer was illogical.|他的回答不合邏輯。
+2illogical conclusion 不合邏輯的結論|That is an illogical conclusion.|那是不合邏輯的結論。
+~logical|合邏輯的，是反義字。
+~illegal|違法的，拼字相似。
+g 字首 il-（不）用在 l 開頭的字：illegal、illogical。
+%不合邏輯的=100
+b不合邏輯的
+
+pet|pet|n. 名詞　複數 pets|寵物
+1寵物|Do you have any pets?|你有養寵物嗎？
+2pet store 寵物店|The pet store sells dog food.|寵物店有賣狗糧。
+3No pets allowed. 禁止攜帶寵物|No pets are allowed in the building.|大樓內禁止攜帶寵物。
+~pat|輕拍，只差一個字母。
+~vet|獸醫，字尾相同。
+%寵物=100
+b寵物
+
+textbook|ˈtekstbʊk|n. 名詞　複數 textbooks|教科書
+1教科書、課本|The textbook costs forty dollars.|這本教科書四十美元。
+2order textbooks 訂課本|Students can order textbooks online.|學生可以在網路上訂課本。
+~notebook|筆記本；筆電。
+~workbook|練習本。
+~text|文字；傳簡訊。
+%教科書=100
+b教科書；課本
+
+accurately|ˈækjərətli|adv. 副詞|準確地
+1準確地、正確地|Please enter the numbers accurately.|請正確輸入數字。
+2accurately describe 準確描述|The ad does not accurately describe the product.|這則廣告沒有準確描述產品。
+~accurate|形容詞「準確的」。
+~accuracy|名詞「準確度」。
+~actually|其實，拼字有點像。
+%準確地=100
+b準確地
+
+cabin|ˈkæbɪn|n. 名詞　複數 cabins|機艙、小木屋
+1（飛機的）機艙|Please keep your seat belt on in the cabin.|在機艙內請繫好安全帶。
+2小木屋|They stayed in a cabin by the lake.|他們住在湖邊的小木屋。
+3cabin crew 空服組員|The cabin crew will serve drinks soon.|空服組員很快會送上飲料。
+~cabinet|櫃子。
+~cab|計程車。
+%機艙=55|小木屋=45
+b機艙；小木屋
+
+conductor|kənˈdʌktər|n. 名詞　複數 conductors|指揮、列車長
+=原意是「帶領的人」：帶領樂團的是指揮，帶領列車的是列車長，帶領電流的是導體。
+1（樂團）指揮|The conductor walked onto the stage.|指揮走上了舞台。
+2列車長、車掌|Show your ticket to the conductor.|把車票給列車長看。
+3導體|Metal is a good conductor of heat.|金屬是熱的良導體。
+~conduct|動詞「進行；指揮」。
+~contractor|承包商，拼字相似。
+~instructor|講師。
+e 拉丁文 con-（一起）+ ducere（帶領）。
+%指揮=45|列車長=40|導體=15
+b指揮；列車長；導體
+
+inspector|ɪnˈspektər|n. 名詞　複數 inspectors|檢查員
+1檢查員、稽查員|The inspector will visit the kitchen today.|檢查員今天會來看廚房。
+2safety inspector 安檢人員|The safety inspector checked the exits.|安檢人員檢查了出口。
+~inspect|動詞「檢查」。
+~inspection|名詞「檢查」。
+~instructor|講師，拼字相似。
+%檢查員=100
+b檢查員
+
+intern|ˈɪntɜːrn|n. 名詞／v. 動詞　複數 interns　三態 intern – interned – interned|實習生
+1實習生|Our intern starts next week.|我們的實習生下週開始上班。
+2summer intern 暑期實習生|We hire five summer interns every year.|我們每年錄用五名暑期實習生。
+3實習（動詞）|She interned at a law firm.|她在律師事務所實習過。
+~internship|名詞「實習（工作）」。
+~trainee|受訓人員，已是正式聘用。
+~internal|內部的，拼字相似。
+%實習生=90|實習=10
+b實習生；實習
+
+semester|sɪˈmestər|n. 名詞　複數 semesters|學期
+1學期|The semester ends in June.|學期在六月結束。
+2this semester 這學期|I am taking three classes this semester.|我這學期修三門課。
+~term|學期；期限；條款。
+~quarter|一季；四分之一；學季。
+e 拉丁文 sex（六）+ mensis（月），六個月。
+%學期=100
+b學期
+
+confirmation|ˌkɑːnfərˈmeɪʃn|n. 名詞　複數 confirmations|確認
+1確認、確認信|You will receive a confirmation by email.|你會收到確認信。
+2confirmation number 確認號碼、訂位代號|Please write down your confirmation number.|請記下你的確認號碼。
+~confirm|動詞「確認」。
+~information|資訊，拼字相似。
+~conformation|構造，只差一個字母，很少用。
+%確認=100
+b確認；確認信
+
+congratulation|kənˌɡrætʃəˈleɪʃn|n. 名詞　複數 congratulations|恭喜
+1恭喜（用複數）|Congratulations on your promotion!|恭喜你升職！
+2congratulations on + 名詞|Congratulations on your new job.|恭喜你找到新工作。
+g 祝賀時一定用複數 Congratulations，介系詞用 on。
+~congratulate|動詞「恭喜」，用 congratulate 人 on 事。
+~celebration|慶祝活動。
+~graduation|畢業。
+%恭喜=100
+b恭喜
+
+graph|ɡræf|n. 名詞　複數 graphs|圖表
+1（線圖、長條圖等）圖表|The graph shows our sales for this year.|這張圖表顯示我們今年的業績。
+2bar graph 長條圖|Look at the bar graph on page two.|請看第二頁的長條圖。
+~chart|圖表，範圍較廣。
+~graphic|圖像；圖解的。
+~paragraph|段落，字尾相同。
+e 希臘文 graphein（寫、畫）。
+%圖表=100
+b圖表
+
+voucher|ˈvaʊtʃər|n. 名詞　複數 vouchers|兌換券、抵用券
+1兌換券、抵用券|The airline gave us meal vouchers.|航空公司給了我們餐券。
+2gift voucher 禮券|This gift voucher expires in December.|這張禮券十二月到期。
+~coupon|優惠券、折價券。
+~vouch|擔保，用 vouch for。
+~receipt|收據。
+%兌換券=100
+b兌換券；抵用券
+
+banker|ˈbæŋkər|n. 名詞　複數 bankers|銀行家、銀行主管
+1銀行家、銀行業者|She worked as a banker for ten years.|她在銀行界工作了十年。
+2speak with a banker 和銀行專員談|I spoke with a banker about a loan.|我和銀行專員談了貸款的事。
+~bank|銀行；河岸。
+~teller|銀行櫃員。
+~baker|烘焙師，只差一個字母。
+%銀行家=100
+b銀行家；銀行業者
+
+behalf|bɪˈhæf|n. 名詞|代表（on behalf of）
+p l 不發音。
+1on behalf of 代表…|I am writing on behalf of my manager.|我代表我的經理寫這封信。
+2on one's behalf 代表某人|She accepted the award on his behalf.|她代表他領獎。
+g 幾乎只用在 on behalf of 這個片語。
+~behave|表現、舉止，拼字相似。
+~half|一半，l 也不發音。
+~represent|動詞「代表」。
+%代表=100
+b代表（on behalf of）
+
+optional|ˈɑːpʃənl|adj. 形容詞|可選擇的、非必須的
+1可選擇的、非必須的|The tour is optional.|參觀行程可自由參加。
+2optional item 選購品|A camera is an optional item.|相機是選購品。
+~option|名詞「選項」。
+~mandatory|強制的，是反義字。
+~optimal|最理想的，拼字相似。
+%可選擇的=100
+b可選擇的；非必須的
+
+paycheck|ˈpeɪtʃek|n. 名詞　複數 paychecks|薪水支票、薪水
+1薪水、薪資支票|I get my paycheck every two weeks.|我每兩週領一次薪水。
+2deposit a paycheck 存入薪水|She deposited her paycheck at the bank.|她把薪水支票存進銀行。
+~payroll|薪資名冊；發薪作業。
+~salary|（月薪、年薪制的）薪水。
+~payment|付款。
+%薪水=100
+b薪水；薪資支票
+
+polite|pəˈlaɪt|adj. 形容詞　比較級 politer – politest|有禮貌的
+1有禮貌的|The staff are always polite.|員工總是很有禮貌。
+2polite request 有禮貌的請求|Start your email with a polite request.|在信件開頭先禮貌地提出請求。
+~politely|副詞「有禮貌地」。
+~impolite|沒禮貌的，是反義字。
+~political|政治的，拼字相似。
+e 拉丁文 polire（磨光），舉止「磨得圓滑」。polish（擦亮）有同樣的字根。
+%有禮貌的=100
+b有禮貌的
+
+protective|prəˈtektɪv|adj. 形容詞|保護的
+1保護的、防護的|Workers must wear protective gear.|工人必須穿戴防護裝備。
+2protective clothing 防護衣|Protective clothing is required in the lab.|在實驗室必須穿防護衣。
+3protective of 呵護…|She is very protective of her children.|她很保護自己的孩子。
+~protect|動詞「保護」。
+~protection|名詞「保護」。
+~productive|有成效的，拼字相似。
+%防護的=90|呵護的=10
+b保護的；防護的
+
+seller|ˈselər|n. 名詞　複數 sellers|賣家、賣得…的商品
+1賣家|The seller agreed to lower the price.|賣家同意降價。
+2best seller 暢銷商品、暢銷書|This book is a best seller.|這本書是暢銷書。
+~buyer|買家，和 seller 相對。
+~cellar|地下室，發音相同。
+~sell|動詞「賣」。
+%賣家=65|暢銷商品=35
+b賣家；暢銷商品
+
+sidewalk|ˈsaɪdwɔːk|n. 名詞　複數 sidewalks|人行道
+1人行道|People are walking on the sidewalk.|人們走在人行道上。
+2sidewalk café 路邊咖啡座|They are sitting at a sidewalk café.|他們坐在路邊咖啡座。
+~crosswalk|行人穿越道。
+~walkway|（連接建築物的）走道。
+%人行道=100
+b人行道
+
+sightsee|ˈsaɪtsiː|v. 動詞|觀光
+1go sightseeing 去觀光|We went sightseeing in Rome.|我們在羅馬觀光。
+2sightseeing tour 觀光行程|The sightseeing tour lasts three hours.|觀光行程為時三小時。
+g 平常幾乎都用 sightseeing 這個形式。
+~sight|景象；視力；sights 是「名勝」。
+~oversee|監督，字尾相同。
+e sight（景點）+ see（看）。
+%觀光=100
+b觀光
+
+soup|suːp|n. 名詞　複數 soups|湯
+1湯|The soup is too hot.|湯太燙了。
+2soup of the day 今日例湯|What is the soup of the day?|今日例湯是什麼？
+g 英文喝湯用 eat soup（用湯匙）或 have soup。
+~soap|肥皂，只差一個字母。
+~sour|酸的，拼字相似。
+%湯=100
+b湯
+
+transit|ˈtrænzɪt|n. 名詞（不可數）|運輸、運送途中
+1in transit 運送途中|Your package is in transit.|您的包裹正在運送途中。
+2public transit 大眾運輸|The city has good public transit.|這座城市的大眾運輸很方便。
+3轉機、過境|Transit passengers should wait here.|轉機旅客請在此等候。
+~transition|轉換、過渡。
+~transport|運輸；運送。
+~transfer|轉乘；調職。
+e 拉丁文 trans-（跨越）+ ire（走）。
+%大眾運輸=45|運送途中=35|過境=20
+b運輸；運送途中；過境
+
+wallet|ˈwɑːlɪt|n. 名詞　複數 wallets|皮夾
+1皮夾、錢包|I left my wallet at home.|我把皮夾忘在家裡了。
+2lost wallet 遺失的皮夾|Someone turned in a lost wallet.|有人把撿到的皮夾交出來了。
+~purse|女用手提包（美式）；錢包（英式）。
+~valet|代客泊車人員，拼字相似。
+%皮夾=100
+b皮夾；錢包
+
+cashier|kæˈʃɪr|n. 名詞　複數 cashiers|收銀員
+1收銀員|Please pay the cashier.|請向收銀員付款。
+2cashier's desk 收銀台|The cashier's desk is near the exit.|收銀台在出口附近。
+~cash|現金。
+~clerk|店員。
+~cashew|腰果，拼字相似。
+%收銀員=100
+b收銀員
+
+casual|ˈkæʒuəl|adj. 形容詞|休閒的、隨意的
+1休閒的（服裝）|You can wear casual clothes on Fridays.|星期五可以穿休閒服。
+2隨意的、非正式的|We had a casual talk over lunch.|我們午餐時隨意聊了聊。
+3臨時的（工作）|The store hires casual workers in summer.|這家店夏天會請臨時工。
+~formal|正式的，是反義字。
+~casualty|傷亡人員，意思完全不同。
+~causal|因果的，字母順序不同。
+%休閒的=55|隨意的=35|臨時的=10
+b休閒的；隨意的；臨時的
+
+drill|drɪl|n. 名詞／v. 動詞　複數 drills　三態 drill – drilled – drilled|演習、鑽孔
+1演習|There will be a fire drill at ten.|十點有消防演習。
+2電鑽|He borrowed a drill to fix the shelf.|他借了電鑽來修架子。
+3鑽孔（動詞）|Workers are drilling a hole in the wall.|工人正在牆上鑽孔。
+~grill|烤架；燒烤，只差第一個字母。
+~thrill|興奮、刺激，拼字相似。
+~exercise|練習；運動。
+%演習=45|電鑽=20|鑽孔=35
+b演習；電鑽；鑽孔
+
+fountain|ˈfaʊntn|n. 名詞　複數 fountains|噴水池
+1噴水池|There is a fountain in front of the building.|大樓前面有一座噴水池。
+2drinking fountain 飲水機|The drinking fountain is next to the restroom.|飲水機在洗手間旁邊。
+~mountain|山，只差第一個字母。
+~foundation|基礎；基金會，拼字相似。
+%噴水池=80|飲水機=20
+b噴水池
+
+juice|dʒuːs|n. 名詞　複數 juices|果汁
+1果汁|I'd like a glass of orange juice.|我想要一杯柳橙汁。
+2fresh juice 現榨果汁|The café sells fresh juice.|這家咖啡館賣現榨果汁。
+~juicy|多汁的。
+~beverage|飲料（總稱）。
+%果汁=100
+b果汁
+
+lane|leɪn|n. 名詞　複數 lanes|車道、巷子
+1車道|The right lane is closed.|右車道封閉了。
+2bike lane 自行車道|The city is building new bike lanes.|市政府正在興建新的自行車道。
+3巷子、小路|They live on a quiet lane.|他們住在一條安靜的小巷裡。
+~line|線；排隊，只差一個字母。
+~land|土地；降落，拼字相似。
+~aisle|（室內的）走道。
+%車道=80|巷子=20
+b車道；巷子
+
+popularity|ˌpɑːpjuˈlærəti|n. 名詞（不可數）|受歡迎、人氣
+1受歡迎、人氣|The popularity of online classes is growing.|線上課程越來越受歡迎。
+2gain popularity 變得受歡迎|This sport is gaining popularity.|這項運動越來越受歡迎。
+~popular|形容詞「受歡迎的」。
+~population|人口，拼字相似。
+%受歡迎=100
+b受歡迎；人氣
+
+poster|ˈpoʊstər|n. 名詞　複數 posters|海報
+1海報|A man is putting up a poster.|一名男子正在張貼海報。
+2movie poster 電影海報|She collects movie posters.|她收集電影海報。
+~post|張貼；郵件；職位。
+~foster|培養；寄養的，拼字相似。
+~postage|郵資。
+%海報=100
+b海報
+
+retailer|ˈriːteɪlər|n. 名詞　複數 retailers|零售商
+1零售商|The product is sold by major retailers.|這項產品由各大零售商販售。
+2online retailer 網路零售商|We are an online retailer of shoes.|我們是網路鞋類零售商。
+~retail|零售。
+~wholesaler|批發商，賣給零售商的人。
+~trailer|拖車；電影預告片，拼字相似。
+%零售商=100
+b零售商
+
+vacancy|ˈveɪkənsi|n. 名詞　複數 vacancies|職缺、空房
+1職缺|We have a vacancy in the sales department.|我們業務部有一個職缺。
+2（飯店的）空房|The hotel has no vacancies tonight.|飯店今晚沒有空房。
+~vacant|形容詞「空著的」。
+~vacation|假期，字根相同。
+~opening|也可表示「職缺」。
+e 拉丁文 vacare（空著）。
+%職缺=60|空房=40
+b職缺；空房
+
+bench|bentʃ|n. 名詞　複數 benches|長椅
+1長椅|Two people are sitting on a bench.|兩個人坐在長椅上。
+2park bench 公園長椅|There is a park bench under the tree.|樹下有一張公園長椅。
+~branch|樹枝；分公司，拼字相似。
+~beach|海灘，拼字相似。
+~chair|（單人）椅子。
+%長椅=100
+b長椅
