@@ -30754,7 +30754,7 @@ g 字尾是 -ly，但是形容詞；the elderly 動詞用複數。
 %年長的=100
 b年長的
 
-owe|oʊ|v. 動詞　三態 owe – owed – owed|欠
+owe|oʊ|v. 動詞　三態 owe – owed – owed　現在分詞 owing|欠
 1欠（錢）|How much do I owe you?|我該付你多少錢？
 2欠（人情、道歉）|I owe you an apology.|我該向你道歉。
 3owing to 由於|The game was canceled owing to rain.|比賽因雨取消。
@@ -30997,3 +30997,592 @@ tight|taɪt|adj. 形容詞／adv. 副詞　比較級 tighter – tightest|緊的
 ~loose|寬鬆的，是反義字。
 %緊的=55|緊迫的=45
 b緊的；（時間、預算）緊迫的
+
+wet|wet|adj. 形容詞　比較級 wetter – wettest|濕的
+1濕的|Be careful. The floor is wet.|小心，地板是濕的。
+2get wet 弄濕|My shoes got wet in the rain.|我的鞋子淋濕了。
+~dry|乾的，是反義字。
+~damp|潮濕的，程度較輕。
+%濕的=100
+b濕的
+
+secondary|ˈsekənderi|adj. 形容詞|次要的、中等的
+1次要的|Price is a secondary concern.|價格是次要考量。
+2secondary school 中學|She teaches at a secondary school.|她在中學教書。
+~primary|主要的；初級的，是相對的字。
+~second|第二的；秒。
+%次要的=65|中等的=35
+b次要的；中等（教育）的
+
+welfare|ˈwelfer|n. 名詞（不可數）|福祉、社會福利
+1福祉|We care about the welfare of our workers.|我們關心員工的福祉。
+2社會福利|The government spends a lot on welfare.|政府在社會福利上花費很多。
+~farewell|告別，兩部分順序相反。
+~benefit|福利；好處。
+%社會福利=60|福祉=40
+b福祉；社會福利
+
+exclude|ɪkˈskluːd|v. 動詞　三態 exclude – excluded – excluded|不包括
+1不包括|The price excludes tax.|價格不含稅。
+2exclude from 排除在…之外|Sale items are excluded from this offer.|特價品不適用本優惠。
+~include|包含，是反義字。
+~exclusive|獨家的。
+%不包括=100
+b不包括；排除
+
+string|strɪŋ|n. 名詞　複數 strings|繩子、一連串
+1繩子|I need some string for this box.|我需要一些繩子綁這個箱子。
+2a string of 一連串|The store had a string of problems.|這家店遇到一連串問題。
+~strong|強壯的，拼字相似。
+~spring|春天，拼字相似。
+%繩子=60|一連串=30|（樂器的）弦=10
+b繩子；一連串
+
+cloud|klaʊd|n. 名詞　複數 clouds|雲、雲端
+1雲|There is not a cloud in the sky.|天空萬里無雲。
+2the cloud 雲端|Save the file to the cloud.|請把檔案存到雲端。
+~cloudy|多雲的。
+~crowd|人群，拼字相似。
+%雲=70|雲端=30
+b雲；雲端
+
+persuade|pərˈsweɪd|v. 動詞　三態 persuade – persuaded – persuaded|說服
+1persuade 人 to 說服某人去做|I persuaded him to stay.|我說服他留下來。
+2be persuaded by 被…說服|She was persuaded by the low price.|她被低價打動了。
+~persuasive|有說服力的，形容詞。
+~convince|說服；使相信。
+%說服=100
+b說服
+
+inspire|ɪnˈspaɪər|v. 動詞　三態 inspire – inspired – inspired|激勵、給…靈感
+1激勵|Her speech inspired the whole team.|她的演講激勵了整個團隊。
+2be inspired by 靈感來自|The design was inspired by nature.|這個設計的靈感來自大自然。
+~inspiration|名詞「靈感」。
+~inspect|檢查，拼字相似。
+%激勵=60|給靈感=40
+b激勵；給…靈感
+
+grand|ɡrænd|adj. 形容詞　比較級 grander – grandest|盛大的、宏偉的
+1grand opening 盛大開幕|Join us for our grand opening.|歡迎參加我們的盛大開幕。
+2宏偉的|They stayed at a grand hotel.|他們住在宏偉的飯店。
+~grant|補助金；給予，拼字相似。
+~grandmother|祖母。
+%盛大的=60|宏偉的=40
+b盛大的；宏偉的
+
+hence|hens|adv. 副詞|因此
+1因此|The road is closed; hence, we must take the train.|道路封閉，因此我們得搭火車。
+2hence the 所以才有…（後接名詞）|It snowed all night, hence the delay.|下了一整夜的雪，所以才延誤。
+g 很正式；日常用 so。
+~therefore|因此。
+~thus|因此。
+%因此=100
+b因此
+
+crew|kruː|n. 名詞　複數 crews|全體機組人員、工作小組
+1（飛機、船）全體人員|The crew welcomed the passengers.|機組人員歡迎乘客。
+2工作小組|A cleaning crew comes every night.|清潔小組每晚都會來。
+~staff|全體員工。
+~screw|螺絲，拼字相似。
+%機組人員=60|工作小組=40
+b全體機組（船員）人員；工作小組
+
+phenomenon|fəˈnɑːmɪnən|n. 名詞　複數 phenomena|現象
+1現象|Online shopping is a global phenomenon.|網路購物是全球現象。
+2natural phenomena 自然現象|The class studies natural phenomena.|這堂課研究自然現象。
+g 複數是 phenomena，不加 s。
+~phenomenal|驚人的。
+~trend|趨勢。
+%現象=100
+b現象
+
+pupil|ˈpjuːpl|n. 名詞　複數 pupils|學生（英式）、瞳孔
+1學生|The school has 300 pupils.|這所學校有三百名學生。
+2瞳孔|Your pupils get smaller in bright light.|在強光下瞳孔會縮小。
+g 美式多用 student。
+~student|學生。
+~purple|紫色的，拼字相似。
+%學生=90|瞳孔=10
+b（中小學）學生；瞳孔
+
+false|fɔːls|adj. 形容詞|錯誤的、假的
+1錯誤的|The news was false.|那則新聞是假的。
+2false alarm 假警報|It was just a false alarm.|那只是虛驚一場。
+3true or false 是非（題）|Answer the true or false questions.|請回答是非題。
+~fault|過錯，拼字相似。
+~true|真的，是反義字。
+%錯誤的=70|假的=30
+b錯誤的；假的
+
+assist|əˈsɪst|v. 動詞　三態 assist – assisted – assisted|協助
+1協助|Our staff will be happy to assist you.|我們的員工很樂意協助您。
+2assist with 協助（某事）|Can you assist me with this form?|你能協助我填這份表格嗎？
+g assist 人 with 事，或 assist in + V-ing。比 help 正式。
+~assistance|名詞「協助」。
+~resist|抵抗，拼字相似。
+%協助=100
+b協助
+
+restore|rɪˈstɔːr|v. 動詞　三態 restore – restored – restored|恢復、修復
+1恢復|Power was restored after two hours.|兩小時後恢復供電。
+2修復|The old theater has been restored.|這座老劇院已經修復。
+~restoration|名詞「修復」。
+~store|商店；儲存，拼字相似。
+%恢復=60|修復=40
+b恢復；修復
+
+formula|ˈfɔːrmjələ|n. 名詞　複數 formulas|公式、配方
+1公式|Use this formula to find the total.|用這個公式算出總數。
+2配方|The shampoo has a new formula.|這款洗髮精採用新配方。
+~formal|正式的，拼字相似。
+~recipe|食譜。
+%公式=60|配方=40
+b公式；配方
+
+alter|ˈɔːltər|v. 動詞　三態 alter – altered – altered|改變、修改（衣服）
+1改變|We had to alter our plans.|我們必須改變計畫。
+2修改（衣服）|I had my suit altered.|我把西裝拿去修改。
+~alternative|替代的，字根相同。
+~change|改變，日常用語。
+%改變=80|修改（衣服）=20
+b改變；修改
+
+perceive|pərˈsiːv|v. 動詞　三態 perceive – perceived – perceived|認為、察覺
+1perceive as 認為是|The brand is perceived as expensive.|這個品牌給人昂貴的印象。
+2察覺|I perceived a change in his voice.|我察覺到他聲音的變化。
+~perception|名詞「看法；感知」。
+~receive|收到，拼字相似。
+%認為=65|察覺=35
+b認為；察覺
+
+routine|ruːˈtiːn|n. 名詞／adj. 形容詞　複數 routines|例行公事、例行的
+1日常作息|Exercise is part of my daily routine.|運動是我日常作息的一部分。
+2例行的（形容詞）|The plane is having a routine check.|飛機正在做例行檢查。
+~route|路線，拼字相似。
+~habit|習慣。
+%日常作息=60|例行的=40
+b例行公事；日常作息；例行的
+
+sink|sɪŋk|n. 名詞／v. 動詞　複數 sinks　三態 sink – sank – sunk|水槽、下沉
+1水槽|She is washing dishes in the sink.|她正在水槽洗碗。
+2下沉（動詞）|The boat sank in the storm.|船在暴風雨中沉沒。
+~think|想，發音相似。
+~faucet|水龍頭。
+%水槽=55|下沉=45
+b水槽；下沉
+
+stare|ster|v. 動詞／n. 名詞　三態 stare – stared – stared　複數 stares|盯著看
+1stare at 盯著看|He is staring at the screen.|他正盯著螢幕。
+2凝視（名詞）|She gave me a cold stare.|她冷冷地盯著我。
+~stair|樓梯，發音相同。
+~star|星星，拼字相似。
+%盯著看=100
+b盯著看
+
+anymore|ˌeniˈmɔːr|adv. 副詞|不再
+1not … anymore 不再|He doesn't work here anymore.|他不在這裡工作了。
+2（問句）還…嗎|Do you play tennis anymore?|你還打網球嗎？
+g 用在否定句或問句，放句尾。
+~any more|任何更多的（分開寫，後面接名詞）。
+~no longer|不再，放動詞前面。
+%不再=100
+b不再（not … anymore）
+
+hero|ˈhɪroʊ|n. 名詞　複數 heroes|英雄、主角
+1英雄|The town called him a hero.|全鎮稱他為英雄。
+2（故事）主角|The hero of the story is a young doctor.|這個故事的主角是年輕醫生。
+g 複數加 es：heroes。
+~heroine|女英雄、女主角。
+~zero|零，拼字相似。
+%英雄=80|主角=20
+b英雄；主角
+
+supporter|səˈpɔːrtər|n. 名詞　複數 supporters|支持者
+1支持者|She is a strong supporter of the plan.|她大力支持這項計畫。
+2team supporters 球隊支持者|Hundreds of team supporters came.|數百名球隊支持者到場。
+~support|支持；支援。
+~sponsor|贊助商。
+%支持者=100
+b支持者
+
+convert|kənˈvɜːrt|v. 動詞　三態 convert – converted – converted|轉換、改建
+1convert into 改建成|The factory was converted into apartments.|工廠被改建成公寓。
+2轉換|Can you convert dollars into yen?|你能把美元換算成日圓嗎？
+~conversion|名詞「轉換」。
+~change|改變，日常用語。
+%轉換=65|改建=35
+b轉換；改建
+
+steady|ˈstedi|adj. 形容詞　比較級 steadier – steadiest|穩定的、平穩的
+1穩定的|The company has seen steady growth.|公司穩定成長。
+2平穩的|Please hold the ladder steady.|請把梯子扶穩。
+~steadily|副詞「穩定地」。
+~study|讀書，拼字相似。
+%穩定的=85|平穩的=15
+b穩定的；平穩的
+
+meter|ˈmiːtər|n. 名詞　複數 meters|公尺、計量表
+1公尺|The pool is 50 meters long.|游泳池長五十公尺。
+2parking meter 停車收費器|Put money in the parking meter.|請在停車收費器投錢。
+g 英式公尺拼作 metre。
+~kilometer|公里。
+~matter|事情，拼字相似。
+%公尺=70|計量表=30
+b公尺；計量表
+
+truck|trʌk|n. 名詞　複數 trucks|卡車
+1卡車|They are loading boxes onto the truck.|他們正把箱子搬上卡車。
+2truck driver 卡車司機|He is a truck driver.|他是卡車司機。
+g 英式說法是 lorry。
+~track|軌道；追蹤，拼字相似。
+~van|廂型車。
+%卡車=100
+b卡車
+
+nose|noʊz|n. 名詞　複數 noses|鼻子
+1鼻子|The dog has a black nose.|這隻狗有黑色的鼻子。
+2runny nose 流鼻水|I have a runny nose.|我在流鼻水。
+~noise|噪音，拼字相似。
+~knows|know 的第三人稱單數，發音相同。
+%鼻子=100
+b鼻子
+
+beside|bɪˈsaɪd|prep. 介系詞|在…旁邊
+1在…旁邊|She is sitting beside the window.|她坐在窗邊。
+2beside the point 離題|Your question is beside the point.|你的問題離題了。
+~besides|除了…之外（還有）；此外，多一個 s。
+~next to|在…旁邊。
+%在…旁邊=100
+b在…旁邊
+
+sail|seɪl|v. 動詞／n. 名詞　三態 sail – sailed – sailed　複數 sails|航行、帆
+1航行|The ship sails at noon.|船中午啟航。
+2帆（名詞）|The boat has a white sail.|這艘船有白色的帆。
+~sale|特賣，發音相同。
+~sailor|水手。
+%航行=75|帆=25
+b航行；帆
+
+pace|peɪs|n. 名詞／v. 動詞　複數 paces　三態 pace – paced – paced|步調、速度
+1步調|You can learn at your own pace.|你可以按自己的步調學習。
+2keep pace with 跟上|We must keep pace with the market.|我們必須跟上市場腳步。
+~space|空間，拼字相似。
+~peace|和平，拼字相似。
+%步調=100
+b步調；速度
+
+heavily|ˈhevɪli|adv. 副詞|大量地、嚴重地
+1rain heavily 下大雨|It is raining heavily.|雨下得很大。
+2rely heavily on 非常依賴|The town relies heavily on tourism.|這座小鎮非常依賴觀光。
+~heavy|重的；大量的，形容詞。
+~strongly|強烈地。
+%大量地=100
+b大量地；嚴重地
+
+devote|dɪˈvoʊt|v. 動詞　三態 devote – devoted – devoted|奉獻、投入
+1devote … to 把（時間、心力）投入|She devotes her weekends to volunteer work.|她把週末都奉獻給志工活動。
+2be devoted to 專門用於；熱愛|This page is devoted to local news.|這一版專門刊登地方新聞。
+g to 是介系詞，後面接名詞或 V-ing。
+~dedicate|奉獻，用法相同。
+~vote|投票，拼字相似。
+%奉獻=100
+b奉獻；投入
+
+terrorist|ˈterərɪst|n. 名詞　複數 terrorists|恐怖分子
+1恐怖分子|The police arrested two terrorists.|警方逮捕兩名恐怖分子。
+2terrorist attack 恐怖攻擊|The airport added guards after the terrorist attack.|恐攻後機場增派了警衛。
+~terrorism|恐怖主義。
+~tourist|觀光客，拼字相似。
+%恐怖分子=100
+b恐怖分子
+
+justify|ˈdʒʌstɪfaɪ|v. 動詞　三態 justify – justified – justified|證明…合理
+1證明…合理|Can you justify this cost?|你能說明這筆費用的合理性嗎？
+2be justified in + V-ing 做…是有道理的|He was justified in asking for a refund.|他要求退款是有道理的。
+~justification|名詞「正當理由」。
+~adjust|調整，拼字相似。
+%證明合理=100
+b證明…合理；為…提出理由
+
+vital|ˈvaɪtl|adj. 形容詞|極重要的
+1vital to / for 對…極重要|Good service is vital to our success.|優質服務對我們的成功極為重要。
+2play a vital role 扮演關鍵角色|She played a vital role in the project.|她在專案中扮演關鍵角色。
+~essential|必要的。
+~vitality|活力。
+%極重要的=100
+b極重要的
+
+fascinate|ˈfæsɪneɪt|v. 動詞　三態 fascinate – fascinated – fascinated|使著迷
+1fascinated 著迷的|I was fascinated by the old city.|我對這座古城深深著迷。
+2fascinating 迷人的|She told us a fascinating story.|她講了一個引人入勝的故事給我們聽。
+g fascinated 形容人著迷；fascinating 形容事物迷人。
+~interest|使感興趣，程度較輕。
+~fasten|繫緊，拼字相似。
+%使著迷=100
+b使著迷
+
+external|ɪkˈstɜːrnl|adj. 形容詞|外部的
+1外部的|The company hired an external expert.|公司聘請了外部專家。
+2external hard drive 外接硬碟|Save the files on an external hard drive.|把檔案存到外接硬碟。
+~internal|內部的，是反義字。
+~extra|額外的，拼字相似。
+%外部的=100
+b外部的
+
+spare|sper|adj. 形容詞／v. 動詞／n. 名詞　三態 spare – spared – spared　複數 spares|備用的、空閒的、撥出
+1備用的|There is a spare tire in the car.|車裡有備胎。
+2spare time 空閒時間|What do you do in your spare time?|你空閒時做什麼？
+3撥出（時間、錢）（動詞）|Can you spare five minutes?|你能撥出五分鐘嗎？
+~share|分享，拼字相似。
+~extra|額外的。
+%備用的=50|空閒的=30|撥出=20
+b備用的；空閒的；撥出
+
+whenever|wenˈevər|conj. 連接詞|無論何時、每當
+1無論何時|Call me whenever you like.|隨時都可以打給我。
+2每當|Whenever it rains, the roof leaks.|每次下雨屋頂都會漏水。
+~whatever|無論什麼。
+~wherever|無論哪裡。
+%無論何時=55|每當=45
+b無論何時；每當
+
+depression|dɪˈpreʃn|n. 名詞　複數 depressions|憂鬱、不景氣
+1憂鬱症|Exercise can help people with depression.|運動能幫助憂鬱症患者。
+2不景氣|The town was poor during the depression.|經濟蕭條時這座小鎮很窮。
+~depressed|沮喪的。
+~impression|印象，拼字相似。
+%憂鬱=75|不景氣=25
+b憂鬱（症）；不景氣
+
+guilty|ˈɡɪlti|adj. 形容詞　比較級 guiltier – guiltiest|內疚的、有罪的
+1內疚的|I feel guilty about being late.|我為遲到感到內疚。
+2guilty of 犯了…罪|He was found guilty of stealing.|他被判竊盜罪。
+~guilt|名詞「內疚；罪」。
+~innocent|無罪的，是反義字。
+%內疚的=50|有罪的=50
+b內疚的；有罪的
+
+underlie|ˌʌndərˈlaɪ|v. 動詞　三態 underlie – underlay – underlain　現在分詞 underlying|構成…的基礎
+1underlying 根本的|We must find the underlying cause.|我們必須找出根本原因。
+2構成…的基礎|Trust underlies every good partnership.|信任是所有良好合作的基礎。
+g 最常見的是形容詞 underlying。
+~underline|畫底線；強調，拼字相似。
+~basis|基礎。
+%根本的（underlying）=85|構成基礎=15
+b構成…的基礎；根本的（underlying）
+
+mom|mɑːm|n. 名詞　複數 moms|媽媽
+1媽媽|My mom is a nurse.|我媽媽是護理師。
+2（稱呼）媽|Mom, where is my bag?|媽，我的包包在哪？
+g 當稱呼時大寫：Mom。英式拼作 mum。
+~mother|母親，較正式。
+~dad|爸爸。
+%媽媽=100
+b媽媽
+
+distinction|dɪˈstɪŋkʃn|n. 名詞　複數 distinctions|區別、優秀
+1區別|There is a clear distinction between the two jobs.|這兩份工作有明顯區別。
+2draw a distinction 區分|We draw a distinction between staff and guests.|我們會區分員工和賓客。
+~distinct|明顯不同的，形容詞。
+~difference|差異，日常用語。
+%區別=85|優秀=15
+b區別；優秀
+
+satisfaction|ˌsætɪsˈfækʃn|n. 名詞（不可數）|滿意
+1滿意|Customer satisfaction is our goal.|顧客滿意是我們的目標。
+2job satisfaction 工作滿意度|Job satisfaction is high at this company.|這家公司的工作滿意度很高。
+~satisfy|動詞「使滿意」。
+~satisfactory|令人滿意的。
+%滿意=100
+b滿意；滿足
+
+pour|pɔːr|v. 動詞　三態 pour – poured – poured|倒（液體）、下大雨
+1倒|He is pouring water into a glass.|他正在把水倒進杯子。
+2下大雨|It is pouring outside.|外面下著傾盆大雨。
+~poor|貧窮的，發音相似。
+~spill|灑出（不小心）。
+%倒=85|下大雨=15
+b倒（液體）；下大雨
+
+sweep|swiːp|v. 動詞　三態 sweep – swept – swept|掃、席捲
+1掃|A man is sweeping the floor.|一名男子正在掃地。
+2席捲|The storm swept through the town.|暴風雨席捲了小鎮。
+~sleep|睡覺，拼字相似。
+~broom|掃把。
+%掃=80|席捲=20
+b掃；席捲
+
+obligation|ˌɑːblɪˈɡeɪʃn|n. 名詞　複數 obligations|義務
+1義務|You have no obligation to buy.|您沒有購買的義務。
+2legal obligation 法律義務|The company has a legal obligation to pay.|公司有法律義務付款。
+~obligate|使有義務，常用 be obligated to。
+~duty|職責。
+%義務=100
+b義務
+
+sir|sɜːr|n. 名詞　複數 sirs|先生（尊稱）
+1（尊稱）先生|Can I help you, sir?|先生，需要幫忙嗎？
+2Dear Sir or Madam（信件開頭）敬啟者|Dear Sir or Madam, I am writing about the job.|敬啟者，本人來信詢問這份工作。
+g 當稱呼用，後面不接姓氏；接姓氏用 Mr.。
+~madam|女士（尊稱）。
+~Mr.|…先生，後面接姓氏。
+%先生=100
+b先生（尊稱）
+
+evaluate|ɪˈvæljueɪt|v. 動詞　三態 evaluate – evaluated – evaluated|評估
+1評估|We evaluate our staff every year.|我們每年考核員工。
+2evaluate the results 評估結果|They are evaluating the results of the survey.|他們正在評估調查結果。
+~evaluation|名詞「評估、考核」。
+~value|價值，字根相同。
+%評估=100
+b評估；考核
+
+anger|ˈæŋɡər|n. 名詞（不可數）／v. 動詞　三態 anger – angered – angered|憤怒、激怒
+1憤怒|He tried to hide his anger.|他試著隱藏怒氣。
+2激怒（動詞）|The decision angered many workers.|這項決定激怒了很多員工。
+~angry|生氣的，形容詞。
+~danger|危險，拼字相似。
+%憤怒=80|激怒=20
+b憤怒；激怒
+
+pub|pʌb|n. 名詞　複數 pubs|（英式）酒館
+1酒館|Let's meet at the pub after work.|下班後在酒館碰面吧。
+2local pub 當地酒館|The local pub serves good food.|當地酒館的餐點很好吃。
+~bar|酒吧。
+~public|公共的，拼字相似。
+%酒館=100
+b（英式）酒館
+
+perception|pərˈsepʃn|n. 名詞　複數 perceptions|看法、感知
+1看法|The ad changed people's perception of the brand.|這支廣告改變了人們對這個品牌的看法。
+2感知|The class is about color perception.|這堂課講色彩感知。
+~perceive|動詞「認為；察覺」。
+~reception|接待（處）；招待會，拼字相似。
+%看法=70|感知=30
+b看法；感知
+
+naturally|ˈnætʃərəli|adv. 副詞|自然地、當然
+1當然|Naturally, we were pleased with the results.|我們當然對結果很滿意。
+2自然地、天生|Her hair is naturally curly.|她的頭髮是自然捲。
+~natural|自然的，形容詞。
+~of course|當然。
+%自然地=60|當然=40
+b自然地；天生地；當然
+
+database|ˈdeɪtəbeɪs|n. 名詞　複數 databases|資料庫
+1資料庫|Your name is not in our database.|您的名字不在我們的資料庫裡。
+2customer database 客戶資料庫|We are updating the customer database.|我們正在更新客戶資料庫。
+~data|資料、數據。
+~base|底部；基地。
+%資料庫=100
+b資料庫
+
+initially|ɪˈnɪʃəli|adv. 副詞|起初
+1起初|Initially, we had only five workers.|起初我們只有五名員工。
+2（放句中）|The plan was initially rejected.|這個計畫起初被否決。
+~initial|最初的，形容詞。
+~originally|原本。
+%起初=100
+b起初；最初
+
+territory|ˈterətɔːri|n. 名詞　複數 territories|領土、（業務）責任區
+1sales territory 業務責任區|His sales territory covers three cities.|他的業務責任區涵蓋三個城市。
+2領土|The island is part of the country's territory.|這座島是該國領土的一部分。
+~terrace|露台，拼字相似。
+~region|地區。
+%領土=70|責任區=30
+b領土；（業務）責任區
+
+stream|striːm|n. 名詞／v. 動詞　複數 streams　三態 stream – streamed – streamed|小溪、（線上）串流播放
+1小溪|There is a small stream behind the house.|房子後面有一條小溪。
+2串流播放（動詞）|You can stream the show online.|你可以線上收看這個節目。
+3a stream of 源源不絕的|We had a steady stream of customers.|我們的客人源源不絕。
+~steam|蒸氣，拼字相似。
+~river|河流，較大。
+%小溪=45|源源不絕=30|串流=25
+b小溪；串流播放；源源不絕（a stream of）
+
+rarely|ˈrerli|adv. 副詞|很少
+1很少|He is rarely late.|他很少遲到。
+2（放句首要倒裝）|Rarely do we get complaints.|我們很少收到投訴。
+g 本身帶否定意思，不再加 not。
+~rare|稀有的，形容詞。
+~seldom|很少，意思相同。
+%很少=100
+b很少
+
+height|haɪt|n. 名詞　複數 heights|高度、身高
+1高度|You can change the height of the chair.|你可以調整椅子的高度。
+2身高|What is your height?|你身高多少？
+3the height of …的高峰|It was the height of summer.|當時正值盛夏。
+~high|高的，形容詞。
+~weight|重量，拼字相似。
+%高度=65|身高=30|高峰=5
+b高度；身高
+
+apparent|əˈpærənt|adj. 形容詞|明顯的、表面上的
+1明顯的|It is apparent that we need more staff.|很明顯我們需要更多人手。
+2for no apparent reason 沒有明顯理由|The machine stopped for no apparent reason.|機器無緣無故停了。
+~apparently|副詞「似乎」。
+~parent|父母，拼字相似。
+%明顯的=80|表面上的=20
+b明顯的；表面上的
+
+western|ˈwestərn|adj. 形容詞|西部的、西方的
+1西方的|The hotel serves Western food.|這家飯店供應西式餐點。
+2西部的|Heavy rain is expected in the western part of the state.|該州西部預計有大雨。
+~west|西方，名詞。
+~eastern|東部的；東方的，是反義字。
+%西部的=50|西方的=50
+b西部的；西方的
+
+expansion|ɪkˈspænʃn|n. 名詞　複數 expansions|擴張
+1擴張|The company announced an expansion into Asia.|公司宣布擴展到亞洲。
+2business expansion 業務擴張|The loan is for business expansion.|這筆貸款用於擴展業務。
+~expand|動詞「擴大」。
+~extension|延長；分機，拼字相似。
+%擴張=100
+b擴張；擴大
+
+constantly|ˈkɑːnstəntli|adv. 副詞|不斷地
+1不斷地|Prices are constantly changing.|價格不斷在變。
+2constantly improving 持續改善|We are constantly improving our service.|我們持續改善服務。
+~constant|持續的，形容詞。
+~consistently|始終如一地，拼字相似。
+%不斷地=100
+b不斷地
+
+muscle|ˈmʌsl|n. 名詞　複數 muscles|肌肉
+p c 不發音。
+1肌肉|I hurt a muscle in my leg.|我腿部肌肉受傷了。
+2muscle pain 肌肉痠痛|This cream helps muscle pain.|這款乳霜能緩解肌肉痠痛。
+~mussel|淡菜，發音相同。
+~bone|骨頭。
+%肌肉=100
+b肌肉
+
+scare|sker|v. 動詞／n. 名詞　三態 scare – scared – scared　複數 scares|使害怕
+1be scared of 害怕|She is scared of dogs.|她怕狗。
+2嚇到|You scared me!|你嚇到我了！
+~scary|可怕的，形容詞。
+~scarce|稀少的，拼字相似。
+%使害怕=100
+b使害怕；驚嚇
+
+badly|ˈbædli|adv. 副詞　比較級 worse – worst|糟糕地、嚴重地、非常（需要）
+1嚴重地|The car was badly damaged.|車子嚴重受損。
+2糟糕地|The team played badly.|這支球隊表現很差。
+3非常（需要、想要）|We badly need more help.|我們迫切需要更多人手。
+~bad|壞的，形容詞。
+~well|很好地，是反義字。
+%嚴重地=50|糟糕地=35|非常=15
+b糟糕地；嚴重地；非常（需要）
+
+everyday|ˈevrideɪ|adj. 形容詞|日常的
+1日常的|These are everyday items.|這些是日常用品。
+2everyday life 日常生活|Phones are part of everyday life.|手機是日常生活的一部分。
+g 形容詞寫成一個字；「每天」（副詞）要分開寫：every day。
+~every day|每天。
+~daily|每天的。
+%日常的=100
+b日常的
