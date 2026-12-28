@@ -29074,3 +29074,662 @@ g 也拼作 disc，光碟多用 disc。
 ~disc|光碟、唱片。
 %磁碟=85|圓盤=15
 b磁碟；圓盤
+
+emotional|ɪˈmoʊʃənl|adj. 形容詞|情緒的、感人的
+1情緒激動的|He became emotional during his speech.|他演講時情緒激動。
+2感人的|It was an emotional moment.|那是感人的一刻。
+~emotion|名詞「情緒」。
+~moving|感人的。
+%情緒的=80|感人的=20
+b情緒的；情緒激動的；感人的
+
+self|self|n. 名詞　複數 selves|自己、自我
+1自己|She is back to her old self.|她又回復到以前的樣子。
+2self- 自…（字首）|He runs a self-service gas station.|他經營自助加油站。
+~selfish|自私的。
+~myself|我自己。
+%自己=100
+b自己；自我
+
+metal|ˈmetl|n. 名詞　複數 metals|金屬
+1金屬|The box is made of metal.|這個箱子是金屬做的。
+2metal detector 金屬探測器|Please walk through the metal detector.|請通過金屬探測門。
+~medal|獎牌，發音幾乎相同。
+~mental|心理的，拼字相似。
+%金屬=100
+b金屬
+
+existence|ɪɡˈzɪstəns|n. 名詞|存在
+1存在|I didn't know about the existence of this rule.|我不知道有這條規定存在。
+2in existence 現存的|This is the oldest shop in existence.|這是現存最古老的商店。
+~exist|動詞「存在」。
+~existing|現有的。
+%存在=100
+b存在
+
+bone|boʊn|n. 名詞　複數 bones|骨頭
+1骨頭|He broke a bone in his foot.|他腳上有根骨頭斷了。
+2（魚）刺|Be careful of the bones in the fish.|小心魚刺。
+~born|出生的，拼字相似。
+~bond|債券；情誼，拼字相似。
+%骨頭=100
+b骨頭
+
+panel|ˈpænl|n. 名詞　複數 panels|專家小組、面板
+1專家小組|A panel of experts will answer questions.|專家小組將回答問題。
+2panel discussion 座談會|The panel discussion starts at two.|座談會兩點開始。
+3面板|There are solar panels on the roof.|屋頂上有太陽能板。
+~penalty|罰款，拼字相似。
+~committee|委員會。
+%專家小組=60|面板=40
+b專家小組；面板
+
+prime|praɪm|adj. 形容詞／n. 名詞|主要的、最佳的
+1最佳的|The hotel is in a prime location.|飯店位於黃金地段。
+2prime minister 首相、總理|The prime minister gave a speech.|首相發表演說。
+3主要的|Cost is our prime concern.|成本是我們的首要考量。
+~primary|主要的；初級的。
+~price|價格，拼字相似。
+%最佳的=40|首相（prime minister）=40|主要的=20
+b主要的；最佳的
+
+appointment|əˈpɔɪntmənt|n. 名詞　複數 appointments|（正式）約定、預約、任命
+1預約|I have a doctor's appointment at ten.|我十點有看診預約。
+2make an appointment 預約|I'd like to make an appointment.|我想預約。
+3任命|The company announced the appointment of a new director.|公司宣布任命新總監。
+g 和朋友的約不用 appointment，用 plans。
+~reservation|（餐廳、飯店）預訂。
+~appoint|動詞「任命」。
+%預約=88|任命=12
+b預約；約定；任命
+
+emphasize|ˈemfəsaɪz|v. 動詞　三態 emphasize – emphasized – emphasized|強調
+1強調|She emphasized the importance of teamwork.|她強調團隊合作的重要。
+2emphasize that 強調…|He emphasized that the date can't change.|他強調日期不能更改。
+g 直接接受詞，不加 on；名詞才用 emphasis on。
+~emphasis|名詞「強調」。
+~stress|強調；壓力。
+%強調=100
+b強調
+
+maximum|ˈmæksɪməm|adj. 形容詞／n. 名詞　複數 maximums|最大的、最大量
+1最大的|The maximum number of guests is 50.|賓客上限是五十人。
+2a maximum of 最多|You can borrow a maximum of five books.|最多可以借五本書。
+~minimum|最低的；最小量，是反義字。
+~maximize|動詞「使最大化」。
+%最大的=65|最大量=35
+b最大的；最大量；最多
+
+effectively|ɪˈfektɪvli|adv. 副詞|有效地、實際上
+1有效地|She communicates effectively with clients.|她能有效地和客戶溝通。
+2實際上|The road was effectively closed.|這條路等於封閉了。
+~effective|有效的，形容詞。
+~efficiently|有效率地。
+%有效地=90|實際上=10
+b有效地
+
+elsewhere|ˈelswer|adv. 副詞|在別處
+1在別處|The store was full, so we went elsewhere.|店裡客滿，所以我們去了別處。
+2elsewhere in 在…的其他地方|Prices are lower elsewhere in the city.|市內其他地方價格較低。
+~somewhere else|別的地方，口語。
+~else|其他。
+%在別處=100
+b在別處；到別處
+
+bother|ˈbɑːðər|v. 動詞　三態 bother – bothered – bothered|打擾、使困擾、費心
+1打擾|Sorry to bother you.|抱歉打擾你。
+2not bother to 懶得…|He didn't bother to call.|他連電話都懶得打。
+3使困擾|The noise bothers me.|那噪音讓我很困擾。
+~brother|兄弟，拼字相似。
+~disturb|打擾。
+%打擾=45|使困擾=35|費心=20
+b打擾；使困擾；費心
+
+initiative|ɪˈnɪʃətɪv|n. 名詞　複數 initiatives|新措施、主動
+1新措施、計畫|The company started a green initiative.|公司啟動了環保計畫。
+2take the initiative 採取主動|She took the initiative and called the client.|她主動打電話給客戶。
+~initial|最初的。
+~initiate|動詞「發起」。
+%新措施=65|主動=35
+b新措施；主動（性）
+
+sharp|ʃɑːrp|adj. 形容詞／adv. 副詞　比較級 sharper – sharpest|鋒利的、急劇的、整點
+1鋒利的|Be careful. The knife is sharp.|小心，刀子很利。
+2急劇的|There was a sharp rise in prices.|價格急劇上漲。
+3（時間）整（副詞）|The meeting starts at nine sharp.|會議九點整開始。
+~shape|形狀，拼字相似。
+~sharply|副詞「急劇地」。
+%鋒利的=50|急劇的=35|整點=15
+b鋒利的；急劇的；（時間）整
+
+diet|ˈdaɪət|n. 名詞／v. 動詞　複數 diets　三態 diet – dieted – dieted|飲食、節食
+1飲食|She has a healthy diet.|她飲食健康。
+2on a diet 節食中|I'm on a diet.|我在節食。
+~die|死，拼字相似。
+~dietary|飲食的。
+%飲食=60|節食=40
+b飲食；節食
+
+motion|ˈmoʊʃn|n. 名詞／v. 動詞　複數 motions　三態 motion – motioned – motioned|動作、動議
+1動作、移動|The camera follows any motion.|攝影機會跟隨任何動作。
+2in motion 移動中|Do not stand while the bus is in motion.|公車行駛中請勿站立。
+3動議|The motion was approved.|動議通過了。
+~emotion|情緒，拼字相似。
+~movement|動作。
+%動作=80|動議=20
+b動作；移動；動議
+
+gray|ɡreɪ|adj. 形容詞／n. 名詞　比較級 grayer – grayest|灰色的、灰色
+1灰色的|He is wearing a gray suit.|他穿著灰色西裝。
+2turn gray 變白、變灰|His hair is turning gray.|他的頭髮變白了。
+g 英式拼法是 grey。
+~pray|祈禱，拼字相似。
+~silver|銀色的。
+%灰色的=100
+b灰色的；灰色
+
+plastic|ˈplæstɪk|n. 名詞／adj. 形容詞　複數 plastics|塑膠、塑膠的
+1塑膠的|Please don't use plastic bags.|請不要使用塑膠袋。
+2塑膠|The cup is made of plastic.|這個杯子是塑膠做的。
+~elastic|有彈性的，拼字相似。
+~paper|紙。
+%塑膠=100
+b塑膠；塑膠的
+
+complicate|ˈkɑːmplɪkeɪt|v. 動詞　三態 complicate – complicated – complicated|使複雜
+1使複雜|The new rule complicated things.|新規定讓事情變複雜。
+2complicated 複雜的|The form is too complicated.|這份表格太複雜了。
+~complex|複雜的；綜合大樓。
+~simplify|簡化，是反義字。
+%複雜的（complicated）=85|使複雜=15
+b使複雜
+
+discipline|ˈdɪsəplɪn|n. 名詞／v. 動詞　複數 disciplines　三態 discipline – disciplined – disciplined|紀律、學科、懲戒
+1紀律|Learning a language takes discipline.|學語言需要自律。
+2學科|The class covers several disciplines.|這門課涵蓋好幾個學科。
+~disciple|門徒，拼字相似。
+~self-discipline|自律。
+%紀律=70|學科=20|懲戒=10
+b紀律；學科；懲戒
+
+disappoint|ˌdɪsəˈpɔɪnt|v. 動詞　三態 disappoint – disappointed – disappointed|使失望
+1be disappointed with 對…失望|I was disappointed with the service.|我對服務感到失望。
+2使失望|We don't want to disappoint our customers.|我們不想讓顧客失望。
+g disappointed 形容人感到失望；disappointing 形容事物令人失望。
+~appoint|任命，拼字相似。
+~disappear|消失，拼字相似。
+%使失望=100
+b使失望
+
+boss|bɔːs|n. 名詞　複數 bosses|老闆、主管
+1老闆|My boss is out today.|我老闆今天外出。
+2new boss 新主管|Our new boss is very kind.|我們的新主管很親切。
+~supervisor|主管，較正式。
+~employee|員工。
+%老闆=100
+b老闆；主管
+
+freeze|friːz|v. 動詞／n. 名詞　三態 freeze – froze – frozen　複數 freezes|結冰、冷凍、凍結
+1冷凍|You can freeze the soup.|你可以把湯冷凍。
+2結冰|The lake freezes in winter.|湖冬天會結冰。
+3hiring freeze 人事凍結（名詞）|The company has a hiring freeze.|公司目前人事凍結。
+4（電腦）當掉|My computer froze again.|我的電腦又當了。
+~frozen|冷凍的。
+~breeze|微風，拼字相似。
+%結冰=40|冷凍=40|凍結=20
+b結冰；冷凍；凍結
+
+extreme|ɪkˈstriːm|adj. 形容詞／n. 名詞　複數 extremes|極端的
+1極端的|Do not use in extreme heat.|請勿在極高溫下使用。
+2extreme sports 極限運動|He loves extreme sports.|他喜歡極限運動。
+~extremely|副詞「極度地」。
+~extra|額外的。
+%極端的=100
+b極端的；極度的
+
+passage|ˈpæsɪdʒ|n. 名詞　複數 passages|段落、通道
+1（文章）段落|Read the passage and answer the questions.|閱讀文章並回答問題。
+2通道|A narrow passage leads to the garden.|狹窄的通道通往花園。
+3the passage of time 時間流逝|The colors fade with the passage of time.|顏色隨時間流逝而褪去。
+~package|包裹，拼字相似。
+~message|訊息，字尾相似。
+%段落=60|通道=30|流逝=10
+b（文章）段落；通道
+
+reputation|ˌrepjuˈteɪʃn|n. 名詞　複數 reputations|名聲
+1名聲|The hotel has a good reputation.|這家飯店名聲很好。
+2reputation for 以…聞名|The company has a reputation for quality.|這家公司以品質聞名。
+~reputable|信譽良好的。
+~repetition|重複，拼字相似。
+%名聲=100
+b名聲；信譽
+
+forth|fɔːrθ|adv. 副詞|向前、往外
+1back and forth 來回|The bus goes back and forth between the hotel and the airport.|巴士往返飯店和機場。
+2and so forth 等等|We sell pens, paper, and so forth.|我們賣筆、紙等等。
+~fourth|第四，發音相同。
+~forward|向前。
+%來回（back and forth）=65|等等（and so forth）=35
+b向前；來回（back and forth）
+
+negotiation|nɪˌɡoʊʃiˈeɪʃn|n. 名詞　複數 negotiations|協商
+1協商|The negotiations lasted two weeks.|協商持續了兩週。
+2under negotiation 協商中|The price is still under negotiation.|價格仍在協商中。
+~negotiate|動詞「協商」。
+~negotiable|可商議的。
+%協商=100
+b協商；談判
+
+mechanism|ˈmekənɪzəm|n. 名詞　複數 mechanisms|機械裝置、機制
+1機械裝置|The lock mechanism is broken.|鎖的裝置壞了。
+2機制|We need a better mechanism for handling complaints.|我們需要更好的客訴處理機制。
+~mechanic|技工。
+~mechanical|機械的。
+%機制=65|機械裝置=35
+b機械裝置；機制
+
+coat|koʊt|n. 名詞／v. 動詞　複數 coats　三態 coat – coated – coated|外套、（油漆）一層
+1外套|He is putting on his coat.|他正在穿外套。
+2一層|The wall needs another coat of paint.|牆壁需要再上一層漆。
+~jacket|夾克，較短。
+~boat|船，拼字相似。
+%外套=85|一層=15
+b外套；（油漆）一層
+
+democracy|dɪˈmɑːkrəsi|n. 名詞　複數 democracies|民主
+1民主|They believe in democracy.|他們相信民主。
+2民主國家|India is a large democracy.|印度是大型民主國家。
+~democratic|民主的，形容詞。
+~bureaucracy|官僚體制，字尾相似。
+%民主=100
+b民主；民主國家
+
+pocket|ˈpɑːkɪt|n. 名詞　複數 pockets|口袋
+1口袋|He put his phone in his pocket.|他把手機放進口袋。
+2out-of-pocket 自付的|Your out-of-pocket cost is 50 dollars.|您的自付額是五十美元。
+~packet|小包，拼字相似。
+~wallet|皮夾。
+%口袋=100
+b口袋
+
+lucky|ˈlʌki|adj. 形容詞　比較級 luckier – luckiest|幸運的
+1幸運的|You are lucky to have such a good boss.|你很幸運有這麼好的老闆。
+2lucky winner 幸運得主|The lucky winner will get a free trip.|幸運得主可獲得免費旅遊。
+~luck|名詞「運氣」。
+~unlucky|不幸的，是反義字。
+%幸運的=100
+b幸運的
+
+crash|kræʃ|n. 名詞／v. 動詞　複數 crashes　三態 crash – crashed – crashed|撞毀、（電腦）當機
+1撞車、墜毀|There was a car crash on the highway.|公路上發生撞車。
+2當機（動詞）|My computer crashed this morning.|我的電腦今天早上當機。
+~crush|壓碎，拼字相似。
+~cash|現金，拼字相似。
+%撞毀=70|當機=30
+b撞毀；撞車；（電腦）當機
+
+observation|ˌɑːbzərˈveɪʃn|n. 名詞　複數 observations|觀察、評論
+1觀察|The study is based on careful observation.|這項研究基於仔細觀察。
+2（觀察後的）看法|She made some useful observations.|她提出一些有用的看法。
+~observe|動詞「觀察；遵守」。
+~reservation|預訂，字尾相似。
+%觀察=80|看法=20
+b觀察；看法
+
+meat|miːt|n. 名詞|肉
+1肉|I don't eat meat.|我不吃肉。
+2a piece of meat 一塊肉|He cut a piece of meat.|他切了一塊肉。
+g 泛指時不可數。
+~meet|見面，發音相同。
+~beef|牛肉。
+%肉=100
+b肉
+
+concentration|ˌkɑːnsnˈtreɪʃn|n. 名詞　複數 concentrations|專心、集中、濃度
+1專心|The job needs a lot of concentration.|這份工作需要高度專注。
+2集中|There is a high concentration of shops here.|這裡商店密集。
+~concentrate|動詞「專心」。
+~contribution|貢獻，字尾相似。
+%專心=65|集中=20|濃度=15
+b專心；集中；濃度
+
+implication|ˌɪmplɪˈkeɪʃn|n. 名詞　複數 implications|（可能的）影響、暗示
+1影響（用複數）|The new law has serious implications for small firms.|新法對小公司影響重大。
+2暗示|I didn't like the implication of his words.|我不喜歡他話中的暗示。
+~imply|動詞「暗示」。
+~application|申請，拼字相似。
+%影響=70|暗示=30
+b（可能的）影響；暗示
+
+deserve|dɪˈzɜːrv|v. 動詞　三態 deserve – deserved – deserved|值得、應得
+1應得|She deserves a raise.|她應該加薪。
+2deserve to 值得…|They deserve to win.|他們贏是應該的。
+g 不用進行式。
+~reserve|預訂；保留，拼字相似。
+~preserve|保存，拼字相似。
+%值得=100
+b值得；應得
+
+unusual|ʌnˈjuːʒuəl|adj. 形容詞|不尋常的
+1不尋常的|It is unusual for him to be late.|他很少遲到。
+2獨特的|The shop sells unusual gifts.|這家店賣特別的禮物。
+~unusually|副詞「異常地」。
+~usual|平常的，是反義字。
+%不尋常的=100
+b不尋常的；獨特的
+
+defend|dɪˈfend|v. 動詞　三態 defend – defended – defended|防守、辯護
+1辯護|She defended her decision.|她為自己的決定辯護。
+2防守、保衛|The army defended the city.|軍隊保衛了這座城市。
+~defense|名詞「防禦」。
+~depend|取決於；依靠，拼字相似。
+%防守=55|辯護=45
+b防守；保衛；辯護
+
+classic|ˈklæsɪk|adj. 形容詞／n. 名詞　複數 classics|經典的、經典作品
+1經典的|This is a classic design.|這是經典設計。
+2經典作品（名詞）|The film is a classic.|這部電影是經典之作。
+~classical|古典的，如 classical music（古典音樂）。
+~class|課；等級。
+%經典的=70|經典作品=30
+b經典的；經典作品
+
+king|kɪŋ|n. 名詞　複數 kings|國王
+1國王|The king lives in this palace.|國王住在這座宮殿。
+2king-size bed 特大雙人床|Our room has a king-size bed.|我們房間有特大雙人床。
+~queen|女王；王后。
+~kind|種類；親切的，拼字相似。
+%國王=95|特大號（king-size）=5
+b國王
+
+interaction|ˌɪntərˈækʃn|n. 名詞　複數 interactions|互動
+1互動|The job involves a lot of interaction with customers.|這份工作需要常和顧客互動。
+2social interaction 社交互動|Children need social interaction.|兒童需要社交互動。
+~interact|動詞「互動」。
+~reaction|反應，字根相同。
+%互動=100
+b互動
+
+repair|rɪˈper|v. 動詞／n. 名詞　三態 repair – repaired – repaired　複數 repairs|修理
+1修理（動詞）|He is repairing the roof.|他正在修屋頂。
+2維修（名詞）|The elevator needs repairs.|電梯需要維修。
+3repair shop 維修店|I took my car to a repair shop.|我把車送去修車廠。
+~fix|修理，日常用語。
+~pair|一雙，拼字相似。
+%修理（動詞）=55|維修（名詞）=45
+b修理；維修
+
+collapse|kəˈlæps|v. 動詞／n. 名詞　三態 collapse – collapsed – collapsed|倒塌、崩潰
+1倒塌|The old bridge collapsed.|那座舊橋倒塌了。
+2崩盤、倒閉（名詞）|The bank's collapse shocked everyone.|這家銀行倒閉震驚眾人。
+~fold|折疊；倒閉。
+~relapse|（病）復發，字尾相同。
+%倒塌=65|崩潰=35
+b倒塌；崩潰
+
+borrow|ˈbɑːroʊ|v. 動詞　三態 borrow – borrowed – borrowed|（向人）借
+1借入|May I borrow your pen?|可以借一下你的筆嗎？
+2borrow from 向…借|He borrowed money from the bank.|他向銀行借錢。
+g borrow 是「借入」；lend 是「借出」。
+~lend|借出。
+~tomorrow|明天，字尾相似。
+%借入=100
+b（向人）借；借入
+
+dish|dɪʃ|n. 名詞　複數 dishes|菜餚、盤子
+1菜餚|This is the most popular dish here.|這是這裡最受歡迎的菜。
+2do the dishes 洗碗|He is doing the dishes.|他正在洗碗。
+~plate|（個人用的）盤子。
+~fish|魚，拼字相似。
+%菜餚=65|碗盤=35
+b菜餚；盤子；碗盤
+
+abroad|əˈbrɔːd|adv. 副詞|在國外、到國外
+1到國外|She often travels abroad.|她常出國旅行。
+2study abroad 出國留學|He wants to study abroad.|他想出國留學。
+g 是副詞，前面不加 to 或 in：go abroad。
+~aboard|在（船、飛機）上，拼字相似。
+~overseas|海外的、在海外。
+%在國外=100
+b在國外；到國外
+
+soul|soʊl|n. 名詞　複數 souls|靈魂、人
+1靈魂|Music is good for the soul.|音樂有益心靈。
+2（一個）人|There was not a soul in the street.|街上一個人也沒有。
+~sole|唯一的；鞋底，發音相同。
+~spirit|精神。
+%靈魂=90|人=10
+b靈魂；心靈
+
+capable|ˈkeɪpəbl|adj. 形容詞|有能力的
+1be capable of 有能力做…|The machine is capable of printing 50 pages a minute.|這台機器每分鐘能印五十頁。
+2能幹的|She is a very capable manager.|她是很能幹的經理。
+g capable of + V-ing，不接 to + 動詞；able 才接 to。
+~able|能夠的，用 able to。
+~capability|名詞「能力」。
+%有能力的=100
+b有能力的；能幹的
+
+defeat|dɪˈfiːt|v. 動詞／n. 名詞　三態 defeat – defeated – defeated　複數 defeats|打敗、失敗
+1打敗（動詞）|Our team defeated theirs.|我們隊打敗了他們隊。
+2落敗（名詞）|It was a hard defeat.|那是慘痛的失敗。
+~beat|打敗，日常用語。
+~defect|瑕疵，拼字相似。
+%打敗=65|失敗=35
+b打敗；失敗
+
+presidential|ˌprezɪˈdenʃl|adj. 形容詞|總統的
+1總統的|The presidential election is in November.|總統大選在十一月。
+2presidential suite 總統套房|They stayed in the presidential suite.|他們住在總統套房。
+~president|總統；總裁。
+~residential|住宅的，拼字相似。
+%總統的=100
+b總統的
+
+perfectly|ˈpɜːrfɪktli|adv. 副詞|完美地、完全
+1完美地|The dress fits perfectly.|這件洋裝非常合身。
+2完全|It is perfectly normal to feel nervous.|會緊張是完全正常的。
+~perfect|完美的，形容詞。
+~completely|完全地。
+%完美地=60|完全=40
+b完美地；完全
+
+proud|praʊd|adj. 形容詞　比較級 prouder – proudest|驕傲的、自豪的
+1proud of 為…感到驕傲|We are proud of our staff.|我們以員工為榮。
+2be proud to 很榮幸…|We are proud to announce our new store.|我們很榮幸宣布新店開幕。
+~pride|名詞「驕傲」。
+~loud|大聲的，拼字相似。
+%自豪的=100
+b驕傲的；自豪的
+
+emergency|ɪˈmɜːrdʒənsi|n. 名詞　複數 emergencies|緊急情況
+1緊急情況|In an emergency, call this number.|緊急情況請撥這個號碼。
+2emergency exit 緊急出口|The emergency exit is on your left.|緊急出口在您的左邊。
+3emergency room 急診室|He was taken to the emergency room.|他被送到急診室。
+~urgent|緊急的，形容詞。
+~emerge|出現，拼字相似。
+%緊急情況=100
+b緊急情況
+
+educational|ˌedʒuˈkeɪʃənl|adj. 形容詞|教育的
+1有教育意義的|The museum tour was very educational.|這趟博物館導覽很有教育意義。
+2教育的|We sell educational toys.|我們販售益智玩具。
+~education|名詞「教育」。
+~academic|學術的；學業的。
+%教育的=100
+b教育的；有教育意義的
+
+distinguish|dɪˈstɪŋɡwɪʃ|v. 動詞　三態 distinguish – distinguished – distinguished|區分
+1distinguish A from B 區分 A 和 B|It's hard to distinguish the copy from the original.|很難分辨影本和正本。
+2distinguished 傑出的（形容詞）|Tonight we have a distinguished guest.|今晚我們有一位貴賓。
+~distinct|明顯不同的。
+~extinguish|撲滅，拼字相似。
+%區分=70|傑出的=30
+b區分；分辨
+
+nearby|ˌnɪrˈbaɪ|adj. 形容詞／adv. 副詞|附近的、在附近
+1附近的|We ate at a nearby restaurant.|我們在附近的餐廳用餐。
+2在附近（副詞）|Is there a bank nearby?|附近有銀行嗎？
+~near|在…附近，後面要接名詞。
+~close|近的，用 close to。
+%附近的=60|在附近=40
+b附近的；在附近
+
+manufacturer|ˌmænjuˈfæktʃərər|n. 名詞　複數 manufacturers|製造商
+1製造商|Please contact the manufacturer.|請聯絡製造商。
+2car manufacturer 汽車製造商|It is a famous car manufacturer.|它是知名汽車製造商。
+~manufacture|動詞「製造」。
+~supplier|供應商。
+%製造商=100
+b製造商
+
+slide|slaɪd|n. 名詞／v. 動詞　複數 slides　三態 slide – slid – slid|投影片、滑動
+1投影片|Please look at the next slide.|請看下一張投影片。
+2滑動（動詞）|The door slides open.|這扇門是滑開的。
+3溜滑梯|The children love the slide.|孩子們喜歡溜滑梯。
+~slip|滑倒。
+~side|邊，拼字相似。
+%投影片=50|滑動=40|溜滑梯=10
+b投影片；滑動；溜滑梯
+
+valuable|ˈvæljuəbl|adj. 形容詞／n. 名詞　複數 valuables|寶貴的、貴重的、貴重物品
+1寶貴的|Thank you for your valuable advice.|謝謝您寶貴的建議。
+2貴重物品（名詞，用複數）|Please keep your valuables in the safe.|請將貴重物品放在保險箱。
+~value|名詞「價值」。
+~invaluable|極寶貴的，不是「沒價值」。
+%寶貴的=85|貴重物品=15
+b寶貴的；貴重的；貴重物品
+
+personally|ˈpɜːrsənəli|adv. 副詞|親自、就個人而言
+1就個人而言|Personally, I like the blue one.|我個人喜歡藍色那個。
+2親自|The owner personally answers every email.|老闆親自回覆每封信。
+~personal|個人的，形容詞。
+~in person|親自到場。
+%就個人而言=55|親自=45
+b親自；就個人而言
+
+breast|brest|n. 名詞　複數 breasts|胸部、（禽類的）胸肉
+1胸肉|I'd like the grilled chicken breast.|我要烤雞胸肉。
+2breast cancer 乳癌|The money goes to breast cancer research.|這筆錢用於乳癌研究。
+~chest|胸膛（男女通用）。
+~beast|野獸，拼字相似。
+%胸部=80|胸肉=20
+b胸部；乳房；胸肉
+
+cope|koʊp|v. 動詞　三態 cope – coped – coped|應付、處理
+1cope with 應付|She copes well with stress.|她很能應付壓力。
+2應付得來|The staff could not cope during the holidays.|假期期間員工應付不來。
+g 要加 with，不直接接受詞。
+~deal with|處理。
+~copy|影本，拼字相似。
+%應付=100
+b應付；處理
+
+approximately|əˈprɑːksɪmətli|adv. 副詞|大約
+1大約|The flight takes approximately three hours.|飛行時間大約三小時。
+2（數量前）|Approximately 200 people attended.|大約兩百人出席。
+g 比 about 正式，縮寫 approx.。
+~approximate|大約的，形容詞。
+~appropriately|適當地，拼字相似。
+%大約=100
+b大約
+
+accommodation|əˌkɑːməˈdeɪʃn|n. 名詞　複數 accommodations|住宿
+1住宿|The price includes accommodation.|價格包含住宿。
+2hotel accommodations 飯店住宿|We will arrange your hotel accommodations.|我們會安排您的飯店住宿。
+g 美式多用複數；英式不可數。拼字：兩個 c、兩個 m。
+~accommodate|動詞「容納；配合」。
+~recommendation|推薦，字尾相似。
+%住宿=100
+b住宿
+
+highlight|ˈhaɪlaɪt|v. 動詞／n. 名詞　三態 highlight – highlighted – highlighted　複數 highlights|強調、重點
+1強調、標示（動詞）|The report highlights three problems.|這份報告點出三個問題。
+2最精采的部分（名詞）|The highlight of the trip was the boat tour.|這趟旅行最精采的是遊船。
+~emphasize|強調。
+~headline|（報紙）標題。
+%強調=60|精采部分=40
+b強調；標示；最精采的部分
+
+reporter|rɪˈpɔːrtər|n. 名詞　複數 reporters|記者
+1記者|A reporter asked her some questions.|記者問了她幾個問題。
+2news reporter 新聞記者|He is a news reporter.|他是新聞記者。
+~journalist|新聞記者。
+~report|報告；報導。
+%記者=100
+b記者
+
+climate|ˈklaɪmət|n. 名詞　複數 climates|氣候、（社會的）氣氛
+1氣候|The island has a warm climate.|這座島氣候溫暖。
+2climate change 氣候變遷|The talk is about climate change.|這場演講談氣候變遷。
+3economic climate 經濟環境|It is hard to find work in this economic climate.|在這種經濟環境下很難找工作。
+~weather|天氣（短期）。
+~climb|爬，拼字相似。
+%氣候=85|氣氛、環境=15
+b氣候；（社會、經濟的）環境
+
+shirt|ʃɜːrt|n. 名詞　複數 shirts|襯衫
+1襯衫|He is wearing a white shirt.|他穿著白襯衫。
+2T-shirt T 恤|Every runner gets a free T-shirt.|每位跑者都有免費 T 恤。
+~skirt|裙子，拼字相似。
+~short|短的，拼字相似。
+%襯衫=100
+b襯衫
+
+exception|ɪkˈsepʃn|n. 名詞　複數 exceptions|例外
+1例外|We can make an exception this time.|我們這次可以破例。
+2with the exception of 除了|All stores are open with the exception of the bank.|除了銀行，所有店家都營業。
+~except|除了…之外。
+~exceptional|傑出的。
+%例外=100
+b例外
+
+corporation|ˌkɔːrpəˈreɪʃn|n. 名詞　複數 corporations|（大型）公司
+1（大型）公司|She works for a large corporation.|她在大企業工作。
+2multinational corporation 跨國企業|It is a multinational corporation.|它是跨國企業。
+~corporate|公司的，形容詞。
+~cooperation|合作，拼字相似。
+%公司=100
+b（大型）公司；企業
+
+chip|tʃɪp|n. 名詞／v. 動詞　複數 chips　三態 chip – chipped – chipped|晶片、洋芋片、缺口
+1晶片|The company makes computer chips.|這家公司生產電腦晶片。
+2洋芋片（用複數）|I bought a bag of chips.|我買了一包洋芋片。
+3缺口|There is a chip in this cup.|這個杯子有缺角。
+g 英式 chips 是薯條，洋芋片叫 crisps。
+~ship|運送；船，發音相似。
+~cheap|便宜的，發音相似。
+%晶片=50|洋芋片=42|缺口=8
+b晶片；洋芋片；缺口
+
+winner|ˈwɪnər|n. 名詞　複數 winners|得獎者、贏家
+1得獎者|The winner will get a free trip.|得獎者可獲得免費旅遊。
+2prize winner 得獎人|The prize winner will be announced on Friday.|星期五公布得獎人。
+~win|贏。
+~winter|冬天，拼字相似。
+%得獎者=100
+b得獎者；贏家
+
+encounter|ɪnˈkaʊntər|v. 動詞／n. 名詞　三態 encounter – encountered – encountered　複數 encounters|遇到
+1遇到（問題）|Call us if you encounter any problems.|如遇到任何問題，請來電。
+2相遇（名詞）|It was a lucky encounter.|那是幸運的相遇。
+~counter|櫃台，拼字相似。
+~meet|見面。
+%遇到=88|相遇=12
+b遇到；遭遇；相遇
+
+brown|braʊn|adj. 形容詞／n. 名詞|棕色的、棕色
+1棕色的|He is wearing brown shoes.|他穿著棕色鞋子。
+2brown rice 糙米|I'd like brown rice, please.|我要糙米飯。
+~crown|王冠，拼字相似。
+~blown|blow 的過去分詞，拼字相似。
+%棕色的=100
+b棕色的；棕色
+
+breathe|briːð|v. 動詞　三態 breathe – breathed – breathed|呼吸
+1呼吸|It is hard to breathe in this heat.|這麼熱很難呼吸。
+2breathe in / out 吸氣／吐氣|Breathe in slowly.|慢慢吸氣。
+~breath|名詞「呼吸」，唸 /breθ/。
+~breeze|微風，拼字相似。
+%呼吸=100
+b呼吸
