@@ -11643,3 +11643,674 @@ g worth 後面要接名詞或 V-ing（worth visiting）；worthwhile 可以單�
 ~worthless|沒有價值的，意思相反。
 %值得的=100
 b值得的
+
+adapter|əˈdæptər|n. 名詞　複數 adapters|轉接頭、變壓器
+1轉接頭、變壓器|You need an adapter to use this plug abroad.|在國外用這個插頭需要轉接頭。
+2power adapter 電源變壓器|I forgot my laptop's power adapter.|我忘了帶筆電的變壓器。
+g 也拼成 adaptor。
+~adapt|適應；改編。
+~adopt|採用；領養，拼字相似。
+%轉接頭=100
+b轉接頭；變壓器
+
+advisable|ədˈvaɪzəbl|adj. 形容詞|明智的、建議的
+1明智的、建議的|It is advisable to book early.|建議早點預訂。
+2it is advisable to 建議…|It is advisable to bring an umbrella.|建議帶把傘。
+~advise|動詞「建議」。
+~advice|名詞「建議」，不可數。
+~visible|看得見的，字尾相似。
+%明智的=100
+b明智的；建議的
+
+archive|ˈɑːrkaɪv|n. 名詞／v. 動詞　複數 archives　三態 archive – archived – archived|檔案庫、歸檔
+p ch 唸 /k/。
+1檔案庫、舊資料|You can find old articles in our archives.|你可以在我們的檔案庫找到舊文章。
+2歸檔（動詞）|Old emails are archived after one year.|舊郵件一年後會歸檔。
+~achieve|達成，拼字相似。
+~file|檔案；歸檔。
+%檔案庫=80|歸檔=20
+b檔案庫；歸檔
+
+artistic|ɑːrˈtɪstɪk|adj. 形容詞|藝術的、有藝術天分的
+1藝術的|He is the artistic director of the theater.|他是劇院的藝術總監。
+2有藝術天分的|My sister is very artistic.|我姊姊很有藝術天分。
+~artist|藝術家。
+~art|藝術。
+~autistic|自閉症的，拼字相似，要小心。
+%藝術的=75|有藝術天分的=25
+b藝術的；有藝術天分的
+
+assurance|əˈʃʊrəns|n. 名詞　複數 assurances|保證
+1保證|He gave us his assurance that the work would be done.|他向我們保證工作會完成。
+2quality assurance 品質保證|She works in quality assurance.|她在品保部門工作。
+~assure|動詞「向…保證」。
+~insurance|保險，拼字相似。
+%保證=95|自信=5
+b保證
+
+athletic|æθˈletɪk|adj. 形容詞|運動的
+1運動的|The store sells athletic shoes.|這家店賣運動鞋。
+2擅長運動的|He is tall and athletic.|他又高又會運動。
+~athlete|運動員。
+~athletics|體育運動（美式）；田徑（英式）。
+%運動的=80|擅長運動的=20
+b運動的；擅長運動的
+
+attire|əˈtaɪər|n. 名詞（不可數）|服裝
+1服裝|Formal attire is required.|須穿著正式服裝。
+2business attire 商務服裝|Please wear business attire to the meeting.|開會請穿著商務服裝。
+~entire|整個的，拼字相似。
+~tire|輪胎；使疲倦，字尾相同。
+~clothing|衣物，日常用語。
+%服裝=100
+b服裝
+
+auditor|ˈɔːdɪtər|n. 名詞　複數 auditors|稽核員、查帳員
+1稽核員、查帳員|The auditors will check our accounts next week.|查帳員下週會來查我們的帳。
+2outside auditor 外部稽核|We hired an outside auditor.|我們請了外部稽核。
+~audit|查帳、稽核。
+~editor|編輯，拼字相似。
+~accountant|會計師。
+%稽核員=100
+b稽核員；查帳員
+
+bankruptcy|ˈbæŋkrʌptsi|n. 名詞　複數 bankruptcies|破產
+1破產|The company is close to bankruptcy.|這家公司瀕臨破產。
+2file for bankruptcy 聲請破產|The airline filed for bankruptcy.|這家航空公司聲請破產。
+~bankrupt|形容詞「破產的」。
+~corruption|貪汙，字根相同。
+%破產=100
+b破產
+
+butter|ˈbʌtər|n. 名詞（不可數）|奶油
+1奶油|Would you like butter with your bread?|你的麵包要配奶油嗎？
+2bread and butter 主要收入來源|Repairs are the shop's bread and butter.|維修是這家店的主要收入來源。
+~better|更好的，拼字相似。
+~cream|鮮奶油。
+%奶油=100
+b奶油
+
+centimeter|ˈsentɪmiːtər|n. 名詞　複數 centimeters|公分
+1公分|The box is 30 centimeters wide.|這個箱子寬三十公分。
+2square centimeter 平方公分|The hole is one square centimeter in size.|這個洞的大小是一平方公分。
+~meter|公尺。
+~inch|英寸，約 2.54 公分。
+%公分=100
+b公分
+
+circulate|ˈsɜːrkjəleɪt|v. 動詞　三態 circulate – circulated – circulated|傳閱、流通
+1傳閱|Please circulate this memo to all staff.|請把這份備忘錄傳給所有員工看。
+2流通、循環|The fan helps the air circulate.|電扇幫助空氣流通。
+~circulation|名詞「發行量；流通」。
+~circle|圓圈。
+~calculate|計算，拼字相似。
+%傳閱=50|流通=50
+b傳閱；流通
+
+comb|koʊm|n. 名詞／v. 動詞　複數 combs　三態 comb – combed – combed|梳子、梳
+p b 不發音。
+1梳子|I left my comb at the hotel.|我把梳子忘在飯店了。
+2梳（頭髮）（動詞）|He combed his hair before the interview.|他面試前梳了頭髮。
+~brush|刷子；（有毛的）梳子。
+~bomb|炸彈，字尾 b 也不發音。
+%梳子=60|梳=40
+b梳子；梳
+
+comfortably|ˈkʌmftəbli|adv. 副詞|舒適地、輕鬆地
+1舒適地|The room comfortably seats 20 people.|這個房間可以舒適地坐二十人。
+2dress comfortably 穿著舒適|Please dress comfortably for the tour.|參觀行程請穿著舒適。
+~comfortable|形容詞「舒適的」。
+~comfort|名詞「舒適」；動詞「安慰」。
+%舒適地=100
+b舒適地
+
+compliance|kəmˈplaɪəns|n. 名詞（不可數）|遵守、合規
+1遵守、合規|Compliance with the safety rules is required.|必須遵守安全規定。
+2in compliance with 符合…|The factory is in compliance with the law.|這家工廠符合法律規定。
+~comply|動詞「遵守」，用 comply with。
+~appliance|家電，拼字相似。
+%遵守=100
+b遵守；合規
+
+contraction|kənˈtrækʃn|n. 名詞　複數 contractions|縮短、（文法）縮寫
+1縮小、收縮|The report shows a contraction in sales.|報告顯示業績萎縮。
+2（文法）縮寫|"Don't" is a contraction of "do not."|don't 是 do not 的縮寫。
+~contract|合約；收縮。
+~expansion|擴張，是反義字。
+~contradiction|矛盾，拼字相似。
+%收縮=60|（文法）縮寫=40
+b收縮；（文法）縮寫
+
+cookbook|ˈkʊkbʊk|n. 名詞　複數 cookbooks|食譜書
+1食譜書|She wrote a cookbook about Asian food.|她寫了一本亞洲料理食譜。
+2follow a cookbook 照著食譜書做|I followed the cookbook step by step.|我照著食譜書一步一步做。
+~recipe|（一道菜的）食譜。
+~cook|煮；廚師。
+%食譜書=100
+b食譜書
+
+cushion|ˈkʊʃn|n. 名詞／v. 動詞　複數 cushions　三態 cushion – cushioned – cushioned|坐墊、緩衝
+1坐墊、靠墊|The chair has a soft cushion.|這張椅子有軟坐墊。
+2緩衝（動詞）|The foam cushions the glass during shipping.|泡棉在運送時緩衝玻璃受到的撞擊。
+~pillow|枕頭。
+~caution|小心，拼字相似。
+%坐墊=80|緩衝=20
+b坐墊；靠墊；緩衝
+
+dose|doʊs|n. 名詞　複數 doses|（藥的）劑量
+1（一次的）劑量|Take one dose every six hours.|每六小時服用一劑。
+2recommended dose 建議劑量|Do not take more than the recommended dose.|請勿超過建議劑量。
+~does|do 的第三人稱單數，拼字相似。
+~dosage|用藥量。
+%劑量=100
+b（藥的）劑量
+
+drum|drʌm|n. 名詞　複數 drums|鼓、大桶
+1鼓|He plays the drums in a band.|他在樂團裡打鼓。
+2（裝液體的）大桶|The oil is stored in metal drums.|油儲存在金屬桶裡。
+~dream|夢，拼字相似。
+~drummer|鼓手。
+%鼓=80|大桶=20
+b鼓；大桶
+
+embed|ɪmˈbed|v. 動詞　三態 embed – embedded – embedded|嵌入
+1嵌入|You can embed a video in the page.|你可以在網頁中嵌入影片。
+2be embedded in 嵌在…裡|A chip is embedded in the card.|卡片裡嵌有晶片。
+~bed|床。
+~insert|插入。
+%嵌入=100
+b嵌入
+
+evacuate|ɪˈvækjueɪt|v. 動詞　三態 evacuate – evacuated – evacuated|疏散、撤離
+1疏散、撤離|Everyone was evacuated from the building.|大樓裡的人都疏散了。
+2evacuate the area 撤離該區|People were told to evacuate the area.|民眾被要求撤離該地區。
+~evacuation|名詞「疏散」。
+~evaluate|評估，拼字相似。
+~vacate|搬離，字根相同。
+%疏散=100
+b疏散；撤離
+
+expedite|ˈekspədaɪt|v. 動詞　三態 expedite – expedited – expedited|加速處理
+1加速處理|Can you expedite my order?|可以加快處理我的訂單嗎？
+2expedited shipping 快速出貨|We expedited the order at no extra cost.|我們免費加快了訂單處理。
+~expedition|遠征、探險，拼字相似。
+~speed up|加快，日常用語。
+e 拉丁文 ex-（出）+ pes（腳），把腳從束縛中解開，走得更快。
+%加速處理=100
+b加速處理
+
+extinguisher|ɪkˈstɪŋɡwɪʃər|n. 名詞　複數 extinguishers|滅火器
+1fire extinguisher 滅火器|The fire extinguisher is by the door.|滅火器在門旁邊。
+2use an extinguisher 使用滅火器|Do you know how to use an extinguisher?|你知道怎麼用滅火器嗎？
+~extinguish|動詞「熄滅」。
+~distinguish|區分，拼字相似。
+%滅火器=100
+b滅火器
+
+familiarity|fəˌmɪliˈærəti|n. 名詞（不可數）|熟悉
+1熟悉|The job requires familiarity with computers.|這份工作需要熟悉電腦。
+2familiarity with 對…的熟悉|His familiarity with the area was helpful.|他對那個地區的熟悉很有幫助。
+~familiar|形容詞「熟悉的」。
+~similarity|相似，拼字相似。
+%熟悉=100
+b熟悉
+
+flaw|flɔː|n. 名詞　複數 flaws|缺陷
+1缺陷、瑕疵|There is a flaw in the design.|這個設計有缺陷。
+2major flaw 重大缺陷|The report found a major flaw in the plan.|報告發現計畫有重大缺陷。
+~flow|流動，拼字相似。
+~defect|（產品的）瑕疵。
+~flawless|完美無瑕的。
+%缺陷=100
+b缺陷；瑕疵
+
+fluctuate|ˈflʌktʃueɪt|v. 動詞　三態 fluctuate – fluctuated – fluctuated|波動
+1波動|Oil prices fluctuate every day.|油價每天都在波動。
+2fluctuate between A and B 在 A、B 之間波動|The price fluctuates between $5 and $8.|價格在五到八美元之間波動。
+~fluctuation|名詞「波動」。
+~vary|變化、有差異。
+%波動=100
+b波動
+
+fluent|ˈfluːənt|adj. 形容詞|（語言）流利的
+1流利的|She is fluent in three languages.|她能說三種流利的語言。
+2fluent in 說…很流利|Applicants must be fluent in English.|應徵者英文必須流利。
+g 介系詞用 in：fluent in English。
+~fluently|副詞「流利地」。
+~affluent|富裕的，拼字相似。
+%流利的=100
+b流利的
+
+honestly|ˈɑːnɪstli|adv. 副詞|誠實地、老實說
+p h 不發音。
+1老實說|Honestly, I don't like the new design.|老實說，我不喜歡新設計。
+2誠實地|Please answer the questions honestly.|請誠實回答問題。
+~honest|形容詞「誠實的」。
+~honesty|名詞「誠實」。
+%老實說=60|誠實地=40
+b老實說；誠實地
+
+housekeeping|ˈhaʊskiːpɪŋ|n. 名詞（不可數）|客房清潔（部）、家務
+1客房清潔（部）|Please call housekeeping for more towels.|需要更多毛巾請打給房務部。
+2housekeeping staff 房務人員|The housekeeping staff clean the rooms daily.|房務人員每天打掃房間。
+~housekeeper|房務員、管家，指人。
+~housework|家事。
+%客房清潔=75|家務=25
+b客房清潔（部）；家務
+
+hurricane|ˈhɜːrəkeɪn|n. 名詞　複數 hurricanes|颶風
+1颶風|The hurricane damaged many homes.|颶風損壞了很多房屋。
+2hurricane season 颶風季|Hurricane season starts in June.|颶風季從六月開始。
+~typhoon|颱風；同樣的天氣現象，西太平洋叫 typhoon，大西洋叫 hurricane。
+~hurry|趕快，拼字相似。
+%颶風=100
+b颶風
+
+hygiene|ˈhaɪdʒiːn|n. 名詞（不可數）|衛生
+1衛生|Good hygiene is important in a kitchen.|廚房的衛生很重要。
+2personal hygiene 個人衛生|Staff must follow personal hygiene rules.|員工必須遵守個人衛生規定。
+~hygienic|形容詞「衛生的」。
+~hygienist|dental hygienist 是「牙科衛生師」。
+%衛生=100
+b衛生
+
+integral|ˈɪntɪɡrəl|adj. 形容詞|不可或缺的
+1不可或缺的|Training is an integral part of the job.|訓練是這份工作不可或缺的一部分。
+2integral to 對…不可或缺|Her work is integral to our success.|她的工作對我們的成功不可或缺。
+~integrate|動詞「整合」。
+~integrity|正直，拼字相似。
+%不可或缺的=100
+b不可或缺的
+
+interactive|ˌɪntərˈæktɪv|adj. 形容詞|互動的
+1互動的|The museum has interactive displays.|這間博物館有互動展示。
+2interactive map 互動式地圖|Use the interactive map on our website.|請使用我們網站上的互動地圖。
+~interact|動詞「互動」。
+~active|活躍的。
+%互動的=100
+b互動的
+
+interfere|ˌɪntərˈfɪr|v. 動詞　三態 interfere – interfered – interfered|干擾、妨礙
+1interfere with 妨礙…|The noise interferes with my work.|噪音妨礙我工作。
+2interfere in 干涉…|He never interferes in our decisions.|他從不干涉我們的決定。
+~interference|名詞「干擾」。
+~interrupt|打斷。
+%妨礙=80|干涉=20
+b妨礙；干涉
+
+kilogram|ˈkɪləɡræm|n. 名詞　複數 kilograms|公斤
+1公斤|Each bag must be under 20 kilograms.|每件行李必須在二十公斤以下。
+2per kilogram 每公斤|The apples cost $3 per kilogram.|蘋果每公斤三美元。
+~kilo|公斤，簡稱。
+~kilometer|公里。
+~pound|磅，約 0.45 公斤。
+%公斤=100
+b公斤
+
+layoff|ˈleɪɔːf|n. 名詞　複數 layoffs|裁員
+1裁員|The company announced layoffs yesterday.|公司昨天宣布裁員。
+2massive layoff 大規模裁員|A massive layoff is expected this year.|預計今年會大規模裁員。
+g 名詞是 layoff，動詞分開寫 lay off。
+~layout|配置；版面設計，拼字相似。
+~fire|（因犯錯）開除；lay off 是因公司因素裁員。
+%裁員=100
+b裁員
+
+lightweight|ˈlaɪtweɪt|adj. 形容詞|輕量的
+1輕量的|This is a lightweight laptop.|這是輕量筆電。
+2lightweight jacket 薄外套|Bring a lightweight jacket.|請帶一件薄外套。
+~heavyweight|重量級的，是反義字。
+~light|輕的。
+%輕量的=100
+b輕量的
+
+merit|ˈmerɪt|n. 名詞　複數 merits|優點、價值
+1優點、價值|Each plan has its own merits.|每個計畫都有各自的優點。
+2merit raise 績效加薪|She received a merit raise.|她因績效獲得加薪。
+~benefit|好處；福利。
+~marital|婚姻的，拼字有點像。
+%優點、價值=80|績效=20
+b優點；價值
+
+necklace|ˈnekləs|n. 名詞　複數 necklaces|項鍊
+1項鍊|She is trying on a necklace.|她正在試戴項鍊。
+2gold necklace 金項鍊|He bought her a gold necklace.|他買了一條金項鍊給她。
+~neck|脖子。
+~bracelet|手鍊。
+%項鍊=100
+b項鍊
+
+needy|ˈniːdi|adj. 形容詞　比較級 needier – neediest|貧困的
+1貧困的|The group gives food to needy families.|這個團體提供食物給貧困家庭。
+2the needy 貧困的人|The money will help the needy.|這筆錢會用來幫助貧困的人。
+~need|需要。
+~needle|針，拼字相似。
+%貧困的=100
+b貧困的
+
+overpay|ˌoʊvərˈpeɪ|v. 動詞　三態 overpay – overpaid – overpaid|多付
+1多付|I overpaid my phone bill by $20.|我的電話費多付了二十美元。
+2overpay for 買…付太多錢|You may overpay for a car if you don't check prices.|不查價的話，買車可能會買貴。
+~overcharge|多收錢，主詞是賣家。
+~underpay|付太少，是反義字。
+%多付=100
+b多付（錢）
+
+pamphlet|ˈpæmflət|n. 名詞　複數 pamphlets|小冊子
+1小冊子|Take a pamphlet about the museum.|請拿一本博物館的小冊子。
+2free pamphlet 免費小冊子|Free pamphlets are at the front desk.|櫃台有免費小冊子。
+~brochure|（宣傳用的）小冊子。
+~booklet|小冊子。
+%小冊子=100
+b小冊子
+
+partial|ˈpɑːrʃl|adj. 形容詞|部分的
+1部分的|We can offer a partial refund.|我們可以退部分款項。
+2partial payment 部分付款|He made a partial payment.|他付了部分款項。
+3be partial to 偏愛…|I am partial to chocolate.|我特別喜歡巧克力。
+~impartial|公正的，不是「非部分的」。
+~partially|副詞「部分地」。
+%部分的=90|偏愛的=10
+b部分的
+
+penalize|ˈpiːnəlaɪz|v. 動詞　三態 penalize – penalized – penalized|處罰
+1處罰|You will be penalized for late payment.|逾期付款會受罰。
+2penalize 人 for 因…處罰|The company was penalized for breaking the rules.|這家公司因違規受罰。
+~penalty|名詞「罰款、處罰」。
+~punish|懲罰，日常用語。
+%處罰=100
+b處罰
+
+pollute|pəˈluːt|v. 動詞　三態 pollute – polluted – polluted|汙染
+1汙染|The factory polluted the river.|這家工廠汙染了河川。
+2polluted air 受汙染的空氣|Cars pollute the air in big cities.|汽車汙染了大城市的空氣。
+~pollution|名詞「汙染」。
+~dilute|稀釋，字尾相似。
+%汙染=100
+b汙染
+
+prescribe|prɪˈskraɪb|v. 動詞　三態 prescribe – prescribed – prescribed|開（藥）
+1開（藥）|The doctor prescribed some medicine for me.|醫生開了一些藥給我。
+2規定|The law prescribes the size of the sign.|法律規定了招牌的尺寸。
+~prescription|名詞「處方箋」。
+~describe|描述，字根相同。
+~subscribe|訂閱，字根相同。
+%開（藥）=90|規定=10
+b開（藥）；規定
+
+probable|ˈprɑːbəbl|adj. 形容詞|很可能的
+1很可能的|Rain is probable this afternoon.|今天下午很可能會下雨。
+2it is probable that 很可能…|It is probable that prices will rise.|物價很可能會上漲。
+~probably|副詞「很可能」。
+~possible|可能的，機率比 probable 低。
+%很可能的=100
+b很可能的
+
+rainfall|ˈreɪnfɔːl|n. 名詞（通常不可數）|降雨量
+1降雨量|Rainfall was low this year.|今年降雨量很少。
+2heavy rainfall 大雨|Heavy rainfall is expected tomorrow.|預計明天會下大雨。
+~rainstorm|暴風雨。
+~waterfall|瀑布，字尾相同。
+%降雨量=100
+b降雨量
+
+relocation|ˌriːloʊˈkeɪʃn|n. 名詞　複數 relocations|搬遷、調任外地
+1搬遷|The office relocation will take a week.|辦公室搬遷要花一週。
+2relocation costs 搬遷費用|The company will pay your relocation costs.|公司會支付你的搬遷費用。
+~relocate|動詞「搬遷」。
+~location|地點。
+%搬遷=100
+b搬遷
+
+residence|ˈrezɪdəns|n. 名詞　複數 residences|住所、住處
+1住所|The mayor's residence is near the park.|市長官邸在公園附近。
+2居住|She has applied for permanent residence.|她申請了永久居留。
+~resident|居民，指人。
+~residential|住宅的。
+%住所=75|居住=25
+b住所；居住
+
+retrieve|rɪˈtriːv|v. 動詞　三態 retrieve – retrieved – retrieved|取回、找回
+1取回|You can retrieve your bags at the front desk.|你可以在櫃台取回行李。
+2擷取（資料）|The system retrieves the data in seconds.|系統幾秒內就能擷取資料。
+~receive|收到，拼字相似。
+~relieve|減輕，拼字相似。
+%取回=65|擷取=35
+b取回；找回；擷取
+
+rider|ˈraɪdər|n. 名詞　複數 riders|騎乘者、乘客
+1（大眾運輸的）乘客|Bus riders can use this card.|公車乘客可以用這張卡。
+2騎車、騎馬的人|All riders must wear helmets.|所有騎乘者都必須戴安全帽。
+~ride|騎；搭乘。
+~rude|無禮的，拼字相似。
+%乘客=50|騎乘者=50
+b乘客；騎乘者
+
+rubber|ˈrʌbər|n. 名詞（不可數）|橡膠
+1橡膠|The boots are made of rubber.|這雙靴子是橡膠做的。
+2rubber band 橡皮筋|Put a rubber band around the papers.|用橡皮筋把文件綁起來。
+g 英式 rubber 也指「橡皮擦」，美式用 eraser。
+~robber|搶匪，只差一個字母。
+%橡膠=100
+b橡膠
+
+rug|rʌɡ|n. 名詞　複數 rugs|小地毯
+1小地毯|There is a rug on the floor.|地板上有一塊小地毯。
+2wool rug 羊毛地毯|She bought a wool rug.|她買了一塊羊毛地毯。
+~carpet|（鋪滿整個房間的）地毯。
+~mug|馬克杯，只差第一個字母。
+%小地毯=100
+b小地毯
+
+sharply|ˈʃɑːrpli|adv. 副詞|急遽地
+1急遽地|Prices rose sharply last month.|上個月物價急遽上漲。
+2drop sharply 大幅下降|Sales dropped sharply.|業績大幅下滑。
+~sharp|銳利的；（時間）整點。
+~steadily|穩定地。
+%急遽地=90|嚴厲地=10
+b急遽地
+
+similarity|ˌsɪməˈlærəti|n. 名詞　複數 similarities|相似（處）
+1相似處|There are many similarities between the two products.|這兩項產品有很多相似處。
+2similarity to 和…的相似|I noticed its similarity to our design.|我注意到它和我們的設計很像。
+~similar|形容詞「相似的」。
+~familiarity|熟悉，拼字相似。
+~difference|差異，是反義字。
+%相似處=100
+b相似（處）
+
+someday|ˈsʌmdeɪ|adv. 副詞|（將來）有一天
+1有一天、總有一天|I want to open a café someday.|我想有一天開一家咖啡館。
+2someday soon 不久的將來|I hope to visit Japan someday soon.|我希望不久後能去日本。
+g someday 只指未來；one day 可以指過去或未來。
+~sometime|某個時候。
+~sometimes|有時候。
+%（將來）有一天=100
+b（將來）有一天
+
+spectator|ˈspekteɪtər|n. 名詞　複數 spectators|（比賽、活動的）觀眾
+1觀眾|Thousands of spectators watched the game.|數千名觀眾觀看了比賽。
+2spectator sport 觀賞性運動|Baseball is a popular spectator sport.|棒球是很受歡迎的觀賞性運動。
+~audience|（表演、演講的）觀眾、聽眾。
+~speculator|投機客，拼字相似。
+e 拉丁文 spectare（看）。
+%觀眾=100
+b（比賽、活動的）觀眾
+
+stereo|ˈsterioʊ|n. 名詞　複數 stereos|音響
+1音響|The car has a good stereo.|這台車的音響很好。
+2stereo system 音響系統|We bought a new stereo system.|我們買了新的音響系統。
+~studio|工作室；套房，拼字相似。
+~speaker|喇叭。
+%音響=100
+b音響
+
+storeroom|ˈstɔːruːm|n. 名詞　複數 storerooms|儲藏室
+1儲藏室|The boxes are in the storeroom.|箱子在儲藏室裡。
+2check the storeroom 查看儲藏室|Let me check the storeroom for your size.|我去儲藏室看看有沒有你的尺寸。
+~storage|儲存。
+~warehouse|倉庫，規模較大。
+%儲藏室=100
+b儲藏室
+
+subsidize|ˈsʌbsɪdaɪz|v. 動詞　三態 subsidize – subsidized – subsidized|補助
+1補助|The government subsidizes the bus service.|政府補助公車服務。
+2subsidized lunch 有補助的午餐|The company subsidized our lunches last year.|公司去年補助我們的午餐。
+~subsidy|名詞「補助金」。
+~subsidiary|子公司，拼字相似。
+%補助=100
+b補助
+
+suspicious|səˈspɪʃəs|adj. 形容詞|可疑的、懷疑的
+1可疑的|Do not open suspicious emails.|不要打開可疑的郵件。
+2懷疑的|I was suspicious of the low price.|我對這麼低的價格感到懷疑。
+~suspect|動詞「懷疑」；名詞「嫌疑犯」。
+~suspicion|名詞「懷疑」。
+~auspicious|吉利的，拼字相似。
+%可疑的=65|懷疑的=35
+b可疑的；懷疑的
+
+tasty|ˈteɪsti|adj. 形容詞　比較級 tastier – tastiest|好吃的
+1好吃的|The soup was very tasty.|湯很好喝。
+2tasty snack 好吃的點心|The shop sells tasty snacks.|這家店賣好吃的點心。
+~taste|味道；品嘗。
+~delicious|美味的，語氣較強。
+~nasty|令人討厭的，拼字相似。
+%好吃的=100
+b好吃的
+
+terrific|təˈrɪfɪk|adj. 形容詞|很棒的
+1很棒的|You did a terrific job.|你做得太棒了。
+2sound terrific 聽起來很棒|"Shall we have lunch?" "That sounds terrific."|「要一起吃午餐嗎？」「聽起來很棒。」
+~terrible|糟糕的，拼字相似，意思相反。
+~terrifying|可怕的。
+%很棒的=100
+b很棒的
+
+underground|ˌʌndərˈɡraʊnd|adj. 形容詞／adv. 副詞|地下的、在地下
+1地下的|There is an underground parking lot.|這裡有地下停車場。
+2在地下（副詞）|The pipes run underground.|管線埋在地下。
+3the Underground（倫敦）地鐵|We took the Underground to the museum.|我們搭地鐵去博物館。
+~basement|地下室。
+~background|背景，字尾相同。
+%地下的=65|在地下=25|（倫敦）地鐵=10
+b地下的；在地下
+
+unpaid|ˌʌnˈpeɪd|adj. 形容詞|未付的、無薪的
+1未付的|You have two unpaid bills.|你有兩張帳單未付。
+2無薪的|She took unpaid leave for a month.|她請了一個月的無薪假。
+~paid|有薪的；已付的，是反義字。
+~overdue|逾期的。
+%未付的=50|無薪的=50
+b未付的；無薪的
+
+wheelchair|ˈwiːltʃer|n. 名詞　複數 wheelchairs|輪椅
+1輪椅|He uses a wheelchair.|他坐輪椅。
+2wheelchair access 輪椅通道|The building has wheelchair access.|這棟大樓有輪椅通道。
+~wheel|輪子。
+~armchair|扶手椅，字尾相同。
+%輪椅=100
+b輪椅
+
+whoever|huːˈevər|pron. 代名詞|無論是誰
+1無論是誰、凡是…的人|Whoever finishes first can leave early.|先做完的人可以先離開。
+2無論誰|Whoever calls, tell them I am busy.|不管誰打來，都說我在忙。
+g whoever 在從屬子句裡當主詞；當受詞時正式用法是 whomever。
+~whatever|無論什麼。
+~however|然而；無論如何。
+%無論是誰=100
+b無論是誰
+
+wool|wʊl|n. 名詞（不可數）|羊毛
+1羊毛|This sweater is made of wool.|這件毛衣是羊毛做的。
+2wool coat 羊毛外套|She is wearing a wool coat.|她穿著羊毛外套。
+~wood|木頭，只差一個字母。
+~cotton|棉。
+%羊毛=100
+b羊毛
+
+wrinkle|ˈrɪŋkl|n. 名詞／v. 動詞　複數 wrinkles　三態 wrinkle – wrinkled – wrinkled|皺褶、皺紋
+p w 不發音。
+1皺褶|My shirt is full of wrinkles.|我的襯衫皺巴巴的。
+2皺紋|This cream is for wrinkles around the eyes.|這款乳霜用來對付眼周皺紋。
+3起皺（動詞）|This fabric does not wrinkle easily.|這種布料不容易皺。
+~twinkle|閃爍，字尾相似。
+~iron|熨斗；燙衣服；鐵。
+%皺褶=45|皺紋=35|起皺=20
+b皺褶；皺紋；起皺
+
+accuracy|ˈækjərəsi|n. 名詞（不可數）|準確度
+1準確度|Please check the accuracy of the report.|請確認報告的準確度。
+2with accuracy 準確地|The machine works with great accuracy.|這台機器運作非常精準。
+~accurate|形容詞「準確的」。
+~accurately|副詞「準確地」。
+%準確度=100
+b準確度
+
+anyhow|ˈenihaʊ|adv. 副詞|無論如何
+1無論如何、總之|Anyhow, let's get back to work.|總之，我們回去工作吧。
+2還是、照樣|It was raining, but we went anyhow.|雖然下雨，我們還是去了。
+~anyway|無論如何，意思相同，較常用。
+~somehow|以某種方法；不知怎麼地。
+%無論如何=100
+b無論如何；總之
+
+appetizer|ˈæpɪtaɪzər|n. 名詞　複數 appetizers|開胃菜
+1開胃菜|Would you like to order an appetizer?|您要點開胃菜嗎？
+2appetizer menu 開胃菜菜單|The appetizer menu has five choices.|開胃菜菜單有五種選擇。
+~appetite|胃口。
+~entrée|主菜。
+~dessert|甜點。
+%開胃菜=100
+b開胃菜
+
+arc|ɑːrk|n. 名詞　複數 arcs|弧形
+1弧形、弧線|The chairs were placed in an arc.|椅子排成弧形。
+2an arc of light 一道弧形的光|An arc of light crossed the sky.|一道弧形的光劃過天空。
+~arch|拱門、拱形，拼字相似。
+~ark|方舟，發音相同。
+%弧形=100
+b弧形；弧線
+
+audition|ɔːˈdɪʃn|n. 名詞／v. 動詞　複數 auditions　三態 audition – auditioned – auditioned|試鏡、甄選
+1試鏡、甄選|The theater is holding auditions on Friday.|劇院星期五舉辦甄選。
+2參加試鏡（動詞）|She auditioned for the main role.|她去試鏡女主角。
+~addition|增加，拼字相似。
+~edition|版本，拼字相似。
+e 拉丁文 audire（聽）。
+%試鏡=75|參加試鏡=25
+b試鏡；甄選
+
+backpack|ˈbækpæk|n. 名詞　複數 backpacks|背包
+1背包|He is carrying a backpack.|他背著背包。
+2put … in one's backpack 把…放進背包|I put my laptop in my backpack.|我把筆電放進背包。
+~briefcase|公事包。
+~suitcase|行李箱。
+%背包=95|自助旅行=5
+b背包
+
+ballroom|ˈbɔːlruːm|n. 名詞　複數 ballrooms|宴會廳
+1（飯店的）宴會廳|The dinner will be held in the ballroom.|晚宴將在宴會廳舉行。
+2grand ballroom 大宴會廳|The grand ballroom holds 300 people.|大宴會廳可容納三百人。
+~banquet|宴會。
+~balloon|氣球，拼字相似。
+%宴會廳=100
+b宴會廳
+
+biography|baɪˈɑːɡrəfi|n. 名詞　複數 biographies|傳記、簡介
+1傳記|I am reading a biography of a famous singer.|我正在看一位知名歌手的傳記。
+2（講者的）簡介|Please send us a short biography.|請寄一份簡短的個人簡介給我們。
+~autobiography|自傳。
+~biology|生物學，拼字相似。
+e 希臘文 bios（生命）+ graphein（寫）。
+%傳記=75|簡介=25
+b傳記；（個人）簡介
+
+bound|baʊnd|adj. 形容詞|開往…的、一定會…的
+1bound for 開往…|This train is bound for Tokyo.|這班火車開往東京。
+2be bound to 一定會…|The plan is bound to succeed.|這個計畫一定會成功。
+3受約束的（bind 的過去分詞）|Both sides are bound by the contract.|雙方都受合約約束。
+~boundary|界線。
+~bond|債券；聯繫，拼字相似。
+%開往…的=40|一定會…的=40|受約束的=20
+b開往…的；一定會…的；受約束的
