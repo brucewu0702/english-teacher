@@ -25067,3 +25067,676 @@ jump|dʒʌmp|v. 動詞／n. 名詞　三態 jump – jumped – jumped　複數 
 ~leap|跳躍，較文雅。
 %跳=75|暴增=25
 b跳；暴增
+
+weapon|ˈwepən|n. 名詞　複數 weapons|武器
+1武器|Weapons are not allowed on the plane.|飛機上不准攜帶武器。
+2secret weapon 秘密武器|Good service is our secret weapon.|優質服務是我們的秘密武器。
+~tool|工具。
+~armed|武裝的。
+%武器=100
+b武器
+
+relatively|ˈrelətɪvli|adv. 副詞|相對地、比較
+1相對地|The hotel is relatively cheap.|這家飯店相對便宜。
+2relatively new 還算新的|The computer is relatively new.|這台電腦還算新。
+~relative|親戚；相對的。
+~fairly|相當。
+%相對地=100
+b相對地；比較
+
+host|hoʊst|n. 名詞／v. 動詞　複數 hosts　三態 host – hosted – hosted|主人、主持人、主辦
+1主辦（動詞）|Our city will host the event.|我們的城市將主辦這場活動。
+2主持人|He is the host of a radio show.|他是廣播節目主持人。
+3a host of 許多|The app has a host of new features.|這個應用程式有許多新功能。
+~guest|客人，是相對的字。
+~hostess|女主人；帶位小姐。
+%主辦=50|主持人、主人=45|許多（a host of）=5
+b主人；主持人；主辦
+
+winter|ˈwɪntər|n. 名詞　複數 winters|冬天
+1冬天|It snows here in winter.|這裡冬天會下雪。
+2winter sale 冬季特賣|The winter sale starts on Friday.|冬季特賣星期五開始。
+~winner|贏家，拼字相似。
+~summer|夏天。
+%冬天=100
+b冬天
+
+district|ˈdɪstrɪkt|n. 名詞　複數 districts|區
+1區|Our office is in the business district.|我們的辦公室在商業區。
+2shopping district 購物區|The hotel is near the shopping district.|飯店靠近購物區。
+~distinct|明顯不同的，拼字相似。
+~area|地區，範圍較不固定。
+%區=100
+b區；地區
+
+broad|brɔːd|adj. 形容詞　比較級 broader – broadest|廣泛的、寬的
+1a broad range of 各式各樣的|We offer a broad range of services.|我們提供各式各樣的服務。
+2寬的|He has broad shoulders.|他肩膀很寬。
+~abroad|在國外，拼字相似。
+~board|董事會；板子，拼字相似。
+%廣泛的=70|寬的=30
+b廣泛的；寬的
+
+tire|ˈtaɪər|n. 名詞／v. 動詞　複數 tires　三態 tire – tired – tired|輪胎、使疲倦
+1輪胎|I have a flat tire.|我的車爆胎了。
+2tired 疲倦的|I am very tired today.|我今天很累。
+3tired of 厭倦…|She is tired of her long commute.|她厭倦了長途通勤。
+g tired 形容人感到累；tiring 形容事情累人。
+~tie|領帶；綁，拼字相似。
+~retire|退休，拼字相似。
+%疲倦=65|輪胎=35
+b輪胎；使疲倦
+
+spring|sprɪŋ|n. 名詞／v. 動詞　複數 springs　三態 spring – sprang – sprung|春天、泉水、彈簧
+1春天|The park is beautiful in spring.|這座公園春天很美。
+2hot spring 溫泉|We visited a hot spring.|我們去了溫泉。
+3彈簧|The spring in the chair is broken.|椅子的彈簧壞了。
+~string|繩子，拼字相似。
+~sprint|衝刺，拼字相似。
+%春天=85|泉水=8|彈簧=7
+b春天；泉水；彈簧
+
+spirit|ˈspɪrɪt|n. 名詞　複數 spirits|精神、情緒
+1精神|I like the team spirit here.|我喜歡這裡的團隊精神。
+2in good spirits 心情好|She was in good spirits today.|她今天心情很好。
+~spiritual|心靈的。
+~sprint|衝刺，拼字相似。
+%精神=80|情緒=15|烈酒=5
+b精神；情緒
+
+lunch|lʌntʃ|n. 名詞　複數 lunches|午餐
+1午餐|Let's have lunch at noon.|我們中午吃午餐吧。
+2lunch break 午休|My lunch break is one hour.|我的午休時間是一小時。
+~launch|推出；發射，拼字相似。
+~brunch|早午餐。
+%午餐=100
+b午餐
+
+actual|ˈæktʃuəl|adj. 形容詞|實際的
+1實際的|The actual cost was higher.|實際成本比較高。
+2actual size 實際尺寸|This photo shows the actual size.|這張照片是實際大小。
+~actually|副詞「其實」。
+~annual|每年的，拼字相似。
+%實際的=100
+b實際的
+
+pool|puːl|n. 名詞／v. 動詞　複數 pools　三態 pool – pooled – pooled|游泳池、（共用的）一群、集中
+1游泳池|The hotel has an indoor pool.|這家飯店有室內游泳池。
+2人才庫、一群人|We have a large pool of applicants.|我們有大批應徵者可選。
+3集中（資源）（動詞）|They pooled their money to buy a gift.|他們湊錢買禮物。
+~pull|拉，發音相似。
+~carpool|共乘。
+%游泳池=85|一群=10|集中=5
+b游泳池；（可共用的）一群；集中
+
+battle|ˈbætl|n. 名詞／v. 動詞　複數 battles　三態 battle – battled – battled|戰役、奮鬥
+1戰役|The battle lasted three days.|這場戰役持續了三天。
+2奮鬥、競爭|It was a long battle to save the park.|為了保住公園，大家奮鬥了很久。
+~bottle|瓶子，拼字相似。
+~fight|打架；對抗。
+%戰役=70|奮鬥=30
+b戰役；奮鬥；競爭
+
+tradition|trəˈdɪʃn|n. 名詞　複數 traditions|傳統
+1傳統|The yearly dinner is a company tradition.|年度聚餐是公司的傳統。
+2by tradition 按照傳統|By tradition, the shop closes on New Year's Day.|按照傳統，這家店元旦公休。
+~traditional|傳統的，形容詞。
+~addition|增加，拼字相似。
+%傳統=100
+b傳統
+
+cash|kæʃ|n. 名詞（不可數）／v. 動詞　三態 cash – cashed – cashed|現金、兌現
+1現金|We only take cash.|我們只收現金。
+2pay in cash 付現|Can I pay in cash?|我可以付現嗎？
+3兌現（動詞）|I need to cash this check.|我要兌現這張支票。
+~cashier|收銀員。
+~crash|碰撞；當機，拼字相似。
+%現金=95|兌現=5
+b現金；兌現
+
+hardly|ˈhɑːrdli|adv. 副詞|幾乎不
+1幾乎不|I can hardly hear you.|我幾乎聽不到你說話。
+2hardly ever 很少|She is hardly ever late.|她幾乎從不遲到。
+g 本身是否定，不再加 not。「努力地」是 hard，不是 hardly。
+~hard|努力地；困難的。
+~barely|勉強、幾乎不。
+%幾乎不=100
+b幾乎不
+
+award|əˈwɔːrd|n. 名詞／v. 動詞　複數 awards　三態 award – awarded – awarded|獎、頒發
+1獎|She won an award for her design.|她的設計得獎了。
+2頒發、授予（動詞）|He was awarded first prize.|他獲頒首獎。
+3award ceremony 頒獎典禮|The award ceremony is on Friday.|頒獎典禮在星期五。
+~reward|獎勵（回報努力），拼字相似。
+~aware|知道的，拼字相似。
+%獎=75|頒發=25
+b獎；頒發；授予
+
+coach|koʊtʃ|n. 名詞／v. 動詞　複數 coaches　三態 coach – coached – coached|教練、長途巴士、指導
+1教練|He is a tennis coach.|他是網球教練。
+2長途巴士（英式）、遊覽車|The coach leaves for London at nine.|巴士九點出發前往倫敦。
+3指導（動詞）|She coaches new managers.|她指導新任經理。
+~couch|沙發，拼字相似。
+~trainer|訓練員、教練。
+%教練=75|長途巴士=15|指導=10
+b教練；長途巴士；指導
+
+experiment|ɪkˈsperɪmənt|n. 名詞／v. 動詞　複數 experiments　三態 experiment – experimented – experimented|實驗
+1實驗|They did an experiment in the lab.|他們在實驗室做實驗。
+2experiment with 嘗試（動詞）|The chef likes to experiment with new dishes.|主廚喜歡嘗試新菜色。
+~experience|經驗，拼字相似。
+~test|測試。
+%實驗=80|嘗試=20
+b實驗；嘗試（experiment with）
+
+consideration|kənˌsɪdəˈreɪʃn|n. 名詞　複數 considerations|考慮、體貼
+1考慮|Thank you for your consideration.|感謝您的考慮。
+2take into consideration 把…納入考慮|We will take your idea into consideration.|我們會把你的想法納入考慮。
+~consider|動詞「考慮」。
+~considerable|相當大的。
+%考慮=95|體貼=5
+b考慮；體貼
+
+strange|streɪndʒ|adj. 形容詞　比較級 stranger – strangest|奇怪的
+1奇怪的|I heard a strange noise.|我聽到奇怪的聲音。
+2strange to 對…陌生的|The city was strange to me.|這座城市對我來說很陌生。
+~stranger|陌生人。
+~strong|強壯的，拼字相似。
+%奇怪的=95|陌生的=5
+b奇怪的；陌生的
+
+code|koʊd|n. 名詞　複數 codes|代碼、規範、程式碼
+1代碼|Enter the discount code.|請輸入折扣碼。
+2dress code 服裝規定|The dress code is business casual.|服裝規定是商務休閒。
+3程式碼|He writes code for a living.|他以寫程式為生。
+~cold|冷的，拼字相似。
+~zip code|郵遞區號。
+%代碼=55|規範=25|程式碼=20
+b代碼；規範；程式碼
+
+possibly|ˈpɑːsəbli|adv. 副詞|可能
+1可能|It will take three days, possibly more.|要花三天，可能更久。
+2Could you possibly…? 能不能麻煩你…|Could you possibly help me?|能不能麻煩你幫我？
+3can't possibly 不可能|I can't possibly finish it today.|我今天不可能完成。
+~possible|可能的，形容詞。
+~probably|很可能，把握較高。
+%可能=100
+b可能
+
+threat|θret|n. 名詞　複數 threats|威脅
+1威脅|The storm is a threat to the town.|這場暴風雨對小鎮構成威脅。
+2under threat 受到威脅|Small shops are under threat.|小店正受到威脅。
+~threaten|動詞「威脅」。
+~treat|對待；請客，拼字相似。
+%威脅=100
+b威脅
+
+accident|ˈæksɪdənt|n. 名詞　複數 accidents|意外、事故
+1事故|There was a car accident this morning.|今天早上發生車禍。
+2by accident 意外地、不小心|I deleted the file by accident.|我不小心刪了檔案。
+~incident|事件。
+~accidentally|副詞「意外地」。
+%事故=85|不小心（by accident）=15
+b意外；事故
+
+impossible|ɪmˈpɑːsəbl|adj. 形容詞|不可能的
+1不可能的|It is impossible to finish by noon.|中午前不可能完成。
+2nearly impossible 幾乎不可能|Parking here is nearly impossible.|在這裡幾乎找不到停車位。
+~possible|可能的，是反義字。
+~impossibly|副詞「難以置信地」。
+%不可能的=100
+b不可能的
+
+enable|ɪˈneɪbl|v. 動詞　三態 enable – enabled – enabled|使能夠
+1enable 人 to 使某人能夠…|The app enables users to pay by phone.|這個應用程式讓使用者能用手機付款。
+2啟用（功能）|Please enable location services.|請啟用定位服務。
+~able|能夠的。
+~unable|無法的，拼字相似。
+%使能夠=90|啟用=10
+b使能夠；啟用（功能）
+
+afraid|əˈfreɪd|adj. 形容詞|害怕的、恐怕
+1I'm afraid 恐怕、很抱歉（委婉）|I'm afraid we are full tonight.|很抱歉，我們今晚客滿。
+2be afraid of 害怕|He is afraid of dogs.|他怕狗。
+g 不放在名詞前面，不說 an afraid boy。
+~scared|害怕的，較口語。
+~fear|害怕、恐懼。
+%害怕的=60|恐怕=40
+b害怕的；恐怕
+
+active|ˈæktɪv|adj. 形容詞|活躍的、有效的
+1活躍的|She is active in the local community.|她積極參與社區活動。
+2（帳戶）使用中的|Your account is still active.|您的帳戶仍可使用。
+~activity|名詞「活動」。
+~actively|副詞「積極地」。
+%活躍的=85|使用中的=15
+b活躍的；積極的；使用中的
+
+conclude|kənˈkluːd|v. 動詞　三態 conclude – concluded – concluded|下結論、結束
+1下結論|We concluded that the plan was too risky.|我們的結論是計畫風險太高。
+2結束|The meeting concluded at five.|會議五點結束。
+~conclusion|名詞「結論」。
+~include|包含，拼字相似。
+%下結論=60|結束=40
+b下結論；結束
+
+religious|rɪˈlɪdʒəs|adj. 形容詞|宗教的、虔誠的
+1宗教的|It is a religious holiday.|這是宗教節日。
+2虔誠的|Her family is very religious.|她的家人很虔誠。
+~religion|名詞「宗教」。
+~region|地區，拼字相似。
+%宗教的=80|虔誠的=20
+b宗教的；虔誠的
+
+cancer|ˈkænsər|n. 名詞　複數 cancers|癌症
+1癌症|He is being treated for cancer.|他正在接受癌症治療。
+2cancer research 癌症研究|The money will go to cancer research.|這筆錢會用於癌症研究。
+~cancel|取消，拼字相似。
+~disease|疾病。
+%癌症=100
+b癌症
+
+convince|kənˈvɪns|v. 動詞　三態 convince – convinced – convinced|說服、使相信
+1convince 人 to 說服某人去做|She convinced me to take the job.|她說服我接下這份工作。
+2be convinced that 確信|I am convinced that he is right.|我確信他是對的。
+~persuade|說服。
+~convincing|有說服力的。
+%說服=60|使相信=40
+b說服；使相信
+
+vary|ˈveri|v. 動詞　三態 vary – varied – varied|變化、有差異
+1有差異|Prices vary from store to store.|每家店的價格不一。
+2vary by / with 依…而不同|Delivery times vary by location.|送達時間依地點而異。
+~various|各種的。
+~very|非常，發音相似。
+%有差異=100
+b變化；有差異；不同
+
+environmental|ɪnˌvaɪrənˈmentl|adj. 形容詞|環境的、環保的
+1環境的|We study environmental problems.|我們研究環境問題。
+2environmental impact 環境影響|The report looks at the environmental impact of the road.|這份報告探討這條路對環境的影響。
+~environment|名詞「環境」。
+~environmentally friendly|對環境友善的。
+%環境的=100
+b環境的；環保的
+
+sun|sʌn|n. 名詞|太陽、陽光
+1太陽|The sun rises at six.|太陽六點升起。
+2in the sun 在陽光下|They are sitting in the sun.|他們坐著曬太陽。
+~son|兒子，發音相同。
+~sunny|晴朗的。
+%太陽=70|陽光=30
+b太陽；陽光
+
+healthy|ˈhelθi|adj. 形容詞　比較級 healthier – healthiest|健康的
+1健康的|She eats healthy food.|她吃健康的食物。
+2（經營）健全的|The company has healthy profits.|這家公司獲利良好。
+~health|名詞「健康」。
+~wealthy|富有的，拼字相似。
+%健康的=95|健全的=5
+b健康的
+
+blow|bloʊ|v. 動詞／n. 名詞　三態 blow – blew – blown　複數 blows|吹、打擊
+1吹|The wind is blowing hard.|風吹得很大。
+2blow out 吹熄|She blew out the candles.|她吹熄了蠟燭。
+3打擊（名詞）|The news was a big blow to the company.|這消息對公司是很大的打擊。
+~below|在…下方，拼字相似。
+~blue|藍色的；blew 和 blue 發音相同。
+%吹=80|打擊=20
+b吹；打擊
+
+volume|ˈvɑːljuːm|n. 名詞　複數 volumes|音量、數量、（書的）冊
+1音量|Please turn down the volume.|請把音量調小。
+2數量|We had a high volume of orders.|我們訂單量很大。
+3冊|This is volume two of the series.|這是該系列第二冊。
+~value|價值，拼字相似。
+~amount|數量。
+%數量=55|音量=30|冊=15
+b音量；數量；（書的）冊
+
+location|loʊˈkeɪʃn|n. 名詞　複數 locations|地點、分店
+1地點|The hotel is in a great location.|飯店的地點很好。
+2分店、據點|We have ten locations in the city.|我們在本市有十家分店。
+~locate|動詞「找到位置；使位於」。
+~vacation|假期，拼字相似。
+%地點=80|分店=20
+b地點；位置；分店
+
+invest|ɪnˈvest|v. 動詞　三態 invest – invested – invested|投資
+1invest in 投資|He invested in a small company.|他投資了一家小公司。
+2投入（時間、心力）|She invested a lot of time in the project.|她在這個專案投入很多時間。
+~investment|名詞「投資」。
+~investor|投資人。
+%投資=100
+b投資；投入
+
+proceed|proʊˈsiːd|v. 動詞　三態 proceed – proceeded – proceeded|繼續進行、前往
+1proceed to 前往|Please proceed to gate five.|請前往五號登機門。
+2proceed with 繼續進行|We decided to proceed with the plan.|我們決定繼續進行計畫。
+~proceeds|收益（固定用複數），重音在前。
+~process|過程，拼字相似。
+%繼續進行=60|前往=40
+b繼續進行；前往
+
+wash|wɑːʃ|v. 動詞／n. 名詞　三態 wash – washed – washed|洗
+1洗|He is washing his car.|他正在洗車。
+2wash one's hands 洗手|Please wash your hands.|請洗手。
+3car wash 洗車（場）（名詞）|There is a car wash near here.|這附近有洗車場。
+~watch|看；手錶，拼字相似。
+~washing machine|洗衣機。
+%洗=100
+b洗
+
+actor|ˈæktər|n. 名詞　複數 actors|演員
+1演員|He is a famous actor.|他是有名的演員。
+2lead actor 主角|The lead actor was sick last night.|昨晚男主角生病了。
+~actress|女演員。
+~factor|因素，拼字相似。
+%演員=100
+b演員
+
+glad|ɡlæd|adj. 形容詞|高興的
+1glad to 很高興…|I'm glad to hear that.|我很高興聽到這件事。
+2glad that 很高興…|We're glad that you could come.|很高興你能來。
+g 不放在名詞前面。
+~pleased|高興的，較正式。
+~grand|盛大的，拼字相似。
+%高興的=100
+b高興的
+
+tape|teɪp|n. 名詞／v. 動詞　複數 tapes　三態 tape – taped – taped|膠帶、錄音帶、黏貼
+1膠帶|I need some tape for this box.|我需要一些膠帶封這個箱子。
+2黏貼（動詞）|She taped the sign to the door.|她把告示用膠帶貼在門上。
+3tape measure 捲尺|He is using a tape measure.|他正在用捲尺。
+~type|類型；打字，拼字相似。
+~tap|輕敲；水龍頭，拼字相似。
+%膠帶=60|錄音帶=25|黏貼=15
+b膠帶；錄音帶；黏貼
+
+whereas|ˌwerˈæz|conj. 連接詞|然而、而
+1然而（對比）|He likes tea, whereas I like coffee.|他喜歡茶，而我喜歡咖啡。
+2（放句首）|Whereas the old model was heavy, the new one is light.|舊款很重，而新款很輕。
+g 是連接詞，連接兩個子句；however 是副詞，前後要用標點分開。
+~while|而；當…時。
+~however|然而。
+%然而=100
+b然而；而（表示對比）
+
+opposite|ˈɑːpəzət|adj. 形容詞／prep. 介系詞／n. 名詞　複數 opposites|相反的、對面的
+1相反的|They walked in opposite directions.|他們往相反方向走。
+2在…對面（介系詞）|The bank is opposite the station.|銀行在車站對面。
+3相反（名詞）|Hot is the opposite of cold.|熱是冷的相反。
+~oppose|動詞「反對」。
+~across from|在…對面，美式常用。
+%相反的=65|對面的=35
+b相反的；對面的；在…對面
+
+stone|stoʊn|n. 名詞　複數 stones|石頭
+1石頭|The house is made of stone.|這棟房子是石頭蓋的。
+2stone wall 石牆|There is a stone wall around the garden.|花園四周有石牆。
+~rock|石頭（較大、天然的）。
+~store|商店，拼字相似。
+%石頭=100
+b石頭
+
+sum|sʌm|n. 名詞／v. 動詞　複數 sums　三態 sum – summed – summed|金額、總和、總結
+1金額|They paid a large sum of money.|他們付了一大筆錢。
+2總和|The sum of two and three is five.|二加三的總和是五。
+3sum up 總結（動詞）|To sum up, sales are good.|總結來說，業績不錯。
+~some|一些，發音相同。
+~summary|摘要。
+%金額=55|總和=25|總結=20
+b金額；總和；總結（sum up）
+
+murder|ˈmɜːrdər|n. 名詞／v. 動詞　複數 murders　三態 murder – murdered – murdered|謀殺
+1謀殺（名詞）|The book is about a murder.|這本書講一宗謀殺案。
+2murder mystery 推理謀殺故事|I love murder mysteries.|我喜歡看謀殺推理故事。
+~kill|殺死（不一定蓄意）。
+~crime|犯罪。
+%謀殺=100
+b謀殺
+
+monitor|ˈmɑːnɪtər|v. 動詞／n. 名詞　三態 monitor – monitored – monitored　複數 monitors|監測、螢幕
+1監測（動詞）|We monitor the temperature every hour.|我們每小時監測溫度。
+2螢幕|There are two monitors on his desk.|他桌上有兩個螢幕。
+~screen|螢幕；篩選。
+~supervise|監督（人）。
+%監測=65|螢幕=35
+b監測；螢幕
+
+soldier|ˈsoʊldʒər|n. 名詞　複數 soldiers|士兵
+p d 發 /dʒ/ 音。
+1士兵|The soldiers are standing in line.|士兵們排成一排。
+2young soldier 年輕士兵|The film is about a young soldier.|這部電影講一名年輕士兵。
+~shoulder|肩膀，拼字相似。
+~army|軍隊。
+%士兵=100
+b士兵
+
+hate|heɪt|v. 動詞／n. 名詞　三態 hate – hated – hated|討厭、憎恨
+1討厭|I hate waiting in line.|我討厭排隊。
+2hate to 不想…（但不得不）|I hate to say this, but we are closed.|很抱歉，我們打烊了。
+~dislike|不喜歡，語氣較輕。
+~heat|熱，拼字相似。
+%討厭=95|憎恨（名詞）=5
+b討厭；憎恨
+
+egg|eɡ|n. 名詞　複數 eggs|蛋
+1蛋|I had two eggs for breakfast.|我早餐吃了兩顆蛋。
+2boiled egg 水煮蛋|Would you like a boiled egg?|你要水煮蛋嗎？
+~leg|腿，拼字相似。
+~yolk|蛋黃。
+%蛋=100
+b蛋
+
+concert|ˈkɑːnsərt|n. 名詞　複數 concerts|演唱會、音樂會
+1音樂會|The concert starts at eight.|音樂會八點開始。
+2concert hall 音樂廳|The concert hall seats 2,000 people.|這座音樂廳可坐兩千人。
+~concept|概念，拼字相似。
+~concern|擔心；關於，拼字相似。
+%音樂會=100
+b演唱會；音樂會
+
+shock|ʃɑːk|n. 名詞／v. 動詞　複數 shocks　三態 shock – shocked – shocked|震驚、電擊
+1震驚（名詞）|The news was a shock to us.|這消息讓我們很震驚。
+2be shocked 感到震驚（動詞）|I was shocked by the price.|這價格讓我嚇一跳。
+3electric shock 觸電|He got an electric shock.|他觸電了。
+~sock|襪子，拼字相似。
+~surprise|驚喜；使驚訝，程度較輕。
+%震驚=90|電擊=10
+b震驚；電擊
+
+comfortable|ˈkʌmftərbl|adj. 形容詞|舒適的、自在的
+1舒適的|This chair is very comfortable.|這張椅子很舒服。
+2自在的|I feel comfortable speaking English now.|我現在能自在地說英文。
+~comfort|名詞「舒適；安慰」。
+~uncomfortable|不舒服的，是反義字。
+%舒適的=80|自在的=20
+b舒適的；自在的
+
+usual|ˈjuːʒuəl|adj. 形容詞|平常的
+1平常的|We met at the usual place.|我們在老地方碰面。
+2as usual 像平常一樣|She was on time, as usual.|她像平常一樣準時。
+3than usual 比平常|The store is busier than usual.|店裡比平常忙。
+~usually|副詞「通常」。
+~unusual|不尋常的，是反義字。
+%平常的=100
+b平常的；通常的
+
+carefully|ˈkerfəli|adv. 副詞|仔細地、小心地
+1仔細地|Please read the instructions carefully.|請仔細閱讀說明。
+2小心地|Drive carefully in the rain.|下雨請小心開車。
+~careful|小心的，形容詞。
+~carelessly|粗心地，是反義字。
+%仔細地=60|小心地=40
+b仔細地；小心地
+
+pack|pæk|v. 動詞／n. 名詞　三態 pack – packed – packed　複數 packs|打包、一包
+1打包|I need to pack for my trip.|我要打包旅行的行李。
+2一包（名詞）|I bought a pack of gum.|我買了一包口香糖。
+3packed 擠滿的|The hall was packed.|大廳擠滿了人。
+~package|包裹。
+~unpack|打開行李取出，是反義字。
+%打包=60|一包=30|擠滿的=10
+b打包；一包
+
+recall|rɪˈkɔːl|v. 動詞／n. 名詞　三態 recall – recalled – recalled　複數 recalls|記得、召回（瑕疵品）
+1召回|The company recalled 5,000 cars.|這家公司召回五千輛車。
+2記得、回想起|I don't recall his name.|我不記得他的名字。
+3召回（名詞）|The product recall cost millions.|產品召回花了數百萬。
+~remember|記得，日常用語。
+~remind|提醒。
+%記得=65|召回=35
+b記得；回想起；召回（瑕疵品）
+
+wine|waɪn|n. 名詞　複數 wines|葡萄酒
+1葡萄酒|Would you like some red wine?|您要喝點紅酒嗎？
+2wine list 酒單|May I see the wine list?|我可以看酒單嗎？
+~vine|藤蔓，拼字相似。
+~win|贏，拼字相似。
+%葡萄酒=100
+b葡萄酒
+
+camera|ˈkæmərə|n. 名詞　複數 cameras|相機、攝影機
+1相機|I bought a new camera.|我買了新相機。
+2security camera 監視器|There is a security camera at the door.|門口有監視器。
+~film|底片；電影。
+~photographer|攝影師。
+%相機=100
+b相機；攝影機
+
+swim|swɪm|v. 動詞／n. 名詞　三態 swim – swam – swum|游泳
+1游泳|I swim twice a week.|我一週游泳兩次。
+2go swimming 去游泳|Let's go swimming after work.|下班後去游泳吧。
+~swing|搖擺；鞦韆，拼字相似。
+~swimsuit|泳衣。
+%游泳=100
+b游泳
+
+theater|ˈθiːətər|n. 名詞　複數 theaters|劇院、電影院
+1劇院|The theater is showing a new play.|劇院正在上演新戲。
+2movie theater 電影院|The movie theater is next to the mall.|電影院在購物中心旁邊。
+g 英式拼法是 theatre。
+~theory|理論，拼字相似。
+~play|（舞台）戲劇。
+%劇院=60|電影院=40
+b劇院；電影院
+
+cycle|ˈsaɪkl|n. 名詞／v. 動詞　複數 cycles　三態 cycle – cycled – cycled|週期、騎腳踏車
+1週期|The machine has a short wash cycle.|這台機器有短的洗衣行程。
+2騎腳踏車（動詞）|She cycles to work every day.|她每天騎腳踏車上班。
+~bicycle|腳踏車。
+~recycle|回收，拼字相似。
+%週期=75|騎腳踏車=25
+b週期；騎腳踏車
+
+coffee|ˈkɔːfi|n. 名詞　複數 coffees|咖啡
+1咖啡|Would you like a cup of coffee?|你要喝杯咖啡嗎？
+2coffee shop 咖啡店|Let's meet at the coffee shop.|我們在咖啡店碰面。
+~copy|影本，發音有點像。
+~café|咖啡店。
+%咖啡=100
+b咖啡
+
+totally|ˈtoʊtəli|adv. 副詞|完全地
+1完全地|I totally agree with you.|我完全同意你。
+2totally different 完全不同|This is a totally different matter.|這完全是另一回事。
+g 較口語；正式書信多用 completely。
+~total|總共的；總數。
+~completely|完全地。
+%完全地=100
+b完全地
+
+museum|mjuˈziːəm|n. 名詞　複數 museums|博物館、美術館
+1博物館|The museum is free on Sundays.|博物館星期天免費。
+2art museum 美術館|She works at an art museum.|她在美術館工作。
+~gallery|畫廊。
+~exhibition|展覽。
+%博物館=100
+b博物館；美術館
+
+visitor|ˈvɪzɪtər|n. 名詞　複數 visitors|訪客、遊客
+1訪客|All visitors must sign in.|所有訪客都要簽到。
+2遊客|The park has many visitors in spring.|這座公園春天遊客很多。
+~visit|拜訪。
+~guest|客人。
+%訪客=100
+b訪客；遊客
+
+freedom|ˈfriːdəm|n. 名詞|自由
+1自由|I like the freedom of working from home.|我喜歡在家工作的自由。
+2freedom to 做…的自由|You have the freedom to choose.|你有選擇的自由。
+~free|免費的；自由的。
+~kingdom|王國，字尾相同。
+%自由=100
+b自由
+
+construction|kənˈstrʌkʃn|n. 名詞（不可數）|建造、施工
+1under construction 施工中|The new airport is under construction.|新機場正在興建。
+2construction site 工地|Wear a hard hat at the construction site.|在工地請戴安全帽。
+3construction work 施工|The road is closed for construction work.|道路因施工封閉。
+~construct|動詞「建造」。
+~instruction|說明，拼字相似。
+%施工=100
+b建造；施工
+
+dear|dɪr|adj. 形容詞／interj. 感嘆詞|親愛的、（信件開頭）
+1（信件開頭）…您好|Dear Ms. Lee, thank you for your letter.|李女士您好，感謝您的來信。
+2親愛的|She is a dear friend of mine.|她是我很要好的朋友。
+3Oh dear! 糟糕|Oh dear, I forgot my wallet.|糟糕，我忘了帶錢包。
+g 不知道收件人姓名時用 Dear Sir or Madam。
+~deer|鹿，發音相同。
+~clear|清楚的，拼字相似。
+%信件開頭=75|親愛的=20|糟糕=5
+b親愛的；（信件開頭）…您好
+
+moreover|mɔːrˈoʊvər|adv. 副詞|此外
+1此外|The room is cheap. Moreover, it is close to the station.|房間便宜，此外離車站也近。
+2（接補充理由）|The plan is slow and, moreover, expensive.|這計畫很慢，而且很貴。
+g 是副詞，不能直接連接兩個句子，要用句號或分號。
+~furthermore|此外，意思相同。
+~in addition|此外。
+%此外=100
+b此外；而且
+
+onto|ˈɑːntuː|prep. 介系詞|到…上面
+1到…上面|He climbed onto the roof.|他爬上屋頂。
+2load … onto 把…裝到…上|They are loading boxes onto a truck.|他們正把箱子搬上卡車。
+~into|進入…裡面。
+~on|在…上面，沒有移動。
+%到…上面=100
+b到…上面
+
+historical|hɪˈstɔːrɪkl|adj. 形容詞|歷史的
+1歷史的|The museum has many historical documents.|這間博物館有很多歷史文件。
+2historical novel 歷史小說|She writes historical novels.|她寫歷史小說。
+~historic|歷史上重要的，如 historic building（古蹟建築）。
+~history|名詞「歷史」。
+%歷史的=100
+b歷史的；和歷史有關的
+
+branch|bræntʃ|n. 名詞／v. 動詞　複數 branches　三態 branch – branched – branched|分店、分公司、樹枝
+1分店、分行|Our new branch opens in May.|我們的新分店五月開幕。
+2樹枝|A branch fell on the car.|樹枝掉在車上。
+3branch manager 分行經理|She is the branch manager.|她是分行經理。
+~brunch|早午餐，拼字相似。
+~headquarters|總部。
+%分店=70|樹枝=30
+b分店；分公司；樹枝
+
+vehicle|ˈviːəkl|n. 名詞　複數 vehicles|車輛
+p h 通常不發音。
+1車輛|Please do not leave your vehicle here.|請勿將車輛停放在此。
+2rental vehicle 租用車|Return the rental vehicle with a full tank.|還車時請加滿油。
+~car|汽車。
+~transport|運輸。
+%車輛=97|工具、媒介=3
+b車輛；交通工具
+
+scientist|ˈsaɪəntɪst|n. 名詞　複數 scientists|科學家
+1科學家|Scientists are studying the problem.|科學家正在研究這個問題。
+2research scientist 研究員|He is a research scientist at a drug company.|他是藥廠的研究員。
+~science|科學。
+~scientific|科學的。
+%科學家=100
+b科學家
