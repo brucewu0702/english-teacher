@@ -17085,3 +17085,574 @@ model|ˈmɑːdl|n. 名詞／v. 動詞　複數 models　三態 model – modeled
 ~modern|現代的，拼字相似。
 %型號=60|模型=25|模特兒=15
 b型號；模型；模特兒
+
+raise|reɪz|v. 動詞／n. 名詞　三態 raise – raised – raised　複數 raises|提高、舉起、加薪
+1提高|The store raised its prices.|這家店漲價了。
+2加薪（名詞）|She asked for a raise.|她要求加薪。
+3募（款）|We raised money for the school.|我們為學校募款。
+4舉起|Raise your hand if you have a question.|有問題請舉手。
+g raise 要接受詞（raise prices）；rise 不接受詞（prices rise）。
+~rise|上升。
+~praise|稱讚，拼字相似。
+%提高=45|加薪=20|募（款）=20|舉起=15
+b提高；舉起；加薪；募（款）
+
+customer|ˈkʌstəmər|n. 名詞　複數 customers|顧客
+1顧客|The customer asked for a refund.|顧客要求退款。
+2customer service 客服|Please call customer service.|請打電話給客服。
+~custom|習俗；訂製的。
+~client|（專業服務的）客戶。
+~costume|戲服，拼字相似。
+%顧客=100
+b顧客
+
+front|frʌnt|n. 名詞／adj. 形容詞|前面、前面的
+1in front of 在…前面|A car is parked in front of the store.|一輛車停在店門口。
+2front desk 櫃台|Leave your key at the front desk.|請把鑰匙交給櫃台。
+3up front 預付|You must pay half up front.|你必須先付一半。
+~font|字型，拼字相似。
+~back|後面，是反義字。
+%前面=65|前面的=35
+b前面；前面的
+
+explain|ɪkˈspleɪn|v. 動詞　三態 explain – explained – explained|說明、解釋
+1說明|Please explain the problem to me.|請向我說明問題。
+2explain that 解釋說…|He explained that the train was late.|他解釋說火車誤點了。
+g explain 後面接事物，接人要用 to。
+g正確：explain it to me
+g錯誤：explain me it
+~explanation|名詞「說明」。
+~complain|抱怨，字尾相似。
+%說明=100
+b說明；解釋
+
+door|dɔːr|n. 名詞　複數 doors|門
+1門|Please close the door.|請關門。
+2next door 隔壁|There is a café next door.|隔壁有一家咖啡館。
+~doorway|門口。
+~floor|地板；樓層，字尾相同。
+%門=100
+b門
+
+outside|ˌaʊtˈsaɪd|adv. 副詞／prep. 介系詞／adj. 形容詞|在外面、在…外面、外部的
+1在外面|Let's eat outside.|我們在外面吃吧。
+2在…外面|A man is standing outside the store.|一名男子站在店外。
+3外部的|We hired an outside expert.|我們請了外部專家。
+~outdoors|在戶外。
+~inside|在裡面，是反義字。
+%在外面=85|外部的=15
+b在外面；外部的
+
+behind|bɪˈhaɪnd|prep. 介系詞／adv. 副詞|在…後面、落後
+1在…後面|The parking lot is behind the building.|停車場在大樓後面。
+2behind schedule 進度落後|The project is behind schedule.|專案進度落後。
+3leave behind 忘了帶|He left his umbrella behind.|他忘了帶走雨傘。
+~beyond|超過、在…的另一邊，拼字相似。
+~back|後面。
+%在…後面=65|落後=35
+b在…後面；落後
+
+economic|ˌiːkəˈnɑːmɪk|adj. 形容詞|經濟的
+1經濟的|Economic growth is slow this year.|今年經濟成長緩慢。
+2economic problem 經濟問題|The country has economic problems.|這個國家有經濟問題。
+~economical|省錢的，意思不同。
+~economy|名詞「經濟」。
+%經濟的=100
+b經濟的
+
+site|saɪt|n. 名詞　複數 sites|地點、工地、網站
+1地點、工地|All visitors to the site must wear a helmet.|進入工地的訪客都必須戴安全帽。
+2網站|You can register on our site.|你可以在我們的網站上註冊。
+3on site 在現場|A doctor is always on site.|現場隨時有醫生。
+~sight|視力；景象，發音相同。
+~side|邊，拼字相似。
+%地點、工地=65|網站=35
+b地點；工地；網站
+
+approach|əˈproʊtʃ|v. 動詞／n. 名詞　三態 approach – approached – approached　複數 approaches|接近、方法
+1接近（動詞）|The train is approaching the station.|火車正接近車站。
+2方法（名詞）|We need a new approach to this problem.|我們需要用新方法處理這個問題。
+g 動詞後面直接接受詞，不加 to；名詞用 an approach to。
+~approve|核准，拼字相似。
+~method|方法。
+%接近=50|方法=50
+b接近；方法
+
+teacher|ˈtiːtʃər|n. 名詞　複數 teachers|老師
+1老師|She is an English teacher.|她是英文老師。
+2teacher training 師資培訓|He is taking a teacher training course.|他正在上師資培訓課程。
+~teach|動詞「教」。
+~instructor|講師、教練。
+%老師=100
+b老師
+
+land|lænd|n. 名詞／v. 動詞　三態 land – landed – landed|土地、降落
+1土地|The company bought some land near the river.|公司在河邊買了一塊地。
+2降落（動詞）|The plane landed on time.|飛機準時降落。
+~lend|借出，發音相似。
+~landlord|房東。
+~take off|起飛，和「降落」相反。
+%土地=60|降落=40
+b土地；降落
+
+charge|tʃɑːrdʒ|n. 名詞／v. 動詞　複數 charges　三態 charge – charged – charged|費用、收費、負責、充電
+1收費（動詞）|They charge five dollars for delivery.|他們收五美元運費。
+2費用（名詞）|There is no extra charge.|不另外收費。
+3in charge of 負責|She is in charge of the project.|她負責這個專案。
+4充電|I need to charge my phone.|我的手機需要充電。
+5刷（卡）|Please charge it to my credit card.|請用我的信用卡付。
+g free of charge 是「免費」。
+~change|改變；零錢，拼字相似。
+~fee|（專業服務、入場的）費用。
+%收費=40|費用=25|負責=20|充電=15
+b費用；收費；負責（in charge of）；充電
+
+finally|ˈfaɪnəli|adv. 副詞|終於、最後
+1終於|The package finally arrived.|包裹終於到了。
+2最後（列舉）|Finally, I'd like to thank everyone.|最後，我要感謝大家。
+~final|最後的。
+~finely|精細地，拼字相似。
+%終於=65|最後=35
+b終於；最後
+
+sign|saɪn|n. 名詞／v. 動詞　複數 signs　三態 sign – signed – signed|標示、跡象、簽名
+p g 不發音。
+1標示、招牌|The sign says "Closed."|牌子上寫著「休息中」。
+2簽名（動詞）|Please sign here.|請在這裡簽名。
+3sign up for 報名|I signed up for the class.|我報名了這堂課。
+4跡象|There are signs of growth.|有成長的跡象。
+~signature|簽名（名詞）。
+~sing|唱歌，字母順序不同。
+%標示=35|簽名=40|報名=15|跡象=10
+b標示；招牌；簽名；跡象
+
+claim|kleɪm|v. 動詞／n. 名詞　三態 claim – claimed – claimed　複數 claims|聲稱、領取、索賠
+1聲稱|The company claims that its product is the best.|這家公司聲稱自家產品最好。
+2領取|You can claim your bags on the first floor.|你可以在一樓領行李。
+3索賠、理賠申請（名詞）|I filed an insurance claim.|我申請了保險理賠。
+g 不是「抱怨」；抱怨是 complain。
+~baggage claim|行李提領處。
+~complain|抱怨，字根相同。
+%聲稱=40|領取=25|索賠=35
+b聲稱；領取；索賠
+
+relationship|rɪˈleɪʃnʃɪp|n. 名詞　複數 relationships|關係
+1關係|We have a good relationship with our customers.|我們和顧客關係良好。
+2build a relationship 建立關係|It takes time to build a relationship.|建立關係需要時間。
+~relation|關係，in relation to 是「關於」。
+~relative|親戚；相對的。
+%關係=100
+b關係
+
+travel|ˈtrævl|v. 動詞／n. 名詞　三態 travel – traveled – traveled|旅行、出差
+1旅行、出差（動詞）|She travels to Japan twice a year.|她每年去日本兩次。
+2旅行（名詞，不可數）|The company pays for business travel.|公司負擔出差費用。
+3travel agency 旅行社|I booked it through a travel agency.|我透過旅行社訂的。
+g 名詞不可數；「一趟旅行」用 a trip。
+~trip|一趟旅行，可數。
+~trouble|麻煩，發音要分清楚。
+%旅行（動詞）=55|旅行（名詞）=45
+b旅行；出差
+
+enjoy|ɪnˈdʒɔɪ|v. 動詞　三態 enjoy – enjoyed – enjoyed|享受、喜歡
+1享受、喜歡|I enjoy working here.|我喜歡在這裡工作。
+2（祝福）|Enjoy your meal!|祝您用餐愉快！
+g 後面接名詞或 V-ing，不接 to 動詞。
+g正確：enjoy reading
+g錯誤：enjoy to read
+~enjoyable|令人愉快的。
+~join|加入，拼字相似。
+%享受=100
+b享受；喜歡
+
+death|deθ|n. 名詞　複數 deaths|死亡
+1死亡|The accident caused two deaths.|這場意外造成兩人死亡。
+2death of …的去世|The death of the singer was a shock.|這位歌手去世令人震驚。
+~dead|死的，形容詞。
+~die|動詞「死亡」。
+~debt|債務，拼字相似，b 不發音。
+%死亡=100
+b死亡
+
+nice|naɪs|adj. 形容詞　比較級 nicer – nicest|好的、親切的
+1好的、令人愉快的|Have a nice day.|祝你有美好的一天。
+2親切的|The staff were very nice to us.|員工對我們很親切。
+~kind|親切的。
+~niece|姪女、外甥女，拼字相似。
+%好的=75|親切的=25
+b好的；親切的
+
+amount|əˈmaʊnt|n. 名詞／v. 動詞　複數 amounts　三態 amount – amounted – amounted|數量、金額
+1金額|Please check the amount on the bill.|請確認帳單上的金額。
+2an amount of 一定量的…|It takes a large amount of time.|這要花很多時間。
+3amount to 總計（動詞）|The bill amounts to $200.|帳單總計兩百美元。
+g amount of + 不可數名詞；number of + 可數名詞複數。
+~account|帳戶，拼字相似。
+~mount|安裝；登上，拼字相似。
+%數量=50|金額=40|總計=10
+b數量；金額
+
+picture|ˈpɪktʃər|n. 名詞／v. 動詞　複數 pictures　三態 picture – pictured – pictured|照片、圖畫、想像
+1照片、圖畫|There is a picture on the wall.|牆上有一幅畫。
+2take a picture 拍照|May I take a picture here?|我可以在這裡拍照嗎？
+3想像（動詞）|I can't picture him in a suit.|我無法想像他穿西裝。
+~photograph|照片。
+~pitcher|水壺；投手，拼字、發音相似。
+%照片、圖畫=95|想像=5
+b照片；圖畫
+
+boy|bɔɪ|n. 名詞　複數 boys|男孩
+1男孩|A boy is playing with a dog.|一個男孩在和狗玩。
+2little boy 小男孩|The little boy is lost.|那個小男孩走失了。
+~girl|女孩。
+~buy|買，拼字相似。
+%男孩=100
+b男孩
+
+regard|rɪˈɡɑːrd|v. 動詞／n. 名詞　三態 regard – regarded – regarded　複數 regards|視為、關於、問候
+1regard A as B 把 A 視為 B|He is regarded as an expert.|他被視為專家。
+2with regard to 關於|I am writing with regard to your order.|我寫信是關於您的訂單。
+3Best regards（信件結尾敬語）|Best regards, Anna Lee|安娜・李 敬上
+~regarding|關於，介系詞。
+~regardless|不管，用 regardless of。
+~reward|獎勵，拼字相似。
+%視為=45|關於=35|問候=20
+b視為；關於（with regard to）；問候（regards）
+
+organization|ˌɔːrɡənəˈzeɪʃn|n. 名詞　複數 organizations|組織、機構
+1組織、機構|She works for a nonprofit organization.|她在非營利組織工作。
+2條理、籌劃（不可數）|Good organization saves time.|有條理可以節省時間。
+~organize|動詞「籌辦；整理」。
+~organizer|主辦人。
+%組織、機構=90|條理=10
+b組織；機構
+
+happy|ˈhæpi|adj. 形容詞　比較級 happier – happiest|快樂的、滿意的
+1快樂的|She looks happy today.|她今天看起來很開心。
+2滿意的|Are you happy with the service?|您對服務滿意嗎？
+3happy to 樂意…|I'd be happy to help you.|我很樂意幫你。
+~glad|高興的，不放在名詞前。
+~satisfied|滿意的。
+%快樂的=55|滿意的=20|樂意=25
+b快樂的；滿意的；樂意的
+
+couple|ˈkʌpl|n. 名詞　複數 couples|一對、兩三個
+1a couple of 兩三個|I'll be there in a couple of minutes.|我幾分鐘後就到。
+2夫妻、情侶|A young couple bought the house.|一對年輕夫妻買了這棟房子。
+~pair|一雙（鞋、手套等）。
+~several|幾個的，比 a couple 多。
+%兩三個=65|夫妻、情侶=35
+b一對；夫妻；兩三個（a couple of）
+
+act|ækt|v. 動詞／n. 名詞　三態 act – acted – acted　複數 acts|行動、表演、法案
+1行動|We need to act quickly.|我們必須盡快行動。
+2act as 擔任|She acted as our guide.|她擔任我們的導遊。
+3表演|He has acted in many films.|他演過很多電影。
+4法案（名詞）|The new act protects workers.|新法案保護勞工。
+~actor|演員。
+~fact|事實，拼字相似。
+%行動=50|擔任=20|表演=20|法案=10
+b行動；表演；法案
+
+range|reɪndʒ|n. 名詞／v. 動詞　複數 ranges　三態 range – ranged – ranged|範圍、系列
+1a wide range of 各式各樣的|We offer a wide range of products.|我們提供各式各樣的產品。
+2範圍|What is your price range?|您的價格範圍是多少？
+3range from A to B 範圍從 A 到 B（動詞）|Prices range from $10 to $50.|價格從十到五十美元不等。
+~arrange|安排，拼字相似。
+~rage|憤怒，拼字相似。
+%範圍=40|各式各樣=35|範圍從…到…=25
+b範圍；各式各樣的（a range of）
+
+quality|ˈkwɑːləti|n. 名詞／adj. 形容詞　複數 qualities|品質、特質
+1品質|The quality of the food is excellent.|食物品質非常好。
+2特質|He has the qualities of a good leader.|他具備好主管的特質。
+3優質的（形容詞）|We sell quality furniture.|我們販售優質家具。
+~quantity|數量，拼字相似。
+~qualify|使有資格，拼字相似。
+%品質=80|特質=10|優質的=10
+b品質；特質；優質的
+
+project|ˈprɑːdʒekt|n. 名詞／v. 動詞　複數 projects　三態 project – projected – projected|專案、預估
+p 名詞重音在前 /ˈprɑːdʒekt/；動詞重音在後 /prəˈdʒekt/。
+1專案|We are working on a new project.|我們正在做新專案。
+2預估（動詞）|Sales are projected to grow.|業績預估會成長。
+~projector|投影機。
+~product|產品，拼字相似。
+%專案=88|預估=12
+b專案；預估
+
+round|raʊnd|adj. 形容詞／n. 名詞　複數 rounds|圓的、一輪
+1圓的|They are sitting at a round table.|他們坐在圓桌旁。
+2一輪（名詞）|She passed the first round of interviews.|她通過了第一輪面試。
+3round trip 來回行程|How much is a round trip ticket?|來回票多少錢？
+~around|在…周圍；大約。
+~ground|地面，拼字相似。
+%圓的=45|一輪=30|來回=25
+b圓的；（一）輪
+
+opportunity|ˌɑːpərˈtuːnəti|n. 名詞　複數 opportunities|機會
+1機會|This is a great opportunity.|這是很好的機會。
+2opportunity to 做…的機會|Thank you for the opportunity to interview.|謝謝您給我面試的機會。
+~chance|機會；可能性，較口語。
+~occasion|場合。
+%機會=100
+b機會
+
+road|roʊd|n. 名詞　複數 roads|道路
+1道路|The road is closed for repairs.|道路維修封閉中。
+2on the road 在路上、出差中|He is on the road this week.|他這週都在出差。
+~street|（城鎮裡的）街道。
+~load|裝載，發音相似。
+%道路=100
+b道路
+
+accord|əˈkɔːrd|n. 名詞／v. 動詞　複數 accords　三態 accord – accorded – accorded|協議、一致
+1in accord with 和…一致|The plan is in accord with our goals.|這項計畫和我們的目標一致。
+2協議|The two countries signed an accord.|兩國簽署了協議。
+3of one's own accord 自願地|She left the company of her own accord.|她自願離開公司。
+~according to|根據…，最常用的相關片語。
+~record|紀錄，拼字相似。
+~accordance|in accordance with 是「依照」。
+%一致=50|協議=50
+b協議；一致
+
+list|lɪst|n. 名詞／v. 動詞　複數 lists　三態 list – listed – listed|清單、列出
+1清單、名單|Your name is on the list.|你的名字在名單上。
+2列出（動詞）|The prices are listed below.|價格列在下方。
+~least|最少的，發音相似。
+~last|最後的，拼字相似。
+%清單=70|列出=30
+b清單；列出
+
+wish|wɪʃ|v. 動詞／n. 名詞　三態 wish – wished – wished　複數 wishes|但願、希望、祝福
+1但願（與事實相反）|I wish I had more time.|真希望我有更多時間。
+2wish + 人 + 名詞 祝福|I wish you good luck.|祝你好運。
+3wish to 想要（正式）|If you wish to cancel, please call us.|如欲取消，請來電。
+g wish 後面的子句：現在的事用過去式，過去的事用 had + 過去分詞。
+~hope|希望，用於可能實現的事。
+~wash|洗，拼字相似。
+%但願=45|祝福=25|想要=30
+b但願；祝福；想要
+
+therefore|ˈðerfɔːr|adv. 副詞|因此
+1因此|It was raining; therefore, we stayed inside.|下雨了，因此我們待在室內。
+g 不是連接詞，連接兩個句子時前面用分號或句點，後面加逗號。
+~so|所以，連接詞，可直接連接兩個句子。
+~however|然而。
+%因此=100
+b因此
+
+wear|wer|v. 動詞／n. 名詞　三態 wear – wore – worn|穿、戴、磨損
+1穿、戴|He is wearing a hat.|他戴著帽子。
+2wear out 磨損、用壞|My shoes are wearing out.|我的鞋子快穿壞了。
+g wear 是「穿著」的狀態；put on 是「穿上」的動作。照片題的進行式 is wearing 表示穿著。
+~where|哪裡，發音相同。
+~weather|天氣。
+%穿、戴=90|磨損=10
+b穿；戴；磨損
+
+fund|fʌnd|n. 名詞／v. 動詞　複數 funds　三態 fund – funded – funded|資金、提供資金
+1資金|We don't have enough funds for the project.|我們沒有足夠的資金做這個專案。
+2提供資金（動詞）|The program is funded by the city.|這個計畫由市政府出資。
+~fundraiser|募款活動。
+~found|創立；找到（過去式），拼字相似。
+~fun|樂趣，拼字相似。
+%資金=75|提供資金=25
+b資金；提供資金
+
+rest|rest|n. 名詞／v. 動詞　三態 rest – rested – rested|休息、其餘
+1其餘|I'll do the rest tomorrow.|其餘的我明天再做。
+2休息|You should get some rest.|你該休息一下。
+3休息（動詞）|They are resting under a tree.|他們在樹下休息。
+4倚靠（動詞）|The ladder is resting against the wall.|梯子靠在牆上。
+g the rest of + 名詞，動詞依名詞決定單複數。
+~restroom|洗手間，不是休息室。
+~remainder|剩餘部分，較正式。
+%其餘=50|休息=45|倚靠=5
+b休息；其餘
+
+kid|kɪd|n. 名詞／v. 動詞　複數 kids　三態 kid – kidded – kidded|小孩、開玩笑
+1小孩（口語）|She has two kids.|她有兩個小孩。
+2開玩笑（動詞）|I'm just kidding.|我只是開玩笑的。
+~child|小孩，較正式。
+~kit|成套工具，拼字相似。
+%小孩=90|開玩笑=10
+b小孩；開玩笑
+
+industry|ˈɪndəstri|n. 名詞　複數 industries|產業、工業
+p 重音在第一音節。
+1產業|She works in the travel industry.|她在旅遊業工作。
+2工業|The city is known for heavy industry.|這座城市以重工業聞名。
+~industrial|工業的。
+~industrious|勤勞的，意思不同。
+%產業=85|工業=15
+b產業；工業
+
+education|ˌedʒuˈkeɪʃn|n. 名詞（通常不可數）|教育
+1教育|Education is important.|教育很重要。
+2學歷|Please list your education and work experience.|請列出你的學歷和工作經歷。
+~educate|動詞「教育」。
+~educational|教育的、有教育意義的。
+%教育=85|學歷=15
+b教育；學歷
+
+measure|ˈmeʒər|v. 動詞／n. 名詞　三態 measure – measured – measured　複數 measures|測量、措施
+1測量|He is measuring the table.|他正在量桌子。
+2措施（名詞）|We need new safety measures.|我們需要新的安全措施。
+3尺寸為|The room measures ten feet by twelve.|這個房間是十英尺乘十二英尺。
+~measurement|尺寸、測量。
+~pleasure|樂趣，字尾相同。
+%測量=55|措施=45
+b測量；措施
+
+kill|kɪl|v. 動詞　三態 kill – killed – killed|殺死、使喪生
+1殺死、使喪生|Two people were killed in the accident.|兩人在意外中喪生。
+2kill time 打發時間|We killed time in the airport shops.|我們在機場商店打發時間。
+~skill|技能，拼字相似。
+~fill|填滿，拼字相似。
+%殺死=92|打發（時間）=8
+b殺死；使喪生
+
+serve|sɜːrv|v. 動詞　三態 serve – served – served|供應、服務、任職
+1供應（餐飲）|Lunch is served from noon.|中午開始供應午餐。
+2服務|A waiter is serving customers.|服務生正在服務顧客。
+3serve as 擔任|She served as manager for ten years.|她擔任經理十年。
+~service|名詞「服務」。
+~deserve|值得，拼字相似。
+%供應=45|服務=35|擔任=20
+b供應；服務；擔任（serve as）
+
+likely|ˈlaɪkli|adj. 形容詞　比較級 more likely – most likely|可能的
+1be likely to 可能…|Sales are likely to increase.|業績可能會成長。
+2most likely 最可能|What will the man most likely do next?|男子接下來最可能做什麼？
+g 字尾是 -ly，但它是形容詞。
+~like|喜歡；像。
+~unlikely|不太可能的，是反義字。
+%可能的=100
+b可能的
+
+certainly|ˈsɜːrtnli|adv. 副詞|當然、一定
+1當然（回答請求）|"Could you help me?" "Certainly."|「可以幫我嗎？」「當然可以。」
+2一定、確實|This will certainly save time.|這一定能節省時間。
+~certain|確定的；某些。
+~surely|想必。
+%當然=45|一定=55
+b當然；一定
+
+national|ˈnæʃnəl|adj. 形容詞|國家的、全國的
+1國家的|We visited a national park.|我們去了一座國家公園。
+2national holiday 國定假日|Monday is a national holiday.|星期一是國定假日。
+~nation|名詞「國家」。
+~nationality|國籍。
+~natural|自然的，拼字相似。
+%國家的=100
+b國家的；全國的
+
+teach|tiːtʃ|v. 動詞　三態 teach – taught – taught|教
+1教|She teaches English at a school.|她在學校教英文。
+2teach + 人 + to 教某人做…|He taught me to use the software.|他教我用這個軟體。
+g 過去式 taught 唸 /tɔːt/，和 thought（想）不同。
+~learn|學習。
+~train|訓練（工作技能）。
+%教=100
+b教
+
+field|fiːld|n. 名詞　複數 fields|領域、場地、田野
+1領域|He is an expert in the field of law.|他是法律領域的專家。
+2場地、田|The players are on the field.|球員在球場上。
+3field trip 校外教學、實地參訪|The class went on a field trip.|這個班級去校外教學。
+~filed|file（歸檔）的過去式，字母順序不同。
+~shield|盾、防護，拼字相似。
+%領域=55|場地、田=45
+b領域；場地；田野
+
+security|sɪˈkjʊrəti|n. 名詞（不可數）　複數 securities（證券）|安全、保全
+1保全、安檢|Please show your badge to security.|請向保全出示識別證。
+2安全|The bank improved its online security.|銀行加強了網路安全。
+3security deposit 押金|You must pay a security deposit.|你必須付押金。
+4securities 證券（用複數）|He trades securities. It's a job that needs security checks.|他從事證券交易，這份工作需要安全審查。
+~secure|安全的；取得。
+~safety|（避免受傷的）安全。
+%安全、保全=92|證券（securities）=8
+b安全；保全
+
+air|er|n. 名詞／v. 動詞　三態 air – aired – aired|空氣、播出
+1空氣|The air is fresh here.|這裡空氣很新鮮。
+2by air 搭飛機、空運|We will send the goods by air.|我們會空運貨物。
+3播出（動詞）|The show will air on Monday.|節目星期一播出。
+~heir|繼承人，發音相同。
+~airline|航空公司。
+%空氣=70|航空=20|播出=10
+b空氣；播出
+
+benefit|ˈbenɪfɪt|n. 名詞／v. 動詞　複數 benefits　三態 benefit – benefited – benefited|好處、福利、受益
+1福利（常用複數）|The job offers good benefits.|這份工作福利很好。
+2好處|One benefit of this plan is the low cost.|這個方案的一個好處是便宜。
+3benefit from 從…受益（動詞）|Everyone will benefit from the change.|大家都會從這項改變受益。
+~beneficial|有益的，形容詞。
+~profit|利潤。
+%福利=35|好處=40|受益=25
+b好處；福利；受益
+
+trade|treɪd|n. 名詞／v. 動詞　複數 trades　三態 trade – traded – traded|貿易、交易、交換
+1貿易|Trade between the two countries is growing.|兩國之間的貿易正在成長。
+2trade show 商展|We will attend a trade show in May.|我們五月會參加商展。
+3交換（動詞）|Can I trade shifts with you?|我可以跟你換班嗎？
+~trademark|商標。
+~train|火車；訓練，拼字相似。
+%貿易=60|商展=20|交換=20
+b貿易；交易；交換
+
+risk|rɪsk|n. 名詞／v. 動詞　複數 risks　三態 risk – risked – risked|風險、冒險
+1風險|There is a risk of losing money.|有虧錢的風險。
+2at risk 有風險的|Your data may be at risk.|你的資料可能有風險。
+3冒…的險（動詞）|I don't want to risk missing the train.|我不想冒錯過火車的風險。
+g 動詞 risk 後面接 V-ing。
+~risky|有風險的，形容詞。
+~disk|磁碟，拼字相似。
+%風險=88|冒險=12
+b風險；冒…的險
+
+news|nuːz|n. 名詞（不可數）|新聞、消息
+1消息|I have good news.|我有好消息。
+2新聞|I saw it on the news.|我在新聞上看到的。
+g 字尾有 s 但不可數，動詞用單數：The news is good. 一則用 a piece of news。
+~newspaper|報紙。
+~new|新的。
+%消息=55|新聞=45
+b新聞；消息
+
+standard|ˈstændərd|n. 名詞／adj. 形容詞　複數 standards|標準、標準的
+1標準|Our products meet high standards.|我們的產品符合高標準。
+2標準的|This is the standard size.|這是標準尺寸。
+~criteria|（判斷的）標準。
+~stand|站。
+%標準=65|標準的=35
+b標準；標準的
+
+vote|voʊt|v. 動詞／n. 名詞　三態 vote – voted – voted　複數 votes|投票
+1投票（動詞）|The board voted to accept the plan.|董事會投票通過這項計畫。
+2票、投票（名詞）|She won by three votes.|她以三票之差獲勝。
+3vote for 投票給…|Who did you vote for?|你投給誰？
+~note|筆記，拼字相似。
+~poll|民意調查。
+%投票（動詞）=60|票=40
+b投票；票
+
+percent|pərˈsent|n. 名詞（單複數同形）|百分之…
+1百分之…|Sales rose by 20 percent.|業績成長了百分之二十。
+2percent off 打折|All books are 30 percent off.|所有書籍打七折。
+g 數字後面用 percent（單複數同形）；沒有數字時用 percentage。
+~percentage|百分比。
+~present|目前的，拼字相似。
+%百分之…=100
+b百分之…
+
+focus|ˈfoʊkəs|v. 動詞／n. 名詞　三態 focus – focused – focused|專注、重點
+1focus on 專注於|We need to focus on quality.|我們需要專注在品質上。
+2重點（名詞）|The focus of the meeting is safety.|這次會議的重點是安全。
+3focus group 焦點團體（市調）|The focus group liked the design.|焦點團體喜歡這個設計。
+~concentrate|專心，用 concentrate on。
+~forecast|預報，拼字有點像。
+%專注=60|重點=40
+b專注（focus on）；重點
