@@ -525,7 +525,7 @@ async function addRank(t){const L=await loadRanks(),w=(t.match(/^## +([A-Za-z][^
   const at=a=>{for(const x of[w,w.replace(/s$/,''),...Object.keys(ALT).filter(k=>ALT[k]===w)]){const i=a.indexOf(x);if(i>=0)return i+1}return 0},i=at(L.T),j=at(L.N);
   const say=i?`多益字表 TSL 第 ${i} 名（共 ${L.T.length} 字，取自多益備考教材的統計）。`:j?`常用字表 NGSL 第 ${j} 名（共 ${L.N.length} 字）。這些字多益也會用到，所以多益字表 TSL 不重複列。`:/ /.test(w)?'公開字表只收單字，片語沒有排名。':'多益字表 TSL 和常用字表 NGSL 都沒有列這個字，可以晚點再背。';
   return t.replace(CLAIM,'').replace(/^## 字表排名\n[\s\S]*?(?=^## )/m,'').replace(/^## 多益比例/m,'## 字表排名\n'+say+'\n\n## 多益比例')}
-const ALT={cellphone:'cell phone','cell-phone':'cell phone',headquarter:'headquarters',pant:'pants',accustom:'accustomed',inexperience:'inexperienced',ebook:'e-book'}; // 字表或網路上的另一種寫法 → 卡片用的寫法
+const ALT={cellphone:'cell phone','cell-phone':'cell phone',headquarter:'headquarters',pant:'pants',accustom:'accustomed',inexperience:'inexperienced',vend:'vending machine',firework:'fireworks',dissatisfy:'dissatisfied',fundraise:'fundraiser',healthcare:'health care',ebook:'e-book'}; // 字表或網路上的另一種寫法 → 卡片用的寫法
 function loadCards(){return ready??=fetch('cards.txt').then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{const c=new Map(),f=new Map();
   for(const src of t.split(/\n\s*\n/)){if(!src.trim())continue;const[w,,pos]=src.trim().split('\n')[0].split('|');c.set(w.trim().toLowerCase(),src);
     const flat=w.trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');if(flat!==w.trim().toLowerCase())f.set(flat,w.trim().toLowerCase());
