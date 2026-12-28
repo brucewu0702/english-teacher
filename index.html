@@ -527,6 +527,7 @@ async function addRank(t){const L=await loadRanks(),w=(t.match(/^## +([A-Za-z][^
   return t.replace(CLAIM,'').replace(/^## 字表排名\n[\s\S]*?(?=^## )/m,'').replace(/^## 多益比例/m,'## 字表排名\n'+say+'\n\n## 多益比例')}
 function loadCards(){return ready??=fetch('cards.txt').then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{const c=new Map(),f=new Map();
   for(const src of t.split(/\n\s*\n/)){if(!src.trim())continue;const[w,,pos]=src.trim().split('\n')[0].split('|');c.set(w.trim().toLowerCase(),src);
+    const flat=w.trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');if(flat!==w.trim().toLowerCase())f.set(flat,w.trim().toLowerCase());
     for(const x of (pos.match(/(?<![A-Za-z])[A-Za-z][A-Za-z'-]*(?![A-Za-z.'-])/g)||[]))if(x.length>2&&x!=='pro'&&!f.has(x.toLowerCase()))f.set(x.toLowerCase(),w.trim().toLowerCase())}
   return{c,f}}).catch(()=>{ready=null;return null})}
 async function builtin(q){const b=await loadCards();if(!b)return'';const all=q.toLowerCase().split(/\s*[,/]\s*/),find=x=>{if(b.c.has(x))return x;if(x==='overalls')return''; // 吊帶工作褲，不是 overall 的變化形
@@ -539,7 +540,7 @@ async function builtin(q){const b=await loadCards();if(!b)return'';const all=q.t
 /* ---------- 送出 ---------- */
 let pic=null;
 const norm=q=>q.trim().replace(/[.,!?+。，！？\s]+$/,'').replace(/\s+/g,' ');
-const isWord=q=>/^[A-Za-z][A-Za-z'’-]*( ?[,/] ?[A-Za-z][A-Za-z'’-]*)*$/.test(q);
+const isWord=q=>/^[A-Za-zé][A-Za-zé'’-]*( ?[,/] ?[A-Za-zé][A-Za-zé'’-]*)*$/.test(q);
 // 單字卡完整性檢查；回傳缺了什麼，空字串代表合格
 function flaws(t){const f=[],r=ratioOf(t),sec=n=>(t.match(new RegExp('^## '+n+'[^\\n]*\\n([\\s\\S]*?)(?=^## |(?![\\s\\S]))','m'))||[])[1]||'';
   if(!/Anki 按鈕/.test(t))f.push('Anki 按鈕那一行');if(!/^### \/[^\/\n]+\//m.test(t))f.push('音標行');
