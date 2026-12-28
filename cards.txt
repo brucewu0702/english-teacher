@@ -9298,7 +9298,8 @@ b煙火
 
 fry|fraɪ|v. 動詞／n. 名詞　三態 fry – fried – fried　複數 fries|油炸、煎
 1油炸、煎|Fry the fish for five minutes.|把魚煎五分鐘。
-2French fries 薯條|I'd like a burger and French fries. They are freshly fried.|我要漢堡和薯條，薯條是現炸的。
+2deep-fry 油炸|They deep-fry the chicken here.|這裡的雞肉是油炸的。
+g fries（複數）是「薯條」：a burger and fries（漢堡和薯條）。
 3fried rice 炒飯|He ordered fried rice.|他點了炒飯。
 ~fly|飛，發音相似。
 ~dry|乾的；弄乾，拼字相似。
@@ -10266,3 +10267,671 @@ uncomfortable|ʌnˈkʌmftəbl|adj. 形容詞|不舒服的、不自在的
 ~discomfort|名詞「不適」。
 %不舒服的=65|不自在的=35
 b不舒服的；不自在的
+
+amenity|əˈmenəti|n. 名詞　複數 amenities|便利設施
+1便利設施（常用複數）|The hotel's amenities include a pool and a gym.|飯店設施包含泳池和健身房。
+2basic amenities 基本設施|The apartment has all the basic amenities.|這間公寓有各種基本設施。
+~facility|設施、場所。
+~amend|修訂，拼字相似。
+%便利設施=100
+b便利設施
+
+approximate|əˈprɑːksɪmət|adj. 形容詞／v. 動詞　三態 approximate – approximated – approximated|大約的
+p 形容詞字尾唸 /-mət/；動詞字尾唸 /-meɪt/。
+1大約的|What is the approximate cost?|大概要多少錢？
+2接近（動詞）|The final cost approximates our first guess.|最後的費用接近我們最初的估計。
+~approximately|副詞「大約」。
+~appropriate|適當的，拼字相似。
+~exact|精確的，是反義字。
+%大約的=90|接近=10
+b大約的
+
+await|əˈweɪt|v. 動詞　三態 await – awaited – awaited|等候
+1等候|We are awaiting your reply.|我們正在等候您的回覆。
+2long-awaited 期待已久的|The long-awaited store has opened.|期待已久的店開幕了。
+g await 後面直接接受詞，不加 for；wait 要加 for。
+g正確：await your reply／wait for your reply
+~wait|等，日常用語。
+~awake|醒著的，拼字相似。
+%等候=100
+b等候
+
+barbecue|ˈbɑːrbɪkjuː|n. 名詞／v. 動詞　複數 barbecues　三態 barbecue – barbecued – barbecued|烤肉（會）
+1烤肉聚會|We are having a barbecue on Saturday.|我們星期六要烤肉。
+2烤（動詞）|He is barbecuing some chicken.|他正在烤雞肉。
+g 也寫成 barbeque 或 BBQ。
+~grill|烤架；燒烤。
+~picnic|野餐。
+%烤肉（會）=80|烤=20
+b烤肉（會）
+
+beginner|bɪˈɡɪnər|n. 名詞　複數 beginners|初學者
+1初學者|This class is for beginners.|這堂課是給初學者上的。
+2beginner's guide 新手指南|Read the beginner's guide first.|請先閱讀新手指南。
+~begin|動詞「開始」。
+~beginning|開頭。
+~expert|專家。
+%初學者=100
+b初學者
+
+biology|baɪˈɑːlədʒi|n. 名詞（不可數）|生物學
+1生物學|She studied biology in college.|她大學念生物。
+2biology teacher 生物老師|He is a biology teacher.|他是生物老師。
+~biography|傳記，拼字相似。
+~chemistry|化學。
+e 希臘文 bios（生命）+ -logy（學問）。
+%生物學=100
+b生物學
+
+blanket|ˈblæŋkɪt|n. 名詞　複數 blankets|毛毯
+1毛毯|Could I have a blanket, please?|可以給我一條毛毯嗎？
+2a blanket of snow 一層厚厚的雪|A blanket of snow covered the town.|小鎮覆蓋著一層厚厚的雪。
+~blank|空白的，字根相同。
+~basket|籃子，拼字相似。
+%毛毯=95|一大片=5
+b毛毯
+
+chairperson|ˈtʃerpɜːrsn|n. 名詞　複數 chairpersons 或 chairpeople|主席
+1主席|She is the chairperson of the committee.|她是委員會主席。
+2elect a chairperson 選出主席|The members elected a new chairperson.|成員選出了新主席。
+~chair|椅子；主席；主持（會議）。
+~chairman|主席、董事長，傳統上指男性。
+%主席=100
+b主席
+
+charitable|ˈtʃærətəbl|adj. 形容詞|慈善的
+1慈善的|The money goes to a charitable organization.|這筆錢捐給慈善機構。
+2charitable donation 慈善捐款|He made a charitable donation.|他做了一筆慈善捐款。
+~charity|名詞「慈善（機構）」。
+~chart|圖表，拼字相似。
+%慈善的=95|寬厚的=5
+b慈善的
+
+checkup|ˈtʃekʌp|n. 名詞　複數 checkups|健康檢查
+1健康檢查|I have a checkup on Monday.|我星期一有健康檢查。
+2regular checkup 定期檢查|You should get a regular checkup.|你應該定期做健康檢查。
+g 名詞是 checkup，動詞分開寫 check up。
+~checkout|結帳；退房。
+~check-in|報到。
+%健康檢查=100
+b健康檢查
+
+cooler|ˈkuːlər|n. 名詞　複數 coolers|保冷箱、飲水機
+1water cooler 飲水機|The water cooler is near the elevator.|飲水機在電梯旁。
+2保冷箱|We put the drinks in a cooler.|我們把飲料放進保冷箱。
+g cooler 也是形容詞 cool 的比較級「較涼的」。
+~cool|涼爽的；很棒的。
+~freezer|冷凍庫。
+%飲水機=50|保冷箱=50
+b飲水機；保冷箱
+
+crane|kreɪn|n. 名詞　複數 cranes|起重機、鶴
+1起重機|A crane is lifting the steel.|起重機正在吊起鋼材。
+2鶴|We saw a white crane by the lake.|我們在湖邊看到一隻白鶴。
+~plane|飛機，字尾相同。
+~forklift|堆高機。
+%起重機=90|鶴=10
+b起重機；鶴
+
+dealership|ˈdiːlərʃɪp|n. 名詞　複數 dealerships|（汽車）經銷商
+1（汽車）經銷商|I bought my car at a local dealership.|我在當地的經銷商買車。
+2car dealership 汽車經銷商|He owns a car dealership.|他開了一家汽車經銷商。
+~dealer|經銷商、業者，指人或公司。
+~leadership|領導能力，拼字相似。
+%（汽車）經銷商=100
+b（汽車）經銷商
+
+dependable|dɪˈpendəbl|adj. 形容詞|可靠的
+1可靠的|He is a dependable worker.|他是可靠的員工。
+2dependable service 可靠的服務|The company is known for its dependable service.|這家公司以可靠的服務聞名。
+~reliable|可靠的，意思相同。
+~dependent|依賴的，拼字相似，意思不同。
+%可靠的=100
+b可靠的
+
+disconnect|ˌdɪskəˈnekt|v. 動詞　三態 disconnect – disconnected – disconnected|切斷、斷線
+1切斷（電源、連線）|Disconnect the power before you open the machine.|打開機器前請先切斷電源。
+2（電話、網路）斷線|Our call was disconnected.|我們的通話斷線了。
+~connect|連接，是反義字。
+~unplug|拔掉插頭。
+%切斷=65|斷線=35
+b切斷；斷線
+
+dynamic|daɪˈnæmɪk|adj. 形容詞|有活力的、不斷變化的
+1有活力的|We are looking for a dynamic manager.|我們在找有活力的經理。
+2不斷變化的|This is a dynamic market.|這是瞬息萬變的市場。
+~energetic|精力充沛的，形容人。
+~static|靜態的，是反義字。
+e 希臘文 dynamis（力量）。
+%有活力的=65|不斷變化的=35
+b有活力的；不斷變化的
+
+enthusiastically|ɪnˌθuːziˈæstɪkli|adv. 副詞|熱烈地
+1熱烈地、熱情地|The audience clapped enthusiastically.|觀眾熱烈鼓掌。
+2enthusiastically support 熱烈支持|The staff enthusiastically supported the plan.|員工熱烈支持這項計畫。
+~enthusiastic|形容詞「熱情的」。
+~enthusiasm|名詞「熱忱」。
+%熱烈地=100
+b熱烈地；熱情地
+
+freelance|ˈfriːlæns|adj. 形容詞／adv. 副詞／v. 動詞　三態 freelance – freelanced – freelanced|自由接案的
+1自由接案的|She is a freelance writer.|她是自由撰稿人。
+2work freelance 自由接案（副詞）|He works freelance from home.|他在家自由接案。
+~freelancer|自由工作者，指人。
+~part-time|兼職的。
+e 原指「自由受雇的騎士」，lance 是長矛。
+%自由接案的=80|以自由接案方式=20
+b自由接案的
+
+grill|ɡrɪl|n. 名詞／v. 動詞　複數 grills　三態 grill – grilled – grilled|烤架、燒烤
+1燒烤（動詞）|He is grilling fish.|他正在烤魚。
+2烤架|Clean the grill after you use it.|烤架用完請清乾淨。
+3grilled chicken 烤雞肉|I'll have the grilled chicken.|我要烤雞肉。
+~drill|演習；鑽孔。
+~bake|（用烤箱）烘焙。
+%燒烤=60|烤架=40
+b燒烤；烤架
+
+habitual|həˈbɪtʃuəl|adj. 形容詞|習慣性的
+1習慣性的|He is a habitual late comer.|他老是遲到。
+2one's habitual 平常慣有的|She sat in her habitual place.|她坐在平常坐的位子。
+~habit|名詞「習慣」。
+~habitat|棲息地，拼字相似。
+%習慣性的=100
+b習慣性的
+
+internationally|ˌɪntərˈnæʃnəli|adv. 副詞|國際上
+1國際上|She is an internationally known artist.|她是國際知名的藝術家。
+2ship internationally 寄送國外|Do you ship internationally?|你們有寄送國外嗎？
+~international|形容詞「國際的」。
+~nationally|在全國。
+%國際上=100
+b國際上
+
+invaluable|ɪnˈvæljuəbl|adj. 形容詞|極寶貴的
+1極寶貴的|Your help was invaluable.|你的幫忙非常寶貴。
+2invaluable experience 寶貴的經驗|The job gave me invaluable experience.|這份工作給了我寶貴的經驗。
+g 注意：invaluable 不是「沒價值的」，而是「價值高到無法估計」。
+~valuable|有價值的。
+~worthless|沒有價值的。
+%極寶貴的=100
+b極寶貴的
+
+messenger|ˈmesɪndʒər|n. 名詞　複數 messengers|送件人員、信差
+1送件人員、信差|A messenger delivered the documents.|送件人員把文件送來了。
+2by messenger 由專人送達|We will send the contract by messenger.|我們會派專人送合約。
+~message|訊息。
+~passenger|乘客，字尾相似。
+~courier|快遞。
+%送件人員=80|（通訊軟體）即時通=20
+b送件人員；信差
+
+paperback|ˈpeɪpərbæk|n. 名詞　複數 paperbacks|平裝書
+1平裝書|The paperback costs ten dollars.|平裝本十美元。
+2in paperback 以平裝本發行|The book is now available in paperback.|這本書現在有平裝本了。
+~hardcover|精裝書，和 paperback 相對。
+~paperwork|文書工作。
+%平裝書=100
+b平裝書
+
+rebate|ˈriːbeɪt|n. 名詞　複數 rebates|（部分）退款、折扣金
+1（購買後退回的）部分退款|Send in the form to get a $20 rebate.|寄回表格可以拿到二十美元退款。
+2tax rebate 退稅|He received a tax rebate.|他收到了退稅。
+~refund|全額或部分退款（退貨時）；rebate 是買了之後給的優惠退款。
+~debate|辯論，只差第一個字母。
+%（部分）退款=100
+b（部分）退款
+
+recur|rɪˈkɜːr|v. 動詞　三態 recur – recurred – recurred|再次發生
+1再次發生|If the problem recurs, please call us.|如果問題再次發生，請打給我們。
+2recurring payment 定期扣款|You can cancel the recurring payment at any time.|你可以隨時取消定期扣款。
+~occur|發生。
+~incur|產生（費用）。
+%再次發生=100
+b再次發生
+
+reproduce|ˌriːprəˈduːs|v. 動詞　三態 reproduce – reproduced – reproduced|複製、重現
+1複製、翻印|Do not reproduce this material without permission.|未經許可不得翻印本資料。
+2重現|We could not reproduce the error.|我們無法重現這個錯誤。
+3繁殖|The insects reproduce quickly.|這種昆蟲繁殖得很快。
+~produce|生產；農產品。
+~reduce|減少，拼字相似。
+%複製=70|重現=20|繁殖=10
+b複製；重現；繁殖
+
+spray|spreɪ|v. 動詞／n. 名詞　三態 spray – sprayed – sprayed　複數 sprays|噴灑、噴霧
+1噴灑|A man is spraying water on the plants.|一名男子正在替植物噴水。
+2噴霧（名詞）|She bought a can of hair spray.|她買了一罐噴霧髮膠。
+~pray|祈禱，拼字相似。
+~spread|散布；塗抹，拼字相似。
+%噴灑=65|噴霧=35
+b噴灑；噴霧
+
+staple|ˈsteɪpl|n. 名詞／v. 動詞／adj. 形容詞　複數 staples　三態 staple – stapled – stapled|釘書針、用釘書機釘、主要的
+1用釘書機釘（動詞）|Please staple these pages together.|請把這幾頁釘在一起。
+2釘書針|The stapler has no staples.|釘書機沒有釘書針了。
+3主食、基本商品|Rice is a staple food in Asia.|米飯是亞洲的主食。
+~stapler|釘書機。
+~stable|穩定的，拼字相似。
+%用釘書機釘=35|釘書針=35|主要的=30
+b釘書針；用釘書機釘；主要的
+
+strategic|strəˈtiːdʒɪk|adj. 形容詞|策略的
+1策略的、策略性的|We need a strategic plan.|我們需要策略性計畫。
+2strategic partnership 策略夥伴關係|The two firms formed a strategic partnership.|兩家公司建立了策略夥伴關係。
+~strategy|名詞「策略」。
+~strategically|副詞「策略性地」。
+%策略的=100
+b策略的；策略性的
+
+stripe|straɪp|n. 名詞　複數 stripes|條紋
+1條紋|The shirt has blue stripes.|這件襯衫有藍色條紋。
+2striped 有條紋的|He is wearing a tie with a red stripe.|他繫著有一道紅色條紋的領帶。
+~strip|一條、長條；脫掉，少一個 e。
+~strike|罷工；打擊，拼字相似。
+%條紋=100
+b條紋
+
+teen|tiːn|n. 名詞　複數 teens|青少年
+1青少年|The program is for teens.|這個活動是給青少年參加的。
+2in one's teens 十幾歲時|She started singing in her teens.|她十幾歲時開始唱歌。
+~teenager|青少年，完整寫法。
+~ten|十，拼字相似。
+%青少年=100
+b青少年
+
+tempt|tempt|v. 動詞　三態 tempt – tempted – tempted|引誘、吸引
+1吸引、引誘|The low price tempted many shoppers.|低價吸引了很多顧客。
+2be tempted to 很想…|I was tempted to buy the shoes.|我很想買那雙鞋。
+~temptation|名詞「誘惑」。
+~attempt|嘗試，拼字相似。
+%引誘=100
+b引誘；吸引
+
+timer|ˈtaɪmər|n. 名詞　複數 timers|計時器
+1計時器|Set the timer for ten minutes.|把計時器設定為十分鐘。
+2first-timer 第一次參加的人|The class is good for first-timers.|這堂課很適合第一次參加的人。
+~time|時間。
+~part-timer|兼職人員。
+%計時器=100
+b計時器
+
+unload|ʌnˈloʊd|v. 動詞　三態 unload – unloaded – unloaded|卸貨
+1卸貨、卸下|Workers are unloading boxes from a truck.|工人正從卡車上卸下箱子。
+2unload a truck 替卡車卸貨|It took an hour to unload the truck.|替卡車卸貨花了一小時。
+~load|裝載，是反義字。
+~upload|上傳，拼字相似。
+%卸貨=100
+b卸貨；卸下
+
+unusually|ʌnˈjuːʒuəli|adv. 副詞|異常地
+1異常地、特別|It was unusually cold last week.|上週異常寒冷。
+2unusually high 異常地高|The number of orders was unusually high.|訂單數量異常地多。
+~unusual|形容詞「不尋常的」。
+~usually|通常。
+%異常地=100
+b異常地
+
+vacate|ˈveɪkeɪt|v. 動詞　三態 vacate – vacated – vacated|搬離、空出
+1搬離、空出|Guests must vacate their rooms by noon.|房客必須在中午前退房。
+2vacate the building 搬離大樓|The company will vacate the building in June.|公司六月會搬離這棟大樓。
+~vacation|假期，字根相同。
+~vacant|形容詞「空著的」。
+~evacuate|撤離（危險處）。
+%搬離=100
+b搬離；空出
+
+whale|weɪl|n. 名詞　複數 whales|鯨魚
+1鯨魚|We saw a whale from the boat.|我們在船上看到一隻鯨魚。
+2whale watching 賞鯨|The whale watching tour starts at nine.|賞鯨行程九點開始。
+~while|當…的時候，拼字相似。
+~wheel|輪子，拼字相似。
+%鯨魚=100
+b鯨魚
+
+wisely|ˈwaɪzli|adv. 副詞|明智地
+1明智地|Use your time wisely.|請善用你的時間。
+2choose wisely 明智選擇|There are many plans, so choose wisely.|方案很多，請明智選擇。
+~wise|形容詞「明智的」。
+~widely|廣泛地，拼字相似。
+%明智地=100
+b明智地
+
+amateur|ˈæmətər|adj. 形容詞／n. 名詞　複數 amateurs|業餘的、業餘者
+1業餘的|He is an amateur photographer.|他是業餘攝影師。
+2業餘者|The contest is open to amateurs.|這項比賽開放業餘人士參加。
+~professional|專業的；專業人士，是反義字。
+~mature|成熟的，字母相似。
+e 拉丁文 amare（愛），因為喜愛而做的人。
+%業餘的=60|業餘者=40
+b業餘的；業餘者
+
+ambassador|æmˈbæsədər|n. 名詞　複數 ambassadors|大使
+1大使|She is the ambassador to Japan.|她是駐日大使。
+2brand ambassador 品牌大使|The singer is our brand ambassador.|這位歌手是我們的品牌大使。
+~embassy|大使館。
+~administrator|管理員。
+%大使=100
+b大使
+
+anew|əˈnuː|adv. 副詞|重新
+1重新|We decided to start anew.|我們決定重新開始。
+2begin anew 重新開始|After the fire, they had to begin anew.|火災之後，他們必須重新開始。
+~new|新的。
+~again|再次，日常用語。
+~renew|續約、更新。
+%重新=100
+b重新
+
+architectural|ˌɑːrkɪˈtektʃərəl|adj. 形容詞|建築的
+1建築的|He works for an architectural firm.|他在建築師事務所工作。
+2architectural style 建築風格|The town is known for its architectural style.|這座小鎮以建築風格聞名。
+~architect|建築師。
+~architecture|名詞「建築（學）」。
+%建築的=100
+b建築的
+
+balloon|bəˈluːn|n. 名詞　複數 balloons|氣球
+1氣球|The room was decorated with balloons.|房間用氣球裝飾。
+2hot-air balloon 熱氣球|We took a ride in a hot-air balloon.|我們搭了熱氣球。
+~ballot|選票，拼字相似。
+~ballroom|宴會廳、舞廳，拼字相似。
+%氣球=100
+b氣球
+
+blueprint|ˈbluːprɪnt|n. 名詞　複數 blueprints|藍圖
+1（建築）藍圖、設計圖|The architect showed us the blueprints.|建築師給我們看了設計圖。
+2（計畫的）藍圖|The report is a blueprint for growth.|這份報告是成長的藍圖。
+~print|列印。
+~floor plan|平面圖。
+%設計圖=80|計畫=20
+b藍圖；設計圖
+
+bug|bʌɡ|n. 名詞　複數 bugs|程式錯誤、蟲子
+1程式錯誤|We found a bug in the software.|我們在軟體中發現一個錯誤。
+2蟲子|There is a bug on the window.|窗戶上有一隻蟲。
+~bag|袋子，只差一個字母。
+~debug|（程式）除錯。
+%程式錯誤=55|蟲子=45
+b程式錯誤；蟲子
+
+cautious|ˈkɔːʃəs|adj. 形容詞|謹慎的
+1謹慎的|Be cautious when you drive in the rain.|雨天開車要小心。
+2cautious about 對…謹慎|She is cautious about spending money.|她花錢很謹慎。
+~caution|名詞「小心」。
+~conscious|意識到的，拼字相似。
+%謹慎的=100
+b謹慎的
+
+circuit|ˈsɜːrkɪt|n. 名詞　複數 circuits|電路
+1電路|The machine stopped because of a problem in the circuit.|機器因電路問題停止運轉。
+2circuit board 電路板|The factory makes circuit boards.|這家工廠生產電路板。
+~circle|圓圈，字根相同。
+~circus|馬戲團，拼字相似。
+%電路=90|巡迴=10
+b電路
+
+clap|klæp|v. 動詞　三態 clap – clapped – clapped|鼓掌
+1鼓掌|Everyone clapped after the speech.|演講結束後大家都鼓掌。
+2clap one's hands 拍手|The children clapped their hands.|孩子們拍著手。
+~clip|夾子；片段，拼字相似。
+~applaud|鼓掌，較正式。
+%鼓掌=100
+b鼓掌；拍手
+
+commerce|ˈkɑːmɜːrs|n. 名詞（不可數）|商業
+1商業|The city is a center of commerce.|這座城市是商業中心。
+2e-commerce 電子商務|E-commerce is growing fast.|電子商務成長很快。
+~commercial|商業的；（電視）廣告。
+~comment|評論，拼字相似。
+%商業=100
+b商業
+
+convey|kənˈveɪ|v. 動詞　三態 convey – conveyed – conveyed|傳達
+1傳達|Please convey my thanks to the team.|請代我向團隊轉達謝意。
+2運送|The pipes convey water to the building.|這些管線把水送到大樓。
+~conveyor|輸送帶，conveyor belt。
+~convoy|車隊，只差一個字母。
+%傳達=85|運送=15
+b傳達；運送
+
+cord|kɔːrd|n. 名詞　複數 cords|電線、細繩
+1電線|The power cord is too short.|電源線太短了。
+2細繩|Tie the box with a cord.|用細繩把箱子綁起來。
+~code|代碼；規定，拼字相似。
+~chord|和弦，發音相同。
+%電線=75|細繩=25
+b電線；細繩
+
+counselor|ˈkaʊnsələr|n. 名詞　複數 counselors|諮商師、輔導員
+1諮商師、輔導員|She talked to a career counselor.|她和職涯諮詢師談過。
+2school counselor 學校輔導老師|He is a school counselor.|他是學校輔導老師。
+~counsel|忠告；建議。
+~councilor|議員，發音相同。
+~consultant|（企業）顧問。
+%諮商師=100
+b諮商師；輔導員
+
+debit|ˈdebɪt|n. 名詞／v. 動詞　複數 debits　三態 debit – debited – debited|扣款、（帳戶）支出
+1debit card 簽帳金融卡|Can I pay by debit card?|可以用簽帳金融卡付款嗎？
+2（從帳戶）扣款（動詞）|The bank debited $50 from my account.|銀行從我的帳戶扣了五十美元。
+~credit|信用；存入帳戶，和 debit 相對。
+~debt|債務，字根相同，b 不發音。
+%簽帳金融卡（debit card）=70|扣款=30
+b扣款；簽帳金融卡（debit card）
+
+delicate|ˈdelɪkət|adj. 形容詞|易碎的、精細的
+1易碎的、脆弱的|Be careful with these delicate glasses.|這些杯子很容易破，請小心。
+2需要小心處理的|This is a delicate matter.|這是需要小心處理的事。
+3精緻的|The dress has a delicate design.|這件洋裝設計精緻。
+~delegate|代表；委派，拼字相似。
+~delicious|好吃的，拼字相似。
+~fragile|易碎的。
+%易碎的=50|需小心處理的=25|精緻的=25
+b易碎的；需小心處理的；精緻的
+
+dependence|dɪˈpendəns|n. 名詞（不可數）|依賴
+1依賴|We need to reduce our dependence on oil.|我們必須減少對石油的依賴。
+2dependence on 對…的依賴|The town's dependence on tourism is a problem.|這座小鎮依賴觀光業是個問題。
+~depend|動詞「依靠；取決於」。
+~independence|獨立，是反義字。
+%依賴=100
+b依賴
+
+distraction|dɪˈstrækʃn|n. 名詞　複數 distractions|使人分心的事物
+1使人分心的事物|Loud music is a distraction at work.|工作時吵鬧的音樂會讓人分心。
+2without distraction 不受干擾|I can work here without distraction.|我在這裡可以不受干擾地工作。
+~distract|動詞「使分心」。
+~attraction|吸引力；景點，字根相同。
+%使人分心的事物=100
+b使人分心的事物
+
+downsize|ˈdaʊnsaɪz|v. 動詞　三態 downsize – downsized – downsized|裁員、縮小規模
+1裁員、縮編|The company had to downsize last year.|這家公司去年不得不縮編。
+2downsizing 裁員（名詞）|Downsizing cost 200 people their jobs. The firm downsized again in May.|裁員讓兩百人失去工作，公司五月又再度縮編。
+~lay off|裁員，直接指解雇人。
+~expand|擴大，是反義字。
+%裁員、縮編=100
+b裁員；縮小規模
+
+elephant|ˈelɪfənt|n. 名詞　複數 elephants|大象
+1大象|The children saw an elephant at the zoo.|孩子們在動物園看到大象。
+2the elephant in the room 大家都避而不談的問題|The budget is the elephant in the room.|預算是大家都避而不談的問題。
+~elegant|優雅的，拼字相似。
+%大象=100
+b大象
+
+enthusiasm|ɪnˈθuːziæzəm|n. 名詞（不可數）|熱忱
+1熱忱|Her enthusiasm for the job is clear.|她對工作的熱忱顯而易見。
+2show enthusiasm 展現熱忱|Show enthusiasm in your interview.|面試時要展現熱忱。
+~enthusiastic|形容詞「熱情的」。
+~enthusiast|愛好者。
+%熱忱=100
+b熱忱
+
+enthusiast|ɪnˈθuːziæst|n. 名詞　複數 enthusiasts|愛好者
+1愛好者|He is a car enthusiast.|他是汽車迷。
+2sports enthusiast 運動愛好者|The shop is popular with sports enthusiasts.|這家店很受運動愛好者歡迎。
+~enthusiasm|名詞「熱忱」，指感受；enthusiast 指人。
+~fan|粉絲、迷。
+%愛好者=100
+b愛好者
+
+flexibility|ˌfleksəˈbɪləti|n. 名詞（不可數）|彈性
+1彈性、靈活度|The job offers flexibility in working hours.|這份工作的上班時間有彈性。
+2柔軟度|Yoga improves your flexibility.|瑜伽能增加柔軟度。
+~flexible|形容詞「有彈性的」。
+~feasibility|可行性，字尾相似。
+%彈性=90|柔軟度=10
+b彈性；靈活度
+
+flextime|ˈflekstaɪm|n. 名詞（不可數）|彈性上班時間
+1彈性上班時間|Our company offers flextime.|我們公司提供彈性上班制。
+2work flextime 彈性上班|Employees can work flextime.|員工可以彈性上班。
+~overtime|加班。
+~flexible|有彈性的。
+e flexible + time。
+%彈性上班時間=100
+b彈性上班時間
+
+fortunately|ˈfɔːrtʃənətli|adv. 副詞|幸運地
+1幸運地、幸好|Fortunately, no one was hurt.|幸好沒有人受傷。
+~unfortunately|可惜、不幸地，是反義字。
+~fortunate|形容詞「幸運的」。
+~fortune|財富；運氣。
+g 通常放句首，後面加逗號。
+%幸運地=100
+b幸運地；幸好
+
+freighter|ˈfreɪtər|n. 名詞　複數 freighters|貨輪、運輸機
+1貨輪|A freighter is entering the harbor.|一艘貨輪正駛入港口。
+2貨運飛機|The goods were sent by air freighter.|貨物用貨機運送。
+~freight|貨物、貨運。
+~fighter|戰士，拼字相似。
+%貨輪=80|貨機=20
+b貨輪；貨機
+
+generator|ˈdʒenəreɪtər|n. 名詞　複數 generators|發電機
+1發電機|The hospital has a backup generator.|醫院有備用發電機。
+2start the generator 啟動發電機|Start the generator if the power goes out.|停電時請啟動發電機。
+~generate|動詞「產生」。
+~generation|世代；發電。
+%發電機=100
+b發電機
+
+hallway|ˈhɔːlweɪ|n. 名詞　複數 hallways|走廊
+1走廊|The restroom is at the end of the hallway.|洗手間在走廊盡頭。
+2down the hallway 沿著走廊|Walk down the hallway and turn left.|沿著走廊走，然後左轉。
+~hall|大廳；走廊。
+~highway|公路，拼字相似。
+~aisle|（座位、貨架間的）走道。
+%走廊=100
+b走廊
+
+hamburger|ˈhæmbɜːrɡər|n. 名詞　複數 hamburgers|漢堡
+1漢堡|I'd like a hamburger and a drink.|我要一個漢堡和一杯飲料。
+2漢堡絞肉（不可數）|She bought a pound of hamburger.|她買了一磅牛絞肉。
+~burger|漢堡，簡稱。
+~ham|火腿，漢堡裡其實沒有火腿。
+e 來自德國城市 Hamburg（漢堡市）。
+%漢堡=90|牛絞肉=10
+b漢堡
+
+homeowner|ˈhoʊmoʊnər|n. 名詞　複數 homeowners|屋主
+1屋主|Homeowners must pay this tax.|屋主必須繳這項稅。
+2homeowner's insurance 住宅保險|We have homeowner's insurance.|我們有保住宅險。
+~landlord|房東，把房子租給別人。
+~tenant|房客。
+%屋主=100
+b屋主
+
+imperative|ɪmˈperətɪv|adj. 形容詞|極為重要的
+1極為重要的、必要的|It is imperative that we finish on time.|我們務必準時完成。
+2（文法）祈使的|"Sit down" is an imperative sentence.|Sit down 是祈使句。
+g it is imperative that 後面用原形動詞：that he be on time。
+~important|重要的，語氣較弱。
+~comparative|比較的，拼字相似。
+%極為重要的=85|祈使的=15
+b極為重要的；必要的
+
+inflate|ɪnˈfleɪt|v. 動詞　三態 inflate – inflated – inflated|充氣、抬高
+1充氣|He is inflating a tire.|他正在替輪胎打氣。
+2抬高（價格、數字）|The store inflated its prices before the sale.|這家店在特賣前抬高價格。
+~inflation|名詞「通貨膨脹」。
+~deflate|放氣，是反義字。
+%充氣=60|抬高=40
+b充氣；抬高（價格）
+
+insert|ɪnˈsɜːrt|v. 動詞　三態 insert – inserted – inserted|插入
+1插入|Insert your card into the machine.|請把卡片插入機器。
+2insert A into B 把 A 插入 B|Insert the picture into the document.|把圖片插入文件。
+g 當名詞「夾頁」時重音在前 /ˈɪnsɜːrt/。
+~desert|沙漠；拋棄，拼字相似。
+~remove|移除，是反義字。
+%插入=95|夾頁=5
+b插入
+
+lecturer|ˈlektʃərər|n. 名詞　複數 lecturers|講師、演講者
+1講師、演講者|The guest lecturer is an engineer.|客座講師是工程師。
+2university lecturer 大學講師|She is a university lecturer.|她是大學講師。
+~lecture|演講、課。
+~instructor|講師、教練。
+%講師=100
+b講師；演講者
+
+meaningful|ˈmiːnɪŋfl|adj. 形容詞|有意義的
+1有意義的|I want to do meaningful work.|我想做有意義的工作。
+2meaningful change 有意義的改變|The new policy brought meaningful change.|新政策帶來了有意義的改變。
+~meaning|名詞「意思、意義」。
+~meaningless|沒有意義的，是反義字。
+%有意義的=100
+b有意義的
+
+memorize|ˈmeməraɪz|v. 動詞　三態 memorize – memorized – memorized|背下來
+1背下來、記住|I memorized the phone number.|我把電話號碼背下來了。
+2memorize a speech 背講稿|You don't have to memorize your speech.|你不必把講稿背起來。
+~memory|名詞「記憶」。
+~remember|記得；memorize 是刻意去背。
+%背下來=100
+b背下來；記住
+
+merchant|ˈmɜːrtʃənt|n. 名詞　複數 merchants|商人、店家
+1商人、店家|Local merchants support the new road.|當地店家支持興建新道路。
+2wine merchant 酒商|He is a wine merchant.|他是酒商。
+~merchandise|商品。
+~machine|機器，拼字相似。
+%商人=100
+b商人；店家
+
+modification|ˌmɑːdɪfɪˈkeɪʃn|n. 名詞　複數 modifications|修改
+1修改、調整|We made some modifications to the design.|我們對設計做了一些修改。
+2without modification 不做更改|The plan was approved without modification.|計畫未經修改就通過了。
+~modify|動詞「修改」。
+~notification|通知，拼字相似。
+%修改=100
+b修改；調整
+
+occupant|ˈɑːkjəpənt|n. 名詞　複數 occupants|住戶、使用者
+1住戶、使用者|All occupants must leave the building.|所有住戶都必須離開大樓。
+2previous occupant 前任住戶|The previous occupant left some furniture.|前任住戶留下了一些家具。
+~occupancy|入住、使用。
+~occupation|職業。
+~tenant|房客，有付租金。
+%住戶=100
+b住戶；使用者
+
+overcharge|ˌoʊvərˈtʃɑːrdʒ|v. 動詞　三態 overcharge – overcharged – overcharged|多收錢
+1多收錢|I think you overcharged me.|我想你多收我錢了。
+2be overcharged for 在…上被多收錢|He was overcharged for the meal.|他這頓飯被多收了錢。
+~charge|收費；充電。
+~overcrowded|過度擁擠的。
+%多收錢=100
+b多收錢
+
+petition|pəˈtɪʃn|n. 名詞／v. 動詞　複數 petitions　三態 petition – petitioned – petitioned|請願書、請願
+1請願書、連署書|Hundreds of people signed the petition.|數百人簽署了請願書。
+2請願（動詞）|They petitioned the city for a new park.|他們向市政府請願興建新公園。
+~repetition|重複，拼字相似。
+~partition|隔板，拼字相似。
+%請願書=85|請願=15
+b請願書；請願
