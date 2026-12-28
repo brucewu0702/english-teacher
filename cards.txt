@@ -35283,3 +35283,688 @@ motivation|ˌmoʊtɪˈveɪʃn|n. 名詞　複數 motivations|動力、動機
 ~reason|理由。
 %動力=60|動機=40
 b動力；動機
+
+romantic|roʊˈmæntɪk|adj. 形容詞|浪漫的
+1浪漫的|They had a romantic dinner by the sea.|他們在海邊吃了浪漫的晚餐。
+2romantic comedy 浪漫喜劇|We watched a romantic comedy.|我們看了一部浪漫喜劇。
+~romance|名詞「浪漫；愛情故事」。
+~Roman|羅馬的，拼字相似。
+%浪漫的=100
+b浪漫的
+
+firmly|ˈfɜːrmli|adv. 副詞|牢固地、堅定地
+1牢固地|Make sure the lid is firmly closed.|確認蓋子有蓋緊。
+2堅定地|She firmly believes in the plan.|她堅信這個計畫。
+~firm|公司；堅固的。
+~formerly|以前，拼字相似。
+%牢固地=50|堅定地=50
+b牢固地；堅定地
+
+interior|ɪnˈtɪriər|n. 名詞／adj. 形容詞　複數 interiors|內部（的）、室內（的）
+1內部|The car has a leather interior.|這輛車是皮革內裝。
+2interior design 室內設計|She works in interior design.|她從事室內設計。
+~exterior|外部（的），是反義字。
+~inferior|較差的，拼字相似。
+%內部（的）=100
+b內部（的）；室內（的）
+
+stomach|ˈstʌmək|n. 名詞　複數 stomachs|胃、肚子
+p ch 唸 /k/。
+1胃、肚子|My stomach hurts.|我肚子痛。
+2on an empty stomach 空腹|Take this medicine on an empty stomach.|這種藥要空腹吃。
+~stomachache|胃痛、肚子痛。
+~abdomen|腹部，醫學用語。
+%胃、肚子=100
+b胃；肚子
+
+nowhere|ˈnoʊwer|adv. 副詞|沒有任何地方
+1沒有地方|There was nowhere to sit.|沒有地方可以坐。
+2nowhere near 遠遠不到|The work is nowhere near finished.|工作離完成還很遠。
+g 本身已有否定意思，不要再加 not。
+~anywhere|任何地方，用在否定句、疑問句。
+~somewhere|某個地方。
+%沒有任何地方=100
+b沒有任何地方
+
+pray|preɪ|v. 動詞　三態 pray – prayed – prayed|祈禱
+1pray for 為…祈禱|They prayed for good weather.|他們祈禱有好天氣。
+2祈禱|Many people come here to pray.|很多人來這裡祈禱。
+~prayer|名詞「禱告」。
+~play|玩；播放，拼字相似。
+%祈禱=100
+b祈禱
+
+championship|ˈtʃæmpiənʃɪp|n. 名詞　複數 championships|錦標賽、冠軍地位
+1錦標賽|The city will host the golf championship.|該市將主辦高爾夫錦標賽。
+2冠軍|Our team won the championship.|我們隊贏得冠軍。
+~champion|冠軍（人）。
+~tournament|錦標賽、聯賽。
+%錦標賽=65|冠軍地位=35
+b錦標賽；冠軍地位
+
+servant|ˈsɜːrvənt|n. 名詞　複數 servants|僕人
+1civil servant 公務員|My father is a civil servant.|我父親是公務員。
+2僕人|The house once had ten servants.|這棟房子曾有十名僕人。
+~serve|動詞「服務；供應」。
+~server|伺服器；服務生。
+%僕人=60|公務員=40
+b僕人；公務員（civil servant）
+
+immigrant|ˈɪmɪɡrənt|n. 名詞　複數 immigrants|移民（者）
+1移民|Her parents were immigrants from Italy.|她的父母是義大利移民。
+2（修飾名詞）|The program helps immigrant workers.|這項計畫協助移民勞工。
+~immigration|移民（行為）；入境審查。
+~emigrant|（移出的）移民。
+%移民（者）=100
+b移民（移入者）
+
+complexity|kəmˈpleksəti|n. 名詞　複數 complexities|複雜（性）
+1複雜性|We didn't expect the complexity of the task.|我們沒料到這項工作這麼複雜。
+2the complexities of …的複雜之處|He explained the complexities of the tax law.|他說明了稅法的複雜之處。
+~complex|複雜的；建築群。
+~simplicity|簡單，是反義字。
+%複雜（性）=100
+b複雜（性）
+
+liability|ˌlaɪəˈbɪləti|n. 名詞　複數 liabilities|法律責任、負債
+1法律責任|The company accepts no liability for lost items.|物品遺失，本公司概不負責。
+2負債（用複數）|The firm has large liabilities.|這家公司負債很多。
+3累贅|The old system has become a liability.|舊系統已成為累贅。
+~liable|有法律責任的。
+~asset|資產，意思相對。
+%法律責任=60|負債=30|累贅=10
+b法律責任；負債；累贅
+
+surprisingly|sərˈpraɪzɪŋli|adv. 副詞|出乎意料地
+1出乎意料地|The test was surprisingly easy.|考試出乎意料地簡單。
+2not surprisingly 不意外地|Not surprisingly, the tickets sold out.|不意外，票賣光了。
+~surprising|令人驚訝的，形容詞。
+~surprised|（人）感到驚訝的。
+%出乎意料地=100
+b出乎意料地
+
+implementation|ˌɪmpləmenˈteɪʃn|n. 名詞|實施
+1實施|The implementation of the new system took a year.|新系統的導入花了一年。
+2實施階段|We are in the implementation stage.|我們正處於實施階段。
+~implement|動詞「實施」；名詞「工具」。
+~execution|執行。
+%實施=100
+b實施；執行
+
+bias|ˈbaɪəs|n. 名詞／v. 動詞　複數 biases|偏見
+1偏見|The report shows no bias.|這份報告沒有偏頗。
+2biased 有偏見的|The survey questions were biased.|問卷的問題有偏頗。
+~prejudice|偏見、成見，語氣更重。
+~basis|基礎，拼字相似。
+%偏見=100
+b偏見；偏頗
+
+differently|ˈdɪfrəntli|adv. 副詞|不同地
+1不同地|People see the problem differently.|大家對這問題的看法不同。
+2do things differently 改變做法|We need to do things differently.|我們需要改變做法。
+~different|不同的，形容詞。
+~similarly|相似地，意思相對。
+%不同地=100
+b不同地
+
+catalog|ˈkætəlɔːɡ|n. 名詞／v. 動詞　複數 catalogs　三態 catalog – cataloged – cataloged|目錄、編入目錄
+1目錄|Please send me your latest catalog.|請寄給我最新目錄。
+2編入目錄（動詞）|She is cataloging the old photos.|她正在為老照片編目。
+g 英式拼法 catalogue。
+~brochure|（介紹用）小冊子。
+~category|類別，拼字相似。
+%目錄=90|編入目錄=10
+b目錄；編入目錄
+
+continuous|kənˈtɪnjuəs|adj. 形容詞|持續不斷的
+1持續不斷的|The machine is in continuous use.|這台機器持續使用中。
+2continuous improvement 持續改善|We believe in continuous improvement.|我們相信要持續改善。
+~continuously|副詞「持續地」。
+~continual|一再發生的（中間有停）。
+%持續不斷的=100
+b持續不斷的
+
+golden|ˈɡoʊldən|adj. 形容詞|金色的、絕佳的
+1金色的|The leaves turn golden in October.|樹葉在十月轉為金黃色。
+2golden opportunity 大好機會|This is a golden opportunity for us.|這對我們是大好機會。
+~gold|黃金；金牌。
+~silver|銀（色的）。
+%金色的=70|絕佳的=30
+b金色的；絕佳的
+
+stamp|stæmp|n. 名詞／v. 動詞　複數 stamps　三態 stamp – stamped – stamped|郵票、印章、蓋章
+1郵票|I need a stamp for this letter.|這封信需要貼郵票。
+2蓋章（動詞）|They stamped my passport.|他們在我的護照上蓋章。
+~postage|郵資。
+~stand|站，拼字相似。
+%郵票=60|印章、蓋章=40
+b郵票；印章；蓋章
+
+envelope|ˈenvəloʊp|n. 名詞　複數 envelopes|信封
+1信封|Put the form in the envelope.|把表格放進信封。
+2sealed envelope 密封信封|Send the offer in a sealed envelope.|請用密封信封寄出報價。
+~develop|發展，拼字相似。
+~package|包裹。
+%信封=100
+b信封
+
+knife|naɪf|n. 名詞　複數 knives|刀子
+p k 不發音。
+1刀子|Be careful with that knife.|小心那把刀。
+2knife and fork 刀叉|Could I have a knife and fork?|可以給我一副刀叉嗎？
+g 複數 knives，f 變 v。
+~fork|叉子。
+~scissors|剪刀。
+%刀子=100
+b刀子
+
+biological|ˌbaɪəˈlɑːdʒɪkl|adj. 形容詞|生物（學）的
+1生物的|The lab does biological research.|這間實驗室做生物研究。
+2biological parents 親生父母|He met his biological parents.|他見到了親生父母。
+~biology|生物學。
+~chemical|化學的；化學物質。
+%生物（學）的=85|親生的=15
+b生物（學）的；親生的
+
+consume|kənˈsuːm|v. 動詞　三態 consume – consumed – consumed|消耗、吃（喝）
+1消耗|This machine consumes less power.|這台機器較省電。
+2吃、喝|Do not consume food in the library.|圖書館內禁止飲食。
+3time-consuming 耗時的|The process is time-consuming.|這個流程很耗時。
+~consumer|消費者。
+~assume|假設，拼字相似。
+%消耗=65|吃（喝）=35
+b消耗；吃（喝）
+
+luxury|ˈlʌkʃəri|n. 名詞／adj. 形容詞　複數 luxuries|奢華（的）、奢侈品
+1奢華的|They stayed at a luxury hotel.|他們住在豪華飯店。
+2奢侈品|A new car is a luxury for us.|新車對我們來說是奢侈品。
+~luxurious|奢華的，形容詞。
+~necessity|必需品，意思相對。
+%奢華（的）=70|奢侈品=30
+b奢華（的）；奢侈品
+
+weekly|ˈwiːkli|adj. 形容詞／adv. 副詞／n. 名詞|每週（的）
+1每週的|We have a weekly staff meeting.|我們每週有員工會議。
+2每週（副詞）|The list is updated weekly.|名單每週更新。
+~daily|每天（的）。
+~weakly|虛弱地，發音相同。
+%每週（的）=100
+b每週（的）
+
+wherever|werˈevər|conj. 連接詞／adv. 副詞|無論哪裡
+1無論哪裡|You can sit wherever you like.|你想坐哪裡都可以。
+2wherever possible 盡可能|Use recycled paper wherever possible.|請盡可能使用再生紙。
+~whenever|無論何時。
+~everywhere|到處。
+%無論哪裡=100
+b無論哪裡
+
+bite|baɪt|v. 動詞／n. 名詞　三態 bite – bit – bitten　複數 bites|咬、一口
+1咬|The dog won't bite.|這隻狗不會咬人。
+2grab a bite （簡單）吃點東西|Let's grab a bite to eat.|我們去簡單吃點東西吧。
+~byte|位元組，發音相同。
+~bit|一點點，拼字相似。
+%咬=70|一口=30
+b咬；一口（食物）
+
+printer|ˈprɪntər|n. 名詞　複數 printers|印表機、印刷廠
+1印表機|The printer is out of paper.|印表機沒紙了。
+2印刷廠|The brochures are at the printer's.|小冊子在印刷廠。
+~print|動詞「列印」。
+~copier|影印機。
+%印表機=85|印刷廠=15
+b印表機；印刷廠
+
+firstly|ˈfɜːrstli|adv. 副詞|首先
+1首先|Firstly, I'd like to thank everyone.|首先，我要感謝大家。
+2（列點說明）|Firstly, it's cheap; secondly, it's fast.|第一便宜，第二快速。
+g 美式常直接用 first。
+~secondly|其次。
+~at first|起初，意思不同。
+%首先=100
+b首先
+
+anxious|ˈæŋkʃəs|adj. 形容詞|焦慮的、渴望的
+1anxious about 為…焦慮|He is anxious about the interview.|他對面試感到焦慮。
+2anxious to 急著想|We are anxious to hear the results.|我們急著想知道結果。
+~anxiety|名詞「焦慮」。
+~eager|渴望的，沒有擔心的意思。
+%焦慮的=70|渴望的=30
+b焦慮的；渴望的
+
+adventure|ədˈventʃər|n. 名詞　複數 adventures|冒險
+1冒險|The trip was a real adventure.|這趟旅行真是一場冒險。
+2adventure tour 探險行程|The company offers adventure tours.|這家公司提供探險行程。
+~adventurous|愛冒險的。
+~venture|（有風險的）事業，拼字相似。
+%冒險=100
+b冒險
+
+fence|fens|n. 名詞／v. 動詞　複數 fences|圍欄
+1圍欄|Workers are painting the fence.|工人正在粉刷圍欄。
+2on the fence 猶豫不決|I'm still on the fence about the offer.|我對這個提議還猶豫不決。
+~defense|防禦，拼字相似。
+~gate|大門；登機門。
+%圍欄=100
+b圍欄；籬笆
+
+exhaust|ɪɡˈzɔːst|v. 動詞／n. 名詞　三態 exhaust – exhausted – exhausted|使筋疲力盡、用完、（汽車）廢氣
+1be exhausted 筋疲力盡|I was exhausted after the trip.|旅行後我筋疲力盡。
+2用完|We have exhausted our budget.|我們的預算已經用完了。
+3廢氣（名詞）|Car exhaust pollutes the air.|汽車廢氣污染空氣。
+~exhausting|（事情）累人的。
+~exhibit|展出，拼字相似。
+%使筋疲力盡=50|用完=30|廢氣=20
+b使筋疲力盡；用完；（汽車）廢氣
+
+attraction|əˈtrækʃn|n. 名詞　複數 attractions|景點、吸引力
+1景點|The tower is a popular tourist attraction.|這座塔是熱門觀光景點。
+2吸引力|High pay is the main attraction of the job.|高薪是這份工作的主要吸引力。
+~attract|動詞「吸引」。
+~attractive|有吸引力的。
+%景點=55|吸引力=45
+b景點；吸引力
+
+ocean|ˈoʊʃn|n. 名詞　複數 oceans|海洋
+1海洋|Our room has an ocean view.|我們的房間看得到海。
+2the Pacific Ocean 太平洋|The ship crossed the Pacific Ocean.|這艘船橫越太平洋。
+~sea|海，範圍較小。
+~oceanfront|海濱的。
+%海洋=100
+b海洋
+
+quietly|ˈkwaɪətli|adv. 副詞|安靜地
+1安靜地|Please close the door quietly.|請輕聲關門。
+2小聲地|They were talking quietly.|他們正小聲交談。
+~quiet|安靜的，形容詞。
+~quite|相當，拼字相似。
+%安靜地=100
+b安靜地
+
+castle|ˈkæsl|n. 名詞　複數 castles|城堡
+p t 不發音。
+1城堡|The tour includes a visit to an old castle.|行程包含參觀一座古堡。
+2sand castle 沙堡|The children built a sand castle.|孩子們堆了一座沙堡。
+~palace|宮殿。
+~cattle|牛（總稱），拼字相似。
+%城堡=100
+b城堡
+
+veteran|ˈvetərən|n. 名詞／adj. 形容詞　複數 veterans|退伍軍人、資深人士
+1退伍軍人|Veterans get in free today.|退伍軍人今天免費入場。
+2資深的|She is a veteran reporter.|她是資深記者。
+~veterinarian|獸醫，拼字相似。
+~beginner|新手，意思相對。
+%退伍軍人=65|資深人士=35
+b退伍軍人；資深人士
+
+reflection|rɪˈflekʃn|n. 名詞　複數 reflections|倒影、反映、深思
+1倒影|You can see the reflection of the trees in the lake.|湖面上看得到樹的倒影。
+2反映|The price is a reflection of quality.|價格反映品質。
+3深思|After some reflection, he took the job.|深思後，他接下了那份工作。
+~reflect|動詞「反映；反射」。
+~affection|喜愛，拼字相似。
+%反映=45|倒影=30|深思=25
+b倒影；反映；深思
+
+nerve|nɜːrv|n. 名詞　複數 nerves|神經、膽量、緊張
+1get on one's nerves 惹人心煩|The noise gets on my nerves.|那噪音讓我心煩。
+2膽量|It takes nerve to speak in public.|公開演說需要膽量。
+3神經|He has nerve damage in his hand.|他手部神經受損。
+~nervous|緊張的，形容詞。
+~serve|服務，拼字相似。
+%神經=50|緊張、心煩=30|膽量=20
+b神經；膽量；緊張（nerves）
+
+determination|dɪˌtɜːrmɪˈneɪʃn|n. 名詞|決心、判定
+1決心|Her determination led to success.|她的決心帶來成功。
+2判定|We will make a final determination next week.|我們下週會做最後判定。
+~determine|動詞「決定；查明」。
+~determined|有決心的。
+%決心=70|判定=30
+b決心；判定
+
+altogether|ˌɔːltəˈɡeðər|adv. 副詞|完全、總共
+1總共|There were 50 guests altogether.|總共有五十位賓客。
+2完全|The old model was dropped altogether.|舊款已完全停產。
+~all together|大家一起，兩個字。
+~completely|完全地。
+%完全=60|總共=40
+b完全；總共
+
+fiction|ˈfɪkʃn|n. 名詞（不可數）|小說、虛構
+1小說|She writes fiction for young adults.|她為青少年寫小說。
+2science fiction 科幻小說|He loves science fiction.|他熱愛科幻小說。
+~nonfiction|非虛構作品，是反義字。
+~function|功能，拼字相似。
+%小說=80|虛構=20
+b小說；虛構
+
+carpet|ˈkɑːrpɪt|n. 名詞／v. 動詞　複數 carpets|地毯
+1地毯|We need to clean the carpet.|我們得清洗地毯。
+2red carpet 紅毯|The actors walked the red carpet.|演員們走紅毯。
+~rug|小地毯（不鋪滿整間）。
+~carpenter|木匠，拼字相似。
+%地毯=100
+b地毯
+
+cluster|ˈklʌstər|n. 名詞／v. 動詞　複數 clusters　三態 cluster – clustered – clustered|一群、聚集
+1a cluster of 一群|There is a cluster of shops near the station.|車站附近有一群商店。
+2聚集（動詞）|People clustered around the screen.|人們聚集在螢幕周圍。
+~group|群、組，日常用語。
+~customer|顧客，拼字相似。
+%一群=75|聚集=25
+b一群；聚集
+
+confusion|kənˈfjuːʒn|n. 名詞|困惑、混淆
+1混淆|We apologize for any confusion.|若造成混淆，我們深感抱歉。
+2cause confusion 造成混亂|The new schedule caused confusion.|新時刻表造成了混亂。
+~confuse|動詞「使困惑」。
+~conclusion|結論，拼字相似。
+%困惑、混淆=100
+b困惑；混淆；混亂
+
+hurry|ˈhɜːri|v. 動詞／n. 名詞　三態 hurry – hurried – hurried|趕快、匆忙
+1Hurry up! 快點|Hurry up, or we'll miss the bus.|快點，不然我們會錯過公車。
+2in a hurry 趕時間|Sorry, I'm in a hurry.|抱歉，我趕時間。
+~rush|匆忙；尖峰。
+~hungry|飢餓的，拼字相似。
+%趕快=60|匆忙=40
+b趕快；匆忙
+
+logic|ˈlɑːdʒɪk|n. 名詞（不可數）|邏輯
+1邏輯|I don't understand the logic behind this rule.|我不懂這條規定背後的邏輯。
+2follow the logic 理解道理|I can follow your logic.|我懂你的道理。
+~logical|合邏輯的，形容詞。
+~logo|商標圖案，拼字相似。
+%邏輯=100
+b邏輯
+
+controversial|ˌkɑːntrəˈvɜːrʃl|adj. 形容詞|有爭議的
+1有爭議的|The new policy is controversial.|新政策有爭議。
+2controversial topic 爭議話題|He avoided controversial topics.|他避開有爭議的話題。
+~controversy|名詞「爭議」。
+~commercial|商業的；廣告，字尾相同。
+%有爭議的=100
+b有爭議的
+
+raw|rɔː|adj. 形容詞|生的、未加工的
+1raw materials 原料|The cost of raw materials has risen.|原料成本上漲了。
+2生的|Some people don't eat raw fish.|有些人不吃生魚。
+~row|排；划船，拼字相似。
+~cooked|煮熟的，意思相對。
+%未加工的=60|生的=40
+b生的；未加工的
+
+grammar|ˈɡræmər|n. 名詞（不可數）|文法
+1文法|Please check my grammar.|請幫我檢查文法。
+2grammar mistake 文法錯誤|I found two grammar mistakes.|我發現兩個文法錯誤。
+g 字尾是 -ar，不是 -er。
+~vocabulary|字彙。
+~grandma|奶奶、外婆，拼字相似。
+%文法=100
+b文法
+
+hint|hɪnt|n. 名詞／v. 動詞　複數 hints　三態 hint – hinted – hinted|提示、暗示
+1提示|Can you give me a hint?|可以給我一點提示嗎？
+2hint at 暗示（動詞）|He hinted at a possible raise.|他暗示可能會加薪。
+~tip|訣竅；小費。
+~clue|線索。
+%提示=70|暗示=30
+b提示；暗示
+
+hook|hʊk|n. 名詞／v. 動詞　複數 hooks　三態 hook – hooked – hooked|鉤子、掛上（接上）
+1鉤子|Hang your coat on the hook.|把外套掛在鉤子上。
+2hook up 連接（機器）|He hooked up the printer.|他接好了印表機。
+~hanger|衣架。
+~book|書；預訂，拼字相似。
+%鉤子=65|掛上、接上=35
+b鉤子；掛上；接上
+
+bell|bel|n. 名詞　複數 bells|鈴、鐘
+1鈴|Please ring the bell for service.|需要服務請按鈴。
+2ring a bell 聽起來耳熟|That name rings a bell.|那個名字聽起來很耳熟。
+~doorbell|門鈴。
+~ball|球，拼字相似。
+%鈴、鐘=100
+b鈴；鐘
+
+liquid|ˈlɪkwɪd|n. 名詞／adj. 形容詞　複數 liquids|液體（的）
+1液體|You can't bring liquids on the plane.|不能帶液體上飛機。
+2液態的|I prefer liquid soap.|我比較喜歡液體肥皂。
+~solid|固體（的），意思相對。
+~fluid|流體。
+%液體（的）=100
+b液體（的）
+
+panic|ˈpænɪk|n. 名詞／v. 動詞　三態 panic – panicked – panicked　現在分詞 panicking|恐慌
+1恐慌（動詞）|Don't panic if the alarm rings.|警報響時不要驚慌。
+2in a panic 驚慌失措|He called me in a panic.|他驚慌地打給我。
+g 過去式和 -ing 要加 k：panicked、panicking。
+~fear|害怕、恐懼。
+~picnic|野餐，拼字相似。
+%恐慌=100
+b恐慌；驚慌
+
+uncle|ˈʌŋkl|n. 名詞　複數 uncles|叔叔、伯伯、舅舅、姑丈、姨丈
+1叔叔（伯伯、舅舅等）|My uncle owns a bakery.|我叔叔開麵包店。
+2Uncle + 名字|Uncle Ben is coming for dinner.|班叔叔要來吃晚餐。
+g 英文不分父系、母系。
+~aunt|阿姨、姑姑、嬸嬸等。
+~ankle|腳踝，拼字相似。
+%叔叔等男性長輩=100
+b叔叔；伯伯；舅舅；姑丈；姨丈
+
+rice|raɪs|n. 名詞（不可數）|米、飯
+1飯|The fish comes with rice.|這道魚附白飯。
+2a bowl of rice 一碗飯|I'd like a bowl of rice.|我想要一碗飯。
+g 不可數；數量用 a bowl / grain / bag of。
+~price|價格，拼字相似。
+~noodle|麵。
+%米、飯=100
+b米；飯
+
+slope|sloʊp|n. 名詞／v. 動詞　複數 slopes　三態 slope – sloped – sloped|斜坡、傾斜
+1斜坡|The house is on a steep slope.|房子在陡坡上。
+2ski slope 滑雪道|The ski slopes open at eight.|滑雪道八點開放。
+~hill|小山丘。
+~scope|範圍，拼字相似。
+%斜坡=85|傾斜=15
+b斜坡；傾斜
+
+happiness|ˈhæpinəs|n. 名詞（不可數）|快樂、幸福
+1幸福|Money can't buy happiness.|金錢買不到幸福。
+2快樂|Her face was full of happiness.|她滿臉喜悅。
+~happy|快樂的，形容詞。
+~joy|喜悅。
+%快樂、幸福=100
+b快樂；幸福
+
+genuine|ˈdʒenjuɪn|adj. 形容詞|真正的、真誠的
+1真正的|The bag is made of genuine leather.|這個包包是真皮的。
+2真誠的|She showed genuine interest in our work.|她真心對我們的工作感興趣。
+~fake|假的，是反義字。
+~genius|天才，拼字相似。
+%真正的=70|真誠的=30
+b真正的；真誠的
+
+vessel|ˈvesl|n. 名詞　複數 vessels|船、血管、容器
+1船|The vessel can carry 5,000 cars.|這艘船可載五千輛車。
+2blood vessel 血管|The drug opens the blood vessels.|這種藥能擴張血管。
+3容器|Pour the oil into a clean vessel.|把油倒進乾淨的容器。
+~ship|船，日常用語。
+~container|容器；貨櫃。
+%船=55|血管=35|容器=10
+b船；血管；容器
+
+verb|vɜːrb|n. 名詞　複數 verbs|動詞
+1動詞|This sentence has no verb.|這個句子沒有動詞。
+2phrasal verb 片語動詞|"Give up" is a phrasal verb.|give up 是片語動詞。
+~noun|名詞。
+~adverb|副詞，拼字相似。
+%動詞=100
+b動詞
+
+reckon|ˈrekən|v. 動詞　三態 reckon – reckoned – reckoned|認為、估計
+1認為|I reckon we'll be late.|我看我們會遲到。
+2估計|The cost is reckoned to be about 500 dollars.|費用估計約五百美元。
+g 口語，英式較常用。
+~think|認為，日常用語。
+~recognize|認出，拼字相似。
+%認為=75|估計=25
+b認為；估計
+
+silly|ˈsɪli|adj. 形容詞　比較級 sillier – silliest|傻的、可笑的
+1傻的|I made a silly mistake.|我犯了個傻錯。
+2可笑的|This may sound silly, but it works.|這聽起來可能很傻，但很有效。
+~stupid|愚蠢的，語氣較重。
+~serious|嚴肅的，意思相對。
+%傻的=100
+b傻的；可笑的
+
+harbor|ˈhɑːrbər|n. 名詞／v. 動詞　複數 harbors　三態 harbor – harbored – harbored|港灣、心懷
+1港灣|Boats are docked in the harbor.|船停靠在港灣裡。
+2心懷（情緒）（動詞）|He harbored doubts about the plan.|他對計畫心存疑慮。
+g 英式拼法 harbour。
+~port|港口，著重貨運。
+~labor|勞動，拼字相似。
+%港灣=85|心懷=15
+b港灣；心懷（情緒）
+
+comedy|ˈkɑːmədi|n. 名詞　複數 comedies|喜劇
+1喜劇|We saw a comedy last night.|我們昨晚看了一部喜劇。
+2stand-up comedy 單口喜劇|The club has stand-up comedy on Fridays.|這間俱樂部週五有單口喜劇。
+~comedian|喜劇演員。
+~tragedy|悲劇，意思相對。
+%喜劇=100
+b喜劇
+
+chase|tʃeɪs|v. 動詞／n. 名詞　三態 chase – chased – chased　複數 chases|追逐
+1追逐|The dog is chasing a ball.|狗正在追球。
+2chase 人 for 向…催討|I had to chase him for the payment.|我得向他催款。
+~chaos|混亂，拼字相似。
+~case|案例；箱子，拼字相似。
+%追逐=100
+b追逐；追趕；催討
+
+storage|ˈstɔːrɪdʒ|n. 名詞（不可數）|儲存、存放空間
+1存放空間|The office needs more storage space.|辦公室需要更多儲物空間。
+2in storage 存放中|Our furniture is in storage.|我們的家具存放在倉庫。
+3（資料）儲存|The phone has 128 gigabytes of storage.|這支手機有 128GB 儲存空間。
+~store|動詞「儲存」；名詞「商店」。
+~shortage|短缺，拼字相似。
+%儲存、存放=100
+b儲存；存放空間
+
+universe|ˈjuːnɪvɜːrs|n. 名詞　複數 universes|宇宙
+1宇宙|How big is the universe?|宇宙有多大？
+2（作品的）世界觀|The two movies share the same universe.|這兩部電影有相同的世界觀。
+~universal|普遍的；通用的。
+~university|大學，拼字相似。
+%宇宙=100
+b宇宙
+
+horrible|ˈhɔːrəbl|adj. 形容詞|糟糕的、可怕的
+1糟糕的|The food was horrible.|食物糟透了。
+2可怕的|There was a horrible accident on the highway.|公路上發生可怕的事故。
+~terrible|糟糕的，意思相近。
+~horror|名詞「恐怖」。
+%糟糕的=65|可怕的=35
+b糟糕的；可怕的
+
+sheep|ʃiːp|n. 名詞　複數 sheep（同形）|綿羊
+1綿羊|The farm has 200 sheep.|這座農場有兩百隻羊。
+2count sheep 數羊（助眠）|I counted sheep but couldn't sleep.|我數羊還是睡不著。
+g 單複數同形。
+~ship|船，發音相似（短音 /ɪ/）。
+~goat|山羊。
+%綿羊=100
+b綿羊
+
+lover|ˈlʌvər|n. 名詞　複數 lovers|愛好者、情人
+1愛好者|This café is perfect for coffee lovers.|這家咖啡館很適合咖啡愛好者。
+2情人|The song is about two lovers.|這首歌講的是一對戀人。
+~love|愛；喜愛。
+~fan|粉絲；風扇。
+%情人=55|愛好者=45
+b愛好者；情人
+
+rat|ræt|n. 名詞　複數 rats|老鼠（大型）
+1老鼠|A rat ran across the street.|一隻老鼠跑過馬路。
+2the rat race 激烈的競爭生活|He left the rat race and moved to a farm.|他離開競爭激烈的生活，搬到農場。
+~mouse|（小）老鼠；滑鼠。
+~rate|費率；比率，拼字相似。
+%老鼠=100
+b老鼠（體型較大）
+
+portrait|ˈpɔːrtrət|n. 名詞　複數 portraits|肖像
+1肖像|A portrait of the founder hangs in the lobby.|創辦人的肖像掛在大廳。
+2portrait mode 直向、人像模式|Hold the phone in portrait mode.|請把手機拿成直向。
+~portray|動詞「描繪」。
+~landscape|風景；橫向。
+%肖像=85|直向=15
+b肖像；（版面）直向
+
+innocent|ˈɪnəsnt|adj. 形容詞|無辜的、天真的
+1無辜的|The court found him innocent.|法院判他無罪。
+2天真的|She asked an innocent question.|她問了一個天真的問題。
+~innocence|名詞「無辜；天真」。
+~guilty|有罪的，是反義字。
+%無辜的=70|天真的=30
+b無辜的；天真的
+
+supplement|ˈsʌplɪmənt|n. 名詞／v. 動詞　複數 supplements　三態 supplement – supplemented – supplemented|補充（品）、補充
+1營養補充品|He takes vitamin supplements.|他吃維他命補充品。
+2補充（動詞）|She teaches at night to supplement her income.|她晚上教書來補貼收入。
+~supply|供應，拼字相似。
+~complement|與…相輔相成，拼字相似。
+%補充（品）=70|補充（動詞）=30
+b補充（品）；補充
+
+adjustment|əˈdʒʌstmənt|n. 名詞　複數 adjustments|調整、適應
+1make adjustments 做調整|We made a few adjustments to the schedule.|我們對時程做了一些調整。
+2適應|Moving abroad was a big adjustment.|搬到國外需要很大的適應。
+~adjust|動詞「調整」。
+~change|改變。
+%調整=85|適應=15
+b調整；適應
+
+reasonably|ˈriːznəbli|adv. 副詞|合理地、相當
+1reasonably priced 價格合理的|The rooms are reasonably priced.|房價很合理。
+2相當|The test went reasonably well.|考試還算順利。
+~reasonable|合理的，形容詞。
+~fairly|相當；公平地。
+%合理地=55|相當=45
+b合理地；相當
+
+filter|ˈfɪltər|n. 名詞／v. 動詞　複數 filters　三態 filter – filtered – filtered|濾網、過濾
+1濾網|Change the air filter every six months.|每六個月更換空氣濾網。
+2過濾、篩選（動詞）|You can filter the results by price.|你可以依價格篩選結果。
+~folder|資料夾，拼字相似。
+~sort|排序；種類。
+%濾網=55|過濾=45
+b濾網；過濾；篩選
+
+flexible|ˈfleksəbl|adj. 形容詞|有彈性的
+1有彈性的|We offer flexible working hours.|我們提供彈性工時。
+2flexible about 對…有彈性|I'm flexible about the date.|日期我都可以配合。
+~flexibility|名詞「彈性」。
+~fixed|固定的，意思相對。
+%有彈性的=100
+b有彈性的
+
+abstract|ˈæbstrækt|adj. 形容詞／n. 名詞　複數 abstracts|抽象的、摘要
+1抽象的|The museum shows abstract art.|這間美術館展出抽象藝術。
+2（論文）摘要|Please send an abstract of your paper.|請寄上論文摘要。
+~concrete|具體的；混凝土，意思相對。
+~extract|提取，拼字相似。
+%抽象的=80|摘要=20
+b抽象的；（論文）摘要
+
+tent|tent|n. 名詞　複數 tents|帳篷
+1帳篷|They are putting up a tent.|他們正在搭帳篷。
+2（活動用）大帳篷|The party will be held in a tent.|派對將在帳篷裡舉行。
+~tenant|房客，拼字相似。
+~camp|露營；營地。
+%帳篷=100
+b帳篷
