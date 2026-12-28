@@ -522,20 +522,21 @@ function cardOf(src){const L=src.trim().split('\n'),[w,ipa,pos,main]=L[0].split(
 const loadRanks=()=>ranks??=fetch('lists.txt').then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{const g=n=>(t.match(new RegExp('^'+n+' (.+)$','m'))||[])[1].split(' ').map(x=>x.replace(/_/g,' ').toLowerCase());return{T:g('TSL'),N:g('NGSL')}}).catch(()=>{ranks=null;return null});
 const CLAIM=/（[^（）]*多益[^（）]*[考見][^（）]*）|，多益(?:也|更|最|很|極)?(?:常|必|愛|少|較常|較少)[考見](?=[，。；])/g;
 async function addRank(t){const L=await loadRanks(),w=(t.match(/^## +([A-Za-z][^\n（(]*)/m)||[])[1]?.trim().toLowerCase();if(!L||!w||!ratioOf(t))return t;
-  const at=a=>{for(const x of[w,w.replace(/s$/,'')]){const i=a.indexOf(x);if(i>=0)return i+1}return 0},i=at(L.T),j=at(L.N);
+  const at=a=>{for(const x of[w,w.replace(/s$/,''),...Object.keys(ALT).filter(k=>ALT[k]===w)]){const i=a.indexOf(x);if(i>=0)return i+1}return 0},i=at(L.T),j=at(L.N);
   const say=i?`多益字表 TSL 第 ${i} 名（共 ${L.T.length} 字，取自多益備考教材的統計）。`:j?`常用字表 NGSL 第 ${j} 名（共 ${L.N.length} 字）。這些字多益也會用到，所以多益字表 TSL 不重複列。`:/ /.test(w)?'公開字表只收單字，片語沒有排名。':'多益字表 TSL 和常用字表 NGSL 都沒有列這個字，可以晚點再背。';
   return t.replace(CLAIM,'').replace(/^## 字表排名\n[\s\S]*?(?=^## )/m,'').replace(/^## 多益比例/m,'## 字表排名\n'+say+'\n\n## 多益比例')}
+const ALT={cellphone:'cell phone','cell-phone':'cell phone',headquarter:'headquarters',pant:'pants',accustom:'accustomed',inexperience:'inexperienced',ebook:'e-book'}; // 字表或網路上的另一種寫法 → 卡片用的寫法
 function loadCards(){return ready??=fetch('cards.txt').then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{const c=new Map(),f=new Map();
   for(const src of t.split(/\n\s*\n/)){if(!src.trim())continue;const[w,,pos]=src.trim().split('\n')[0].split('|');c.set(w.trim().toLowerCase(),src);
     const flat=w.trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');if(flat!==w.trim().toLowerCase())f.set(flat,w.trim().toLowerCase());
     for(const x of (pos.match(/(?<![A-Za-z])[A-Za-z][A-Za-z'-]*(?![A-Za-z.'-])/g)||[]))if(x.length>2&&x!=='pro'&&!f.has(x.toLowerCase()))f.set(x.toLowerCase(),w.trim().toLowerCase())}
   return{c,f}}).catch(()=>{ready=null;return null})}
 async function builtin(q){const b=await loadCards();if(!b)return'';const all=q.toLowerCase().split(/\s*[,/]\s*/),find=x=>{if(b.c.has(x))return x;if(x==='overalls')return''; // 吊帶工作褲，不是 overall 的變化形
-   if(b.f.has(x))return b.f.get(x);
+   if(ALT[x]&&b.c.has(ALT[x]))return ALT[x];if(b.f.has(x))return b.f.get(x);
     const m=x.match(/^(.{3,}?)(ies|es|s|ied|ed|d|ing)$/);if(!m)return'';
     for(const[r,to]of[[/ies$|ied$/,'y'],[/(es|s|ed|ing)$/,''],[/(ed|ing|es)$/,'e'],[/s$/,''],[/(.)\1(ed|ing)$/,'$1']]){const y=x.replace(r,to);if(y!==x&&b.c.has(y))return y}return''};
   const w=find(all[0]);if(!w||all.some(x=>find(x)!==w))return'';
-  const odd=all.filter(x=>x!==w);return(odd.length?odd.join('、')+' 是 '+w+' 的變化形，同一個字，做一張卡就好。\n\n':'')+await addRank(cardOf(b.c.get(w)))}
+  const odd=all.filter(x=>x!==w);return(odd.length?odd.join('、')+(ALT[odd[0]]?' 請看 '+w+' 這張卡，做一張就好。':' 是 '+w+' 的變化形，同一個字，做一張卡就好。')+'\n\n':'')+await addRank(cardOf(b.c.get(w)))}
 
 /* ---------- 送出 ---------- */
 let pic=null;
