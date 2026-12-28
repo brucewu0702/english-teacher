@@ -392,7 +392,7 @@ function finish(ui,it,redo){for(const e of [ui.d,ui.a,ui.b])e.dataset.k=it.k;ui.
   if(r){
     const w=(it.a.match(/^## +([A-Za-z][^\n（(]*)/m)||[])[1];if(w)add('唸給我聽',()=>say(w))}
   if(redo)add('重新產生',redo);
-  const s=document.createElement('span');s.className='small';s.textContent=[it.m&&it.m+(isLite(it.m)?'（輕量模型）':''),it.s?it.s+' 秒':'',it.d?'已附字典資料（Wiktionary）':r?'沒查到字典資料':''].filter(Boolean).join('｜');
+  const s=document.createElement('span');s.className='small';s.textContent=[it.m&&it.m+(isLite(it.m)?'（輕量模型，'+(ratioOf(it.a)?'已校對，':'')+'下午 '+(resetHour()-12)+' 點後再查會用好模型重做）':''),it.s?it.s+' 秒':'',it.d?'已附字典資料（Wiktionary）':r?'沒查到字典資料':''].filter(Boolean).join('｜');
   const w=r&&(it.a.match(/^## +([A-Za-z][^\n（(]*)/m)||[])[1]?.trim();
   const more=w?[['更多例句',`「${w}」再給我 5 個多益情境的例句，附中文`],['多益怎麼考',`「${w}」在多益常怎麼考？給我常見搭配和容易錯的地方`],['出題考我',`用「${w}」出 3 題多益 Part 5 選擇題，先不要給答案`]]:[['說簡單一點','請用更簡單的方式再解釋一次'],['給我例句','針對剛剛的內容再給我 3 個例句，附中文']];
   for(const[t,p]of more)add(t,()=>run(p));ui.b.append(s)}
@@ -459,7 +459,7 @@ async function call(model,key,body,signal,onText){
   if(buf)eat(buf);
   if(!txt||(why&&why!=='STOP')){const e=Error('回答不完整（'+(why||'沒有內容')+'），請再試一次。');e.status=503;throw e}
   return txt}
-// 品質優先：只用較好的模型，輕量模型要使用者自己按才用。
+// 品質優先：先用較好的模型；都不能用時才自動改用輕量模型，並多花一次讓它自己校對。
 // 太久沒開始回答就同時問另一個同級的，誰先開口用誰。每多問一個就多用一次當天額度，所以最多同時 2 個，
 // 等多久依這個模型平常的速度決定（平均的 1.6 倍，介於 12 到 25 秒）
 const MAXLIVE=2,IDLE=45000,LIMIT=70000,isLite=x=>/lite/.test(x);
@@ -546,32 +546,35 @@ async function askSafe(...a){const[,signal,put,stage]=a;let tries=0,net=0;
     if(e instanceof TypeError&&hid&&!net++){await seen();put('');stage('連線中斷，自動重問');continue}
     if(!e.wait||e.wait>30||++tries>2)throw e;put('');
     const end=Date.now()+e.wait*1e3;while(Date.now()<end){if(signal.aborted)throw Error('已停止。');stage('Google 要求稍等，'+Math.ceil((end-Date.now())/1000)+' 秒後自動繼續');await new Promise(r=>setTimeout(r,400))}}}}
-async function run(q,o={}){const{img,force,lite,alone}=o;
+async function run(q,o={}){const{img,force,alone}=o;let lite=o.lite;
   if(ctl){toast('上一題還在回答，等它完成或按「停止」');return false}
   if(!ls.getItem('key')){openSet();return false}
   const n=norm(q),word=!img&&isWord(n),phrase=!img&&isPhrase(n)&&!/[?!？！]\s*$/.test(q),solo=word||alone,wk='w:'+n.toLowerCase(),T=turns;
   if((word||phrase)&&!force){const hit=items.find(x=>x.k===wk);if(hit&&!(isLite(hit.m||'')&&strongLeft())){show(n,hit);return true}}
-  const ui=bubble(q,img),my=ctl=new AbortController(),t0=Date.now();let stage='查字典',got=false,pre='';
+  const ui=bubble(q,img),my=ctl=new AbortController(),t0=Date.now();let stage='查字典',got=false,pre='',checking=false;
   const tick=()=>{if(got)return;if(!ui.a.querySelector('.wait')||ui.a.dataset.pre!==pre){ui.a.dataset.pre=pre;ui.a.innerHTML=(pre?md(pre,true):'')+'<p class="small wait"></p>'}
-    ui.a.querySelector('.wait').textContent=(pre?'字典速查，完整內容製作中｜':'')+stage+'… '+Math.round((Date.now()-t0)/1000)+' 秒'},clock=setInterval(tick,500);tick();$('go').textContent='停止';
+    ui.a.querySelector('.wait').textContent=(checking?'內容可以先看｜':pre?'字典速查，完整內容製作中｜':'')+stage+'… '+Math.round((Date.now()-t0)/1000)+' 秒'},clock=setInterval(tick,500);tick();$('go').textContent='停止';
   try{
     // 「單字」或「單字＋中文答案」才查字典
     const lead=img?null:n.match(/^([A-Za-z][A-Za-z'’-]*)(?=$|\s*[,/:：=]|\s*[\u4e00-\u9fff])/);
-    if(phrase||lead)quick(phrase?n:lead[1]).then(x=>{pre=x;if(ctl===my)tick()});
+    if(phrase||lead)quick(phrase?n:lead[1]).then(x=>{if(!checking){pre=x;if(ctl===my)tick()}});
     const d=phrase?await dict(n):lead?await dict(lead[1]):'';
     const parts=[];if(img){const[,mt,b]=img.match(/^data:(.*?);base64,(.*)$/);parts.push({inline_data:{mime_type:mt,data:b}})}
     const user={role:'user',parts:[...parts,{text:q||'請看圖片內容並依規則回答。'}]};
     const sent={role:'user',parts:[...user.parts]};if(d)sent.parts.push({text:'【字典資料，Wiktionary】\n'+d});
     const past=[...(solo?[]:T.slice(-12)),sent],put=x=>{got=!!x;if(x)ui.a.innerHTML=md(x);else tick()},x2=x=>{stage=x;tick()};
-    let{t,model}=await askSafe(past,my.signal,put,x2,lite);t=fixHant(t);const card=x=>/Anki 按鈕/.test(x)||!!ratioOf(x),bad=word||card(t)?flaws(t):'';
+    let first;try{first=await askSafe(past,my.signal,put,x2,lite)}
+    catch(e){if(!e.offer||my.signal.aborted)throw e;lite=true;put('');x2('好模型暫時不能用，改用輕量模型');first=await askSafe(past,my.signal,put,x2,true)}
+    let{t,model}=first;t=fixHant(t);const card=x=>/Anki 按鈕/.test(x)||!!ratioOf(x),bad=word||card(t)?flaws(t):'';
     if(bad){got=false;stage='卡片不完整，自動重做一次';tick();try{const n=await askSafe([...past,{role:'model',parts:[{text:t}]},{role:'user',parts:[{text:'這張卡不合格，問題：'+bad+'。請依規則重新輸出完整的一張卡，不要解釋。'}]}],my.signal,put,()=>{},lite);n.t=fixHant(n.t);if(flaws(n.t).length<=bad.length)({t,model}=n)}catch(e){if(my.signal.aborted)throw e}}
 
+    if(isLite(model)&&card(t)){got=false;stage='輕量模型校對中';pre=t;checking=true;tick();try{const n=await askSafe([...past,{role:'model',parts:[{text:t}]},{role:'user',parts:[{text:'請校對這張卡：逐項核對意思、詞性、三態、音標、例句是否真的用到該意思、中文是否自然、易混淆的差別是否說對，並以字典資料為準。改正所有錯誤，太籠統的地方寫具體，然後輸出完整的一張卡，格式不變，不要說明改了什麼。'}]}],my.signal,()=>{},()=>{},true);n.t=fixHant(n.t);if(card(n.t)&&flaws(n.t).length<=flaws(t).length)({t,model}=n)}catch(e){if(my.signal.aborted)throw e}}
     clearInterval(clock);const k=word||phrase&&card(t)?wk:o.k||'q:'+Date.now(),old=items.find(x=>x.k===k);
     const it={k,q:k===wk?n:q,a:fixRatio(fixSpelling(t.trim())),m:model,s:Math.round((Date.now()-t0)/1000),d:!!d,img:!!img,t:Date.now()};
     if(old)unshow(k,old.a,T,[ui.d,ui.a,ui.b]);finish(ui,it,()=>run(q,{img,force:true,k}));T.push(user,{role:'model',parts:[{text:it.a}]});await keep(it);return true;
   }catch(e){clearInterval(clock);const m=my.signal.aborted?'已停止。':e instanceof TypeError?'連不上網路，請檢查連線後再試。':e.message;
     ui.a.innerHTML=(pre?md(pre,true):'')+'<p class="err">'+esc(m)+'</p>';ui.b.textContent='';const b=document.createElement('button');b.textContent='再試一次';b.onclick=()=>{ui.d.remove();ui.a.remove();ui.b.remove();run(q,o)};ui.b.append(b);
-    if(e.offer){const l=b.cloneNode();l.textContent='先用輕量模型查（品質較差）';l.onclick=()=>{ui.d.remove();ui.a.remove();ui.b.remove();run(q,{...o,lite:true})};ui.b.append(l)}return false}
+    return false}
   finally{clearInterval(clock);if(ctl===my){ctl=null;$('go').textContent='送出'}}}
 $('ask').onsubmit=e=>{e.preventDefault();if(ctl){batch=0;ctl.abort();return}
   const q=$('in').value.trim();if(!q&&!pic)return;if(!ls.getItem('key')){openSet();return}
