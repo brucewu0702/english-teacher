@@ -25740,3 +25740,648 @@ scientist|ˈsaɪəntɪst|n. 名詞　複數 scientists|科學家
 ~scientific|科學的。
 %科學家=100
 b科學家
+
+route|ruːt|n. 名詞／v. 動詞　複數 routes　三態 route – routed – routed|路線
+p 也可唸 /raʊt/。
+1路線|This is the fastest route to the airport.|這是去機場最快的路線。
+2bus route 公車路線|The bus route has changed.|公車路線改了。
+~root|根，發音相同。
+~road|道路。
+%路線=100
+b路線
+
+bind|baɪnd|v. 動詞　三態 bind – bound – bound|綁、約束、裝訂
+1約束|The contract binds both sides.|這份合約對雙方都有約束力。
+2裝訂、綁|They bind the books by hand.|他們用手工裝訂書本。
+~binding|有約束力的；裝訂。
+~bound|前往…的；必定的。
+%約束=50|綁=35|裝訂=15
+b綁；約束；裝訂
+
+belong|bɪˈlɔːŋ|v. 動詞　三態 belong – belonged – belonged|屬於
+1belong to 屬於|This bag belongs to Amy.|這個包包是 Amy 的。
+2（東西）該放在|These files belong in the cabinet.|這些檔案應該放在櫃子裡。
+g 不用進行式，也不用被動；不說 is belonged to。
+~belongings|隨身物品，固定用複數。
+~own|擁有。
+%屬於=100
+b屬於
+
+taste|teɪst|v. 動詞／n. 名詞　三態 taste – tasted – tasted　複數 tastes|嚐起來、味道、品味
+1嚐起來（動詞）|This soup tastes good.|這湯很好喝。
+2味道|I don't like the taste of it.|我不喜歡它的味道。
+3品味|She has good taste in clothes.|她穿衣服很有品味。
+g 後面接形容詞：tastes good，不說 tastes well。
+~tasty|好吃的。
+~test|測驗，拼字相似。
+%嚐起來=50|味道=30|品味=20
+b嚐起來；味道；品味
+
+tonight|təˈnaɪt|adv. 副詞／n. 名詞|今晚
+1今晚|I'm busy tonight.|我今晚很忙。
+2tonight's 今晚的|Tonight's show is sold out.|今晚的表演票賣完了。
+g 前面不加介系詞。
+~last night|昨晚。
+~night|夜晚。
+%今晚=100
+b今晚
+
+fashion|ˈfæʃn|n. 名詞／v. 動詞　複數 fashions|時尚、流行
+1時尚|She works in the fashion industry.|她在時尚業工作。
+2in fashion 流行|Short hair is in fashion.|現在流行短髮。
+3fashion show 時裝秀|The fashion show starts at eight.|時裝秀八點開始。
+~fashionable|時髦的。
+~style|風格；款式。
+%時尚=95|方式=5
+b時尚；流行
+
+danger|ˈdeɪndʒər|n. 名詞　複數 dangers|危險
+1危險|There is a danger of fire.|有火災的危險。
+2in danger of 有…的危險|The store is in danger of closing.|這家店面臨關門的危機。
+~dangerous|危險的，形容詞。
+~risk|風險。
+%危險=100
+b危險
+
+bomb|bɑːm|n. 名詞／v. 動詞　複數 bombs　三態 bomb – bombed – bombed|炸彈
+p 字尾 b 不發音。
+1炸彈|The police found a bomb.|警方發現一枚炸彈。
+2轟炸（動詞）|The city was bombed during the war.|這座城市在戰時遭到轟炸。
+~tomb|墳墓，拼字相似。
+~boom|繁榮，拼字相似。
+%炸彈=85|轟炸=15
+b炸彈
+
+army|ˈɑːrmi|n. 名詞　複數 armies|軍隊、陸軍
+1軍隊、陸軍|He was in the army for two years.|他當過兩年兵。
+2an army of 一大群|An army of workers cleaned the park.|一大群工人清理了公園。
+~arm|手臂。
+~military|軍事的；軍隊。
+%軍隊=100
+b軍隊；陸軍
+
+dangerous|ˈdeɪndʒərəs|adj. 形容詞|危險的
+1危險的|This road is dangerous at night.|這條路晚上很危險。
+2it is dangerous to 做…很危險|It is dangerous to swim here.|在這裡游泳很危險。
+~danger|名詞「危險」。
+~hazardous|危害的，用於物質或環境。
+%危險的=100
+b危險的
+
+decrease|dɪˈkriːs|v. 動詞／n. 名詞　三態 decrease – decreased – decreased　複數 decreases|減少
+p 動詞重音在後 /dɪˈkriːs/；名詞重音在前 /ˈdiːkriːs/。
+1減少（動詞）|Sales decreased by ten percent.|業績減少了一成。
+2decrease in …的減少（名詞）|There was a decrease in costs.|成本降低了。
+~increase|增加，是反義字。
+~reduce|使減少，後面接受詞。
+%減少（動詞）=60|減少（名詞）=40
+b減少
+
+hurt|hɜːrt|v. 動詞／adj. 形容詞　三態 hurt – hurt – hurt|受傷、疼痛、損害
+1疼痛|My back hurts.|我背痛。
+2弄傷|He hurt his leg at work.|他上班時傷到腿。
+3損害|Bad reviews can hurt sales.|負評會影響業績。
+g 三態同形。
+~injure|使受傷，較正式。
+~heart|心，拼字相似。
+%受傷=50|疼痛=35|損害=15
+b受傷；疼痛；損害
+
+council|ˈkaʊnsl|n. 名詞　複數 councils|議會、委員會
+1市議會|The city council approved the plan.|市議會核准了計畫。
+2council member 議員|She is a city council member.|她是市議員。
+~counsel|建議、輔導；律師，發音相同。
+~committee|委員會。
+%議會=90|委員會=10
+b議會；委員會
+
+editor|ˈedɪtər|n. 名詞　複數 editors|編輯
+1編輯|She is an editor at a magazine.|她是雜誌編輯。
+2letter to the editor 讀者投書|He wrote a letter to the editor.|他寫了一封讀者投書。
+~edit|動詞「編輯」。
+~edition|版本。
+%編輯=100
+b編輯
+
+normally|ˈnɔːrməli|adv. 副詞|通常
+1通常|Delivery normally takes three days.|送貨通常需要三天。
+2正常地|The machine is working normally again.|機器又恢復正常運作了。
+~normal|正常的，形容詞。
+~usually|通常。
+%通常=85|正常地=15
+b通常；正常地
+
+sight|saɪt|n. 名詞　複數 sights|視力、景象、景點
+1（用複數）名勝|We saw the sights of the city.|我們參觀了城裡的名勝。
+2視線|The bus is out of sight.|公車已看不見了。
+3at first sight 乍看之下|It looks easy at first sight.|乍看之下很簡單。
+~sightseeing|觀光。
+~site|地點；網站，發音相同。
+%視力、視線=60|景象、名勝=40
+b視力；視線；景象；名勝
+
+gift|ɡɪft|n. 名詞　複數 gifts|禮物、天賦
+1禮物|She bought a gift for her boss.|她買了禮物給老闆。
+2gift card 禮物卡|You can pay with a gift card.|您可以用禮物卡付款。
+3天賦|He has a gift for music.|他有音樂天賦。
+~present|禮物。
+~lift|舉起，拼字相似。
+%禮物=90|天賦=10
+b禮物；天賦
+
+delivery|dɪˈlɪvəri|n. 名詞　複數 deliveries|送貨
+1送貨|Delivery is free for orders over 50 dollars.|訂單滿五十美元免運費。
+2delivery date 送達日期|What is the delivery date?|送達日期是哪天？
+3貨物|We got a delivery this morning.|今天早上有貨送到。
+~deliver|動詞「遞送」。
+~discovery|發現，字尾相似。
+%送貨=100
+b送貨；遞送
+
+deny|dɪˈnaɪ|v. 動詞　三態 deny – denied – denied|否認、拒絕給予
+1否認|He denied the story.|他否認了這件事。
+2拒絕（給予）|The bank denied his loan request.|銀行拒絕了他的貸款申請。
+g 後面接 V-ing：deny taking the money，不接 to + 動詞。
+~refuse|拒絕（做某事），接 to + 動詞。
+~denial|名詞「否認」。
+%否認=70|拒絕給予=30
+b否認；拒絕（給予）
+
+guest|ɡest|n. 名詞　複數 guests|客人、房客
+1客人|We are expecting 50 guests.|我們預計有五十位客人。
+2（飯店）房客|Hotel guests can use the gym.|飯店房客可以使用健身房。
+3guest speaker 特邀講者|Our guest speaker is a famous writer.|我們的特邀講者是知名作家。
+~host|主人，是相對的字。
+~guess|猜，拼字相似。
+%客人=100
+b客人；房客；賓客
+
+anybody|ˈenibɑːdi|pron. 代名詞|任何人
+1任何人（問句、否定句）|Is anybody home?|有人在家嗎？
+2任何人都（肯定句）|Anybody can join.|任何人都可以參加。
+g 當單數用。
+~anyone|任何人，意思相同。
+~nobody|沒有人。
+%任何人=100
+b任何人
+
+bedroom|ˈbedruːm|n. 名詞　複數 bedrooms|臥室
+1臥室|The house has three bedrooms.|這棟房子有三間臥室。
+2two-bedroom apartment 兩房公寓|We are looking for a two-bedroom apartment.|我們在找兩房的公寓。
+~bathroom|浴室；洗手間。
+~living room|客廳。
+%臥室=100
+b臥室
+
+quote|kwoʊt|n. 名詞／v. 動詞　複數 quotes　三態 quote – quoted – quoted|報價、引用
+1報價（名詞）|Could you send me a price quote?|可以給我報價嗎？
+2報價（動詞）|They quoted us 500 dollars.|他們向我們報價五百美元。
+3引用（的話）|The article used a quote from our manager.|這篇文章引用了我們經理的話。
+~quota|配額，拼字相似。
+~estimate|估價（金額較不確定）。
+%報價=65|引用=35
+b報價；引用
+
+climb|klaɪm|v. 動詞／n. 名詞　三態 climb – climbed – climbed　複數 climbs|爬、攀升
+p b 不發音。
+1爬|He is climbing a ladder.|他正在爬梯子。
+2攀升|Prices continue to climb.|價格持續攀升。
+~climate|氣候，拼字相似。
+~crime|犯罪，發音相似。
+%爬=80|攀升=20
+b爬；攀升
+
+basically|ˈbeɪsɪkli|adv. 副詞|基本上
+1基本上|The two plans are basically the same.|兩個計畫基本上一樣。
+2（放句首）|Basically, we need more staff.|基本上，我們需要更多人手。
+~basic|基本的，形容詞。
+~generally|通常；大致上。
+%基本上=100
+b基本上
+
+violence|ˈvaɪələns|n. 名詞（不可數）|暴力
+1暴力|The film has a lot of violence.|這部電影有很多暴力畫面。
+2act of violence 暴力行為|We do not accept any act of violence.|我們不接受任何暴力行為。
+~violent|暴力的，形容詞。
+~violin|小提琴，拼字相似。
+%暴力=100
+b暴力
+
+minister|ˈmɪnɪstər|n. 名詞　複數 ministers|部長、牧師
+1部長|The minister of education will speak.|教育部長將致詞。
+2prime minister 首相、總理|The prime minister visited the factory.|首相參觀了這家工廠。
+~ministry|（政府）部。
+~administer|管理，拼字相似。
+%部長=90|牧師=10
+b部長；牧師
+
+mainly|ˈmeɪnli|adv. 副詞|主要地
+1主要地|We mainly sell books.|我們主要賣書。
+2mainly because 主要是因為|I like it mainly because it is cheap.|我喜歡它，主要是因為便宜。
+~main|主要的，形容詞。
+~mostly|大多。
+%主要地=100
+b主要地
+
+mouth|maʊθ|n. 名詞　複數 mouths|嘴巴
+1嘴巴|Open your mouth, please.|請張開嘴巴。
+2word of mouth 口耳相傳|We get most customers by word of mouth.|我們大多數客人是靠口碑來的。
+~month|月，拼字相似。
+~tooth|牙齒。
+%嘴巴=100
+b嘴巴
+
+noise|nɔɪz|n. 名詞　複數 noises|噪音、聲音
+1噪音|The machine makes a lot of noise.|這台機器噪音很大。
+2noise complaint 噪音投訴|The hotel received a noise complaint.|飯店收到噪音投訴。
+~noisy|吵鬧的，形容詞。
+~nose|鼻子，拼字相似。
+%噪音=100
+b噪音；聲音
+
+manner|ˈmænər|n. 名詞　複數 manners|方式、禮貌（manners）
+1in a … manner 以…的方式|Please answer in a professional manner.|請以專業的方式回答。
+2in a timely manner 及時地|Reply to customers in a timely manner.|請及時回覆顧客。
+3禮貌（用複數）|He has good manners.|他很有禮貌。
+~manager|經理，拼字相似。
+~way|方式，日常用語。
+%方式=70|禮貌=30
+b方式；禮貌（manners）
+
+gun|ɡʌn|n. 名詞　複數 guns|槍
+1槍|The guard carries a gun.|這名警衛帶槍。
+2gun control 槍枝管制|They talked about gun control.|他們談論槍枝管制。
+~weapon|武器。
+~gum|口香糖，拼字相似。
+%槍=100
+b槍
+
+square|skwer|n. 名詞／adj. 形容詞　複數 squares|正方形、廣場、平方的
+1廣場|There is a market in the town square.|城鎮廣場上有市集。
+2square feet 平方英尺|The office is 2,000 square feet.|這間辦公室有兩千平方英尺。
+3正方形（的）|The table is square.|這張桌子是方的。
+~circle|圓形。
+~scare|驚嚇，發音相似。
+%平方的=40|廣場=35|正方形=25
+b正方形；廣場；平方的
+
+occasion|əˈkeɪʒn|n. 名詞　複數 occasions|場合、（特別的）活動
+1場合|This dress is perfect for special occasions.|這件洋裝很適合特別場合。
+2on several occasions 好幾次|I have met her on several occasions.|我見過她好幾次。
+~occasionally|副詞「偶爾」。
+~event|活動。
+%場合=75|次、時候=25
+b場合；時機；（特別的）活動
+
+familiar|fəˈmɪliər|adj. 形容詞|熟悉的
+1familiar with 熟悉…|Are you familiar with this software?|你熟悉這套軟體嗎？
+2familiar to 對某人來說熟悉|Her name is familiar to me.|我對她的名字有印象。
+g 人 + be familiar with + 事物；事物 + be familiar to + 人。
+~unfamiliar|不熟悉的，是反義字。
+~family|家庭，拼字相似。
+%熟悉的=100
+b熟悉的
+
+ignore|ɪɡˈnɔːr|v. 動詞　三態 ignore – ignored – ignored|忽視、不理會
+1不理會|Please ignore my last email.|請不用理會我上一封信。
+2忽視|Don't ignore the warning signs.|別忽視警告標示。
+~ignorant|無知的。
+~neglect|疏忽（該做的事）。
+%忽視=100
+b忽視；不理會
+
+destroy|dɪˈstrɔɪ|v. 動詞　三態 destroy – destroyed – destroyed|摧毀、銷毀
+1摧毀|The fire destroyed the building.|大火燒毀了這棟建築。
+2銷毀（文件）|Old documents must be destroyed.|舊文件必須銷毀。
+~damage|損壞（還能修）。
+~destruction|名詞「破壞」。
+%摧毀=100
+b摧毀；銷毀
+
+affair|əˈfer|n. 名詞　複數 affairs|事務、活動
+1事務|She works in public affairs.|她從事公共事務工作。
+2（社交）活動|The dinner was a formal affair.|那是一場正式的晚宴。
+g 指男女關係時，have an affair 是「有外遇」。
+~fair|公平的；展覽會，拼字相似。
+~matter|事情。
+%事務=65|外遇=20|活動=15
+b事務；活動
+
+civil|ˈsɪvl|adj. 形容詞|公民的、民事的、客氣的
+1civil engineer 土木工程師|He is a civil engineer.|他是土木工程師。
+2公民的|The group works for civil rights.|這個團體為公民權利努力。
+3客氣的|Please keep the discussion civil.|討論時請保持禮貌。
+~civilian|平民。
+~citizen|公民。
+%公民的=60|土木（工程）=30|客氣的=10
+b公民的；民事的；客氣的
+
+locate|ˈloʊkeɪt|v. 動詞　三態 locate – located – located|使位於、找到（位置）
+1be located 位於|The office is located on the third floor.|辦公室位於三樓。
+2找到位置|We could not locate your order.|我們找不到您的訂單。
+~location|名詞「地點」。
+~local|當地的，拼字相似。
+%位於=75|找到=25
+b使位於（be located）；找到（位置）
+
+citizen|ˈsɪtɪzn|n. 名詞　複數 citizens|公民、市民
+1公民|She became a Canadian citizen.|她成為加拿大公民。
+2senior citizen 年長者|Senior citizens get a discount.|年長者享有折扣。
+~resident|居民（住在當地的人）。
+~citizenship|公民身分。
+%公民=100
+b公民；市民
+
+temperature|ˈtemprətʃər|n. 名詞　複數 temperatures|溫度、體溫
+1溫度|The temperature will drop tonight.|今晚溫度會下降。
+2room temperature 室溫|Serve the wine at room temperature.|這款酒請在室溫下飲用。
+3take one's temperature 量體溫|The nurse took my temperature.|護理師替我量體溫。
+~temporary|暫時的，拼字相似。
+~thermometer|溫度計。
+%溫度=90|體溫=10
+b溫度；體溫
+
+gold|ɡoʊld|n. 名詞／adj. 形容詞|黃金、金色的
+1黃金|The ring is made of gold.|這枚戒指是黃金做的。
+2金色的|She wore a gold dress.|她穿著金色洋裝。
+3gold medal 金牌|He won a gold medal.|他得了金牌。
+~golden|金色的；黃金般的。
+~cold|冷的，拼字相似。
+%黃金=75|金色的=25
+b黃金；金色的
+
+domestic|dəˈmestɪk|adj. 形容詞|國內的、家庭的
+1國內的|Domestic flights leave from Terminal 1.|國內線從第一航廈起飛。
+2家庭的|We sell small domestic appliances.|我們販售小型家用電器。
+~international|國際的，和「國內的」相對。
+~foreign|外國的。
+%國內的=75|家庭的=25
+b國內的；家庭的
+
+load|loʊd|v. 動詞／n. 名詞　三態 load – loaded – loaded　複數 loads|裝載、貨物、大量
+1裝載（動詞）|They are loading the truck.|他們正在把貨裝上卡車。
+2一車、貨物（名詞）|The truck is carrying a load of wood.|卡車載著一車木材。
+3loads of 大量（口語）|We have loads of time.|我們時間很多。
+~unload|卸貨，是反義字。
+~road|道路，發音相似。
+%裝載=60|貨物=30|大量=10
+b裝載；貨物；大量（loads of）
+
+belief|bɪˈliːf|n. 名詞　複數 beliefs|信念、相信
+1信念|He has strong beliefs.|他有堅定的信念。
+2belief in 對…的相信|Her belief in the team never changed.|她對團隊的信心從未改變。
+~believe|動詞「相信」。
+~relief|鬆一口氣，拼字相似。
+%信念=100
+b信念；相信
+
+troop|truːp|n. 名詞　複數 troops|軍隊、一群
+1軍隊（用複數）|The troops returned home.|部隊返回了家鄉。
+2一群|A troop of children came into the museum.|一群孩子走進博物館。
+~group|團體，拼字相似。
+~soldier|士兵（個人）。
+%軍隊=95|一群=5
+b軍隊（troops）；一群
+
+technical|ˈteknɪkl|adj. 形容詞|技術的
+1技術的|We are having technical problems.|我們遇到技術問題。
+2technical support 技術支援|Please call technical support.|請致電技術支援部門。
+~technician|技術人員。
+~technique|技巧。
+%技術的=100
+b技術的；專業技術的
+
+remind|rɪˈmaɪnd|v. 動詞　三態 remind – reminded – reminded|提醒、使想起
+1remind 人 to 提醒某人去做|Please remind me to call him.|請提醒我打電話給他。
+2remind 人 of 使某人想起|This song reminds me of home.|這首歌讓我想起家鄉。
+~reminder|名詞「提醒（通知）」。
+~remember|記得（自己記得）。
+%提醒=70|使想起=30
+b提醒；使想起
+
+arrangement|əˈreɪndʒmənt|n. 名詞　複數 arrangements|安排、擺設
+1make arrangements 做安排|I will make arrangements for your trip.|我會安排您的行程。
+2seating arrangement 座位安排|Who is in charge of the seating arrangement?|誰負責安排座位？
+3flower arrangement 插花|She makes beautiful flower arrangements.|她插的花很美。
+~arrange|動詞「安排」。
+~agreement|協議，拼字相似。
+%安排=85|擺設=15
+b安排；擺設
+
+skin|skɪn|n. 名詞　複數 skins|皮膚、（水果的）皮
+1皮膚|This cream is good for dry skin.|這款乳霜適合乾燥肌膚。
+2果皮|You can eat the skin of an apple.|蘋果皮可以吃。
+~thin|薄的；瘦的，拼字相似。
+~skip|略過，拼字相似。
+%皮膚=92|果皮=8
+b皮膚；（水果的）皮
+
+prison|ˈprɪzn|n. 名詞　複數 prisons|監獄
+1監獄|The old prison is now a hotel.|舊監獄現在是一家飯店。
+2go to prison 入獄|He went to prison for two years.|他入獄兩年。
+~prisoner|囚犯。
+~jail|（較短期的）看守所、監獄。
+%監獄=100
+b監獄
+
+switch|swɪtʃ|v. 動詞／n. 名詞　三態 switch – switched – switched　複數 switches|轉換、開關
+1switch to 改用|We switched to a new system.|我們改用新系統。
+2switch off / on 關／開|Please switch off the lights.|請關燈。
+3開關（名詞）|Where is the light switch?|電燈開關在哪裡？
+~stitch|縫，拼字相似。
+~exchange|交換。
+%轉換=60|開關=25|關、開=15
+b轉換；改用；開關
+
+acquire|əˈkwaɪər|v. 動詞　三態 acquire – acquired – acquired|取得、收購、學得
+1收購|The company acquired a smaller firm.|這家公司收購了一家較小的公司。
+2學得、取得|You will acquire new skills.|你會學到新技能。
+~acquisition|名詞「收購；取得」。
+~require|需要，拼字相似。
+%取得=55|收購=45
+b取得；收購；學得
+
+fairly|ˈferli|adv. 副詞|相當、公平地
+1相當|The test was fairly easy.|考試還算簡單。
+2公平地|All workers are treated fairly.|所有員工都受到公平對待。
+~fair|公平的；展覽會。
+~quite|相當。
+%相當=80|公平地=20
+b相當；公平地
+
+wood|wʊd|n. 名詞　複數 woods|木頭、樹林
+1木頭|The table is made of wood.|這張桌子是木頭做的。
+2樹林（用複數）|They walked in the woods.|他們在樹林裡散步。
+~wooden|木製的，形容詞。
+~would|（客氣）想要；會，發音相同。
+%木頭=80|樹林=20
+b木頭；樹林（woods）
+
+participate|pɑːrˈtɪsɪpeɪt|v. 動詞　三態 participate – participated – participated|參加
+1participate in 參加|Over 100 people participated in the event.|超過一百人參加活動。
+2participating 有參加的|The offer is only at participating stores.|優惠只在參加活動的門市適用。
+g 要加 in；attend 直接接受詞。
+~participant|參加者。
+~attend|出席。
+%參加=100
+b參加；參與
+
+tough|tʌf|adj. 形容詞　比較級 tougher – toughest|困難的、強硬的、堅韌的
+p gh 發 /f/ 音。
+1困難的|It was a tough decision.|那是艱難的決定。
+2強硬的|She is tough but fair.|她嚴格但公正。
+3（肉）老的、堅韌的|The meat is too tough.|這肉太老了。
+~though|雖然，拼字相似。
+~touch|觸摸，拼字相似。
+%困難的=60|強硬的=25|堅韌的=15
+b困難的；強硬的；堅韌的
+
+tear|ter|v. 動詞／n. 名詞　三態 tear – tore – torn　複數 tears|撕裂、眼淚
+p 動詞「撕」/ter/；名詞「眼淚」/tɪr/。
+1撕|Don't tear the paper.|別撕這張紙。
+2眼淚（名詞）|There were tears in her eyes.|她眼裡含著淚水。
+3wear and tear 磨損|The chair shows wear and tear.|這張椅子有使用磨損。
+~wear|穿，拼字相似。
+~tier|階層，拼字相似。
+%眼淚=50|撕裂=45|磨損=5
+b撕裂；眼淚
+
+representative|ˌreprɪˈzentətɪv|n. 名詞／adj. 形容詞　複數 representatives|代表、專員
+1sales representative 業務代表|A sales representative will call you.|業務代表會打電話給您。
+2customer service representative 客服專員|Please ask a customer service representative.|請詢問客服專員。
+3有代表性的（形容詞）|This photo is representative of her work.|這張照片能代表她的作品風格。
+g 字尾 -tive 但常當名詞（人）。
+~represent|動詞「代表」。
+~agent|代理人、專員。
+%代表、專員=95|有代表性的=5
+b代表；專員
+
+border|ˈbɔːrdər|n. 名詞／v. 動詞　複數 borders　三態 border – bordered – bordered|邊界、邊框、與…接壤
+1邊界|The town is near the border.|這座小鎮靠近邊界。
+2邊框|The card has a blue border.|這張卡片有藍色邊框。
+3與…接壤（動詞）|The park borders the river.|公園緊鄰河邊。
+~boarder|寄宿生，發音相同。
+~edge|邊緣。
+%邊界=80|邊框=10|接壤=10
+b邊界；邊框；與…接壤
+
+shake|ʃeɪk|v. 動詞／n. 名詞　三態 shake – shook – shaken　複數 shakes|搖動、握（手）
+1shake hands 握手|They are shaking hands.|他們正在握手。
+2搖動|Shake the bottle well.|請充分搖勻瓶子。
+3奶昔（名詞）|I'd like a chocolate shake.|我要一杯巧克力奶昔。
+~snake|蛇，拼字相似。
+~handshake|握手，名詞。
+%搖動=55|握手=40|奶昔=5
+b搖動；握（手）
+
+assessment|əˈsesmənt|n. 名詞　複數 assessments|評估
+1評估|We need an assessment of the damage.|我們需要評估損害。
+2risk assessment 風險評估|He did a risk assessment.|他做了風險評估。
+~assess|動詞「評估」。
+~evaluation|評估、考核。
+%評估=100
+b評估
+
+shoe|ʃuː|n. 名詞　複數 shoes|鞋子
+1鞋子|These shoes are too small.|這雙鞋太小了。
+2a pair of shoes 一雙鞋|I need a new pair of shoes.|我需要一雙新鞋。
+3shoe store 鞋店|The shoe store is on the first floor.|鞋店在一樓。
+~boot|靴子。
+~show|展示，拼字相似。
+%鞋子=100
+b鞋子
+
+ought|ɔːt|aux. 助動詞|應該（ought to）
+1ought to 應該|You ought to see a doctor.|你應該去看醫生。
+2ought to（推測）應該會|The train ought to be here soon.|火車應該快到了。
+g ought to + 原形動詞；意思和 should 差不多，should 較常用。
+~should|應該，後面不加 to。
+~bought|buy 的過去式，拼字相似。
+%應該=100
+b應該（ought to）
+
+ad|æd|n. 名詞　複數 ads|廣告
+1廣告|I saw your ad online.|我在網路上看到你們的廣告。
+2job ad 徵才廣告|She answered a job ad.|她應徵了一則徵才廣告。
+g ad 是 advertisement 的縮寫，正式文件可用全名。
+~add|增加，發音相同。
+~advertisement|廣告（全名）。
+%廣告=100
+b廣告
+
+fee|fiː|n. 名詞　複數 fees|費用
+1費用|There is a small fee for parking.|停車需付少許費用。
+2entrance fee 入場費|The entrance fee is ten dollars.|入場費十美元。
+3late fee 滯納金|You will be charged a late fee.|您會被收取滯納金。
+~fare|車資。
+~free|免費的，拼字相似。
+%費用=100
+b費用
+
+hall|hɔːl|n. 名詞　複數 halls|大廳、走廊
+1走廊|The restroom is down the hall.|洗手間在走廊那頭。
+2大廳、會堂|The concert hall is full.|音樂廳客滿了。
+3city hall 市政府|He works at city hall.|他在市政府上班。
+~hallway|走廊。
+~haul|拖運，發音相似。
+%大廳=55|走廊=45
+b大廳；走廊
+
+regulation|ˌreɡjuˈleɪʃn|n. 名詞　複數 regulations|規定
+1規定|You must follow safety regulations.|你必須遵守安全規定。
+2government regulation 政府法規|New government regulations start in July.|新的政府法規七月起實施。
+~regulate|動詞「管制」。
+~regular|定期的。
+%規定=100
+b規定；法規
+
+escape|ɪˈskeɪp|v. 動詞／n. 名詞　三態 escape – escaped – escaped　複數 escapes|逃離、逃脫
+1逃離|They escaped from the fire.|他們從火場逃出。
+2（度假）放鬆的去處（名詞）|The island is a perfect weekend escape.|這座島很適合週末放鬆。
+3fire escape 逃生梯|Don't block the fire escape.|請勿堵塞逃生梯。
+~avoid|避免。
+~landscape|風景，字尾相同。
+%逃離=85|逃脫（名詞）=15
+b逃離；逃脫
+
+studio|ˈstuːdioʊ|n. 名詞　複數 studios|工作室、套房公寓
+1工作室、攝影棚|The photos were taken in a studio.|這些照片是在攝影棚拍的。
+2studio apartment 單間套房|She rents a studio apartment.|她租了一間套房。
+~study|讀書；研究，拼字相似。
+~studious|用功的。
+%工作室=85|套房=15
+b工作室；攝影棚；套房（studio apartment）
+
+relax|rɪˈlæks|v. 動詞　三態 relax – relaxed – relaxed|放鬆
+1放鬆|Sit down and relax.|坐下來放鬆一下。
+2放寬（規定）|The company relaxed its dress code.|公司放寬了服裝規定。
+g relaxed 形容人感到放鬆；relaxing 形容事物令人放鬆。
+~relaxing|令人放鬆的。
+~relay|轉達，拼字相似。
+%放鬆=95|放寬=5
+b放鬆；放寬
+
+tourist|ˈtʊrɪst|n. 名詞　複數 tourists|觀光客
+1觀光客|The town is full of tourists in summer.|小鎮夏天滿是觀光客。
+2tourist attraction 觀光景點|The tower is a popular tourist attraction.|這座塔是熱門觀光景點。
+~tour|導覽；旅遊。
+~tourism|觀光業。
+%觀光客=100
+b觀光客
+
+afford|əˈfɔːrd|v. 動詞　三態 afford – afforded – afforded|負擔得起
+1can afford 負擔得起|We can't afford a new car.|我們買不起新車。
+2can't afford to 承擔不起…|We can't afford to lose this client.|我們不能失去這位客戶。
+g 通常和 can、could 連用，後面接名詞或 to + 動詞。
+~affordable|負擔得起的，形容詞。
+~effort|努力，拼字相似。
+%負擔得起=100
+b負擔得起
+
+lawyer|ˈlɔɪər|n. 名詞　複數 lawyers|律師
+1律師|You should talk to a lawyer.|你應該找律師談談。
+2hire a lawyer 聘請律師|The company hired a lawyer.|公司聘請了律師。
+~attorney|律師，美式較正式。
+~law|法律。
+%律師=100
+b律師
