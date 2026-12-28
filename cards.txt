@@ -33365,3 +33365,634 @@ g 較常見的拼法是 dialogue；電腦的「對話方塊」用 dialog。
 ~conversation|（日常）交談。
 %對話=85|對話方塊=15
 b對話；對話方塊
+
+cream|kriːm|n. 名詞　複數 creams|鮮奶油、乳霜
+1鮮奶油|Do you take cream in your coffee?|你的咖啡要加奶精嗎？
+2ice cream 冰淇淋|The kids want ice cream.|孩子們想吃冰淇淋。
+3乳霜|Put some cream on your hands.|在手上擦點乳霜。
+~milk|牛奶。
+~scream|尖叫，拼字相似。
+%鮮奶油=70|乳霜=30
+b鮮奶油；乳霜
+
+rapid|ˈræpɪd|adj. 形容詞|快速的
+1快速的|The company saw rapid growth.|公司快速成長。
+2rapid change 快速變化|We live in a time of rapid change.|我們處在快速變化的時代。
+~rapidly|副詞「快速地」。
+~quick|快的，指花的時間短。
+%快速的=100
+b快速的
+
+cancel|ˈkænsl|v. 動詞　三態 cancel – canceled – canceled|取消
+1取消|I'd like to cancel my order.|我想取消訂單。
+2be canceled due to 因…取消|The flight was canceled due to snow.|班機因下雪取消。
+g 英式拼法 cancelled。
+~cancellation|名詞「取消」。
+~postpone|延期（之後還會辦）。
+%取消=100
+b取消
+
+regret|rɪˈɡret|v. 動詞／n. 名詞　三態 regret – regretted – regretted　複數 regrets|後悔、遺憾
+1regret to say / inform 遺憾地通知|We regret to inform you that the job has been filled.|很遺憾通知您，該職缺已補滿。
+2regret V-ing 後悔做了|I regret buying that car.|我後悔買了那輛車。
+g regret to V 是「很遺憾要…」；regret V-ing 是「後悔做過…」。
+~regrettable|令人遺憾的。
+~sorry|抱歉的，日常用語。
+%後悔=60|遺憾=40
+b後悔；遺憾
+
+dismiss|dɪsˈmɪs|v. 動詞　三態 dismiss – dismissed – dismissed|解雇、不予理會、解散
+1解雇|He was dismissed for breaking the rules.|他因違反規定遭解雇。
+2不予理會|The manager dismissed the idea.|經理否決了這個想法。
+3解散|Class is dismissed.|下課。
+~fire|開除，口語。
+~discuss|討論，拼字相似。
+%不予理會=50|解雇=35|解散=15
+b不予理會；解雇；解散
+
+margin|ˈmɑːrdʒən|n. 名詞　複數 margins|利潤、差距、頁邊空白
+1profit margin 利潤率|Our profit margin is small.|我們的利潤率很低。
+2by a … margin 以…差距|She won by a wide margin.|她以很大的差距獲勝。
+3頁邊空白|Write your notes in the margin.|把筆記寫在頁邊空白處。
+~marginal|微小的。
+~merge|合併，拼字相似。
+%利潤=45|差距=35|頁邊空白=20
+b利潤；差距；頁邊空白
+
+beneath|bɪˈniːθ|prep. 介系詞／adv. 副詞|在…下方
+1在…下方|The keys were beneath the newspaper.|鑰匙在報紙下面。
+2beneath the surface 在表面下|There is water beneath the surface.|地表下有水。
+~under|在…下面，日常用語。
+~below|（位置、數值）低於。
+%在…下方=100
+b在…下方
+
+opponent|əˈpoʊnənt|n. 名詞　複數 opponents|對手、反對者
+1對手|Our team beat a strong opponent.|我們隊擊敗了強勁對手。
+2反對者|Opponents of the plan spoke at the meeting.|計畫的反對者在會議上發言。
+~oppose|動詞「反對」。
+~component|零件，拼字相似。
+%對手=65|反對者=35
+b對手；反對者
+
+resist|rɪˈzɪst|v. 動詞　三態 resist – resisted – resisted|抗拒、抵抗
+1抗拒|Some workers resisted the change.|有些員工抗拒改變。
+2can't resist 忍不住|I can't resist chocolate.|我無法抗拒巧克力。
+3耐（熱、水等）|This coat resists water.|這件外套防水。
+~resistance|名詞「抵抗」。
+~assist|協助，拼字相似。
+%抗拒=65|抵抗、耐=35
+b抗拒；抵抗；耐（熱、水）
+
+capability|ˌkeɪpəˈbɪləti|n. 名詞　複數 capabilities|能力、性能
+1能力|We have the capability to serve large clients.|我們有能力服務大客戶。
+2性能|The phone has video capabilities.|這支手機有錄影功能。
+~capable|有能力的，用 capable of。
+~capacity|容量；產能。
+%能力=70|性能=30
+b能力；性能
+
+absolute|ˈæbsəluːt|adj. 形容詞|絕對的、完全的
+1完全的|It was an absolute pleasure to meet you.|很高興認識您。
+2絕對的|The absolute limit is 20 people.|絕對上限是二十人。
+~absolutely|副詞「絕對地；當然」。
+~relative|相對的，意思相對。
+%完全的=60|絕對的=40
+b完全的；絕對的
+
+stroke|stroʊk|n. 名詞／v. 動詞　複數 strokes　三態 stroke – stroked – stroked|中風、（畫筆、游泳等）一劃、撫摸
+1中風|His father had a stroke last year.|他父親去年中風。
+2（筆觸）一劃|She painted with quick strokes.|她用快速的筆觸作畫。
+3撫摸（動詞）|The boy stroked the cat.|男孩撫摸那隻貓。
+~strike|罷工；打擊，拼字相似。
+~stove|爐子，拼字相似。
+%中風=50|一劃=35|撫摸=15
+b中風；（筆觸、游泳）一劃；撫摸
+
+dare|der|v. 動詞　三態 dare – dared – dared|敢
+1dare (to) 敢|I didn't dare to ask.|我不敢問。
+2How dare you 你竟敢|How dare you speak to me like that!|你竟敢這樣跟我說話！
+g 否定常說 don't dare (to) V。
+~brave|勇敢的。
+~care|在乎，拼字相似。
+%敢=100
+b敢
+
+barrier|ˈbæriər|n. 名詞　複數 barriers|障礙、柵欄
+1障礙|Language can be a barrier to trade.|語言可能成為貿易障礙。
+2柵欄|Workers put barriers around the hole.|工人在坑洞周圍設置柵欄。
+~obstacle|障礙。
+~carrier|運輸公司；航空公司，拼字相似。
+%障礙=70|柵欄=30
+b障礙；柵欄
+
+rid|rɪd|adj. 形容詞／v. 動詞　三態 rid – rid – rid|擺脫（get rid of）
+1get rid of 丟掉、擺脫|We need to get rid of these old files.|我們得把這些舊檔案丟掉。
+2rid A of B 使 A 擺脫 B|This will rid the house of insects.|這能清除屋裡的蟲。
+g 幾乎都用在 get rid of。
+~remove|移除，較正式。
+~ride|騎；搭乘，拼字相似。
+%擺脫=100
+b擺脫；丟掉（get rid of）
+
+divorce|dɪˈvɔːrs|n. 名詞／v. 動詞　複數 divorces　三態 divorce – divorced – divorced|離婚
+1get a divorce 離婚|They got a divorce last year.|他們去年離婚了。
+2get divorced 離婚|Her parents got divorced.|她父母離婚了。
+~marriage|婚姻。
+~separate|分開（的）。
+%離婚=100
+b離婚
+
+ruin|ˈruːɪn|v. 動詞／n. 名詞　三態 ruin – ruined – ruined　複數 ruins|毀掉、遺跡
+1毀掉|The rain ruined our picnic.|下雨毀了我們的野餐。
+2ruins 遺跡（複數）|We visited some ancient ruins.|我們參觀了一些古代遺跡。
+~destroy|摧毀，程度更徹底。
+~damage|損壞（通常可修復）。
+%毀掉=75|遺跡=25
+b毀掉；遺跡（ruins）
+
+bury|ˈberi|v. 動詞　三態 bury – buried – buried|埋
+p u 唸 /e/，和 berry 發音相同。
+1埋|The pipes are buried under the road.|管線埋在馬路下。
+2be buried in work 工作堆積如山|I'm buried in work this week.|我這週工作多到爆。
+~berry|莓果，發音相同。
+~burn|燃燒，拼字相似。
+%埋=100
+b埋；埋葬
+
+counsel|ˈkaʊnsl|n. 名詞／v. 動詞　三態 counsel – counseled – counseled|法律顧問、建議
+1法律顧問|Please speak with our legal counsel.|請跟我們的法律顧問談。
+2建議、輔導（動詞）|She counsels students on careers.|她為學生提供職涯輔導。
+~council|議會、委員會，發音相同。
+~consul|領事，拼字相似。
+%法律顧問=50|建議、輔導=50
+b法律顧問；建議；輔導
+
+tendency|ˈtendənsi|n. 名詞　複數 tendencies|傾向
+1tendency to 有…的傾向|He has a tendency to talk too fast.|他說話常會太快。
+2傾向、趨勢|There is a tendency for prices to rise in summer.|夏天價格往往會上漲。
+~tend|動詞「往往會」。
+~trend|趨勢。
+%傾向=100
+b傾向
+
+frequent|ˈfriːkwənt|adj. 形容詞／v. 動詞　三態 frequent – frequented – frequented|頻繁的、常去
+p 形容詞重音在前；動詞重音常在後 /friˈkwent/。
+1頻繁的|Buses to the airport are frequent.|往機場的公車班次很多。
+2frequent customer 常客|Frequent customers get a discount.|常客可享折扣。
+~frequently|副詞「經常」。
+~frequency|名詞「頻率」。
+%頻繁的=95|常去=5
+b頻繁的；常去
+
+motor|ˈmoʊtər|n. 名詞／adj. 形容詞　複數 motors|馬達、汽車的
+1馬達|The motor needs to be replaced.|馬達需要更換。
+2motor vehicle 機動車輛|Motor vehicles are not allowed here.|這裡禁止機動車輛進入。
+~engine|引擎。
+~motorcycle|摩托車。
+%馬達=70|汽車的=30
+b馬達；汽車的
+
+survival|sərˈvaɪvl|n. 名詞|生存、存活
+1生存|The company is fighting for survival.|公司正在努力求生。
+2survival rate 存活率|The survival rate is high.|存活率很高。
+~survive|動詞「存活」。
+~arrival|抵達，字尾相似。
+%生存=100
+b生存；存活
+
+counter|ˈkaʊntər|n. 名詞／v. 動詞　複數 counters　三態 counter – countered – countered|櫃檯、反駁
+1櫃檯|Please pay at the counter.|請到櫃檯付款。
+2over the counter 不需處方箋|You can buy this medicine over the counter.|這種藥不用處方箋就能買。
+3反擊（動詞）|They countered with a lower price.|他們以更低價格反擊。
+~count|數、計算。
+~encounter|遇到，拼字相似。
+%櫃檯=75|反擊=25
+b櫃檯；反擊
+
+possess|pəˈzes|v. 動詞　三態 possess – possessed – possessed|擁有、具備
+1具備|Applicants must possess strong writing skills.|應徵者須具備良好的寫作能力。
+2擁有|He possesses several old cars.|他擁有幾輛老車。
+g 正式用字；不用進行式。
+~possession|名詞「擁有；所有物」。
+~process|處理；流程，拼字相似。
+%具備、擁有=100
+b具備；擁有
+
+permission|pərˈmɪʃn|n. 名詞　複數 permissions|許可
+1許可|You need permission to enter this area.|進入此區須經許可。
+2without permission 未經許可|Do not copy this without permission.|未經許可請勿複製。
+~permit|許可證（名詞）；允許（動詞）。
+~mission|任務，拼字相似。
+%許可=100
+b許可
+
+float|floʊt|v. 動詞／n. 名詞　三態 float – floated – floated　複數 floats|漂浮、花車
+1漂浮|A boat is floating on the lake.|一艘船漂在湖上。
+2花車（名詞）|The parade had 20 floats.|遊行有二十輛花車。
+~sink|下沉；水槽，意思相對。
+~flow|流動，拼字相似。
+%漂浮=85|花車=15
+b漂浮；花車
+
+mad|mæd|adj. 形容詞　比較級 madder – maddest|生氣的、瘋狂的
+1mad at 對…生氣|She is mad at me for being late.|她氣我遲到。
+2mad about 熱愛|He is mad about jazz.|他熱愛爵士樂。
+g 美式多指「生氣」，英式多指「瘋狂」。
+~angry|生氣的，較正式。
+~made|make 的過去式，拼字相似。
+%生氣的=60|瘋狂的=40
+b生氣的；瘋狂的
+
+greatly|ˈɡreɪtli|adv. 副詞|大大地、非常
+1大大地|The new system has greatly improved our service.|新系統大幅改善了我們的服務。
+2greatly appreciate 非常感謝|We greatly appreciate your help.|非常感謝您的協助。
+~great|很棒的，形容詞。
+~highly|高度地。
+%大大地=100
+b大大地；非常
+
+visible|ˈvɪzəbl|adj. 形容詞|看得見的、明顯的
+1看得見的|The sign is visible from the road.|從馬路上看得見這個招牌。
+2明顯的|There was a visible improvement.|有明顯的改善。
+~visibility|名詞「能見度」。
+~invisible|看不見的，是反義字。
+%看得見的=70|明顯的=30
+b看得見的；明顯的
+
+electric|ɪˈlektrɪk|adj. 形容詞|電的、電動的
+1電動的|He drives an electric car.|他開電動車。
+2electric bill 電費帳單|Our electric bill went up last month.|我們上個月電費變貴了。
+~electrical|與電有關的，如 electrical engineer 電機工程師。
+~electronic|電子的。
+%電動的、電的=100
+b電動的；電的
+
+impressive|ɪmˈpresɪv|adj. 形容詞|令人印象深刻的
+1令人印象深刻的|Your sales numbers are impressive.|你的業績數字令人印象深刻。
+2impressive résumé 亮眼的履歷|She has an impressive résumé.|她的履歷很亮眼。
+~impressed|（人）感到印象深刻的。
+~impression|名詞「印象」。
+%令人印象深刻的=100
+b令人印象深刻的
+
+evolution|ˌevəˈluːʃn|n. 名詞|演變、進化
+1演變|The book covers the evolution of the computer.|這本書談電腦的演變。
+2進化|We learned about evolution in science class.|我們在自然課學到進化。
+~evolve|動詞「演變」。
+~revolution|革命，拼字相似。
+%演變=55|進化=45
+b演變；進化
+
+awareness|əˈwernəs|n. 名詞|意識、認識
+1意識|The event will raise awareness of the problem.|這場活動會提高大眾對此問題的認識。
+2brand awareness 品牌知名度|The ad increased brand awareness.|這支廣告提高了品牌知名度。
+~aware|知道的，用 aware of。
+~knowledge|知識。
+%意識、認識=100
+b意識；認識；（品牌）知名度
+
+violent|ˈvaɪələnt|adj. 形容詞|暴力的、猛烈的
+1暴力的|The movie is too violent for children.|這部電影對兒童來說太暴力。
+2猛烈的|A violent storm hit the coast.|猛烈的暴風雨侵襲海岸。
+~violence|名詞「暴力」。
+~violet|紫羅蘭色，拼字相似。
+%暴力的=80|猛烈的=20
+b暴力的；猛烈的
+
+slave|sleɪv|n. 名詞　複數 slaves|奴隸
+1奴隸|The museum tells the story of former slaves.|這座博物館講述昔日奴隸的故事。
+2a slave to 被…支配的人|Don't be a slave to your phone.|別被手機綁架。
+~slavery|名詞「奴隸制度」。
+~sleeve|袖子，拼字相似。
+%奴隸=100
+b奴隸
+
+wealthy|ˈwelθi|adj. 形容詞　比較級 wealthier – wealthiest|富有的
+1富有的|The hotel serves wealthy travelers.|這家飯店服務富有的旅客。
+2the wealthy 有錢人|The new tax affects the wealthy.|新稅制影響有錢人。
+~wealth|名詞「財富」。
+~healthy|健康的，拼字相似。
+%富有的=100
+b富有的
+
+architecture|ˈɑːrkɪtektʃər|n. 名詞（不可數）|建築、建築學
+p ch 唸 /k/。
+1建築（風格）|The city is known for its modern architecture.|這座城市以現代建築聞名。
+2建築學|He has a degree in architecture.|他有建築學位。
+~architect|建築師。
+~building|建築物（可數）。
+%建築=75|建築學=25
+b建築（風格）；建築學
+
+acceptable|əkˈseptəbl|adj. 形容詞|可接受的
+1可接受的|The quality is not acceptable.|這種品質無法接受。
+2acceptable to 對…來說可接受|The price is acceptable to both sides.|這個價格雙方都能接受。
+~accept|動詞「接受」。
+~unacceptable|無法接受的，是反義字。
+%可接受的=100
+b可接受的
+
+journal|ˈdʒɜːrnl|n. 名詞　複數 journals|期刊、日誌
+1期刊|Her article was published in a medical journal.|她的文章刊登在醫學期刊上。
+2日誌|I keep a travel journal.|我有寫旅行日誌的習慣。
+~journalist|記者。
+~journey|旅程，拼字相似。
+%期刊=70|日誌=30
+b期刊；日誌
+
+coal|koʊl|n. 名詞|煤
+1煤|The plant burns coal.|這座電廠燒煤。
+2coal mine 煤礦|His grandfather worked in a coal mine.|他爺爺在煤礦工作。
+~goal|目標，拼字相似。
+~oil|石油。
+%煤=100
+b煤
+
+measurement|ˈmeʒərmənt|n. 名詞　複數 measurements|測量、尺寸
+1尺寸|Please check the measurements of the room.|請確認房間的尺寸。
+2take measurements 量尺寸|He will come to take measurements.|他會來量尺寸。
+~measure|動詞「測量」；名詞「措施」。
+~size|尺寸。
+%測量=50|尺寸=50
+b測量；尺寸
+
+successfully|səkˈsesfəli|adv. 副詞|成功地
+1成功地|She successfully completed the course.|她順利完成課程。
+2（系統訊息）|Your payment was successfully processed.|您的付款已處理成功。
+~successful|成功的，形容詞。
+~successively|接連地，拼字相似。
+%成功地=100
+b成功地
+
+depress|dɪˈpres|v. 動詞　三態 depress – depressed – depressed|使沮喪、使蕭條
+1使沮喪|The news depressed everyone.|這消息讓大家都很沮喪。
+2使（價格）下跌|High interest rates depress home prices.|高利率壓低了房價。
+~depressed|（人）沮喪的。
+~impress|使印象深刻，拼字相似。
+%使沮喪=70|使蕭條、下跌=30
+b使沮喪；使蕭條；使下跌
+
+illustration|ˌɪləˈstreɪʃn|n. 名詞　複數 illustrations|插圖、說明（例子）
+1插圖|The book has beautiful illustrations.|這本書有漂亮的插圖。
+2例子|This case is a good illustration of the problem.|這個案例很能說明問題。
+~illustrate|動詞「說明；畫插圖」。
+~illustrator|插畫家。
+%插圖=60|說明的例子=40
+b插圖；說明的例子
+
+burst|bɜːrst|v. 動詞／n. 名詞　三態 burst – burst – burst　複數 bursts|破裂、突然…
+1破裂|A water pipe burst in the kitchen.|廚房的水管破裂了。
+2burst into 突然…起來|She burst into tears.|她突然哭了起來。
+g 三態同形。
+~explode|爆炸。
+~first|第一，拼字相似。
+%破裂=55|突然=45
+b破裂；突然…（burst into）
+
+buyer|ˈbaɪər|n. 名詞　複數 buyers|買家、採購員
+1買家|We found a buyer for the house.|我們找到了房子的買家。
+2採購員|She is a buyer for a department store.|她是百貨公司的採購人員。
+~seller|賣家，是反義字。
+~purchaser|購買者，較正式。
+%買家=75|採購員=25
+b買家；採購員
+
+mutual|ˈmjuːtʃuəl|adj. 形容詞|互相的、共同的
+1互相的|Good teams are built on mutual trust.|好團隊建立在互信上。
+2共同的|We met through a mutual friend.|我們透過共同朋友認識。
+3mutual fund 共同基金|She works for a mutual fund company.|她在共同基金公司上班。
+~common|共同的；常見的。
+~manual|手冊；手動的，拼字相似。
+%互相的=60|共同的=40
+b互相的；共同的
+
+rail|reɪl|n. 名詞　複數 rails|鐵路、欄杆
+1鐵路|You can get there by rail.|你可以搭火車到那裡。
+2欄杆|Hold on to the rail.|請抓好欄杆。
+~railroad|鐵路，美式說法。
+~trail|步道，拼字相似。
+%鐵路=70|欄杆=30
+b鐵路；欄杆
+
+motivate|ˈmoʊtɪveɪt|v. 動詞　三態 motivate – motivated – motivated|激勵
+1激勵|A good leader motivates the team.|好的領導者會激勵團隊。
+2highly motivated 積極主動的|We are looking for highly motivated people.|我們在找積極主動的人才。
+~motivation|名詞「動力」。
+~encourage|鼓勵。
+%激勵=100
+b激勵
+
+laboratory|ˈlæbrətɔːri|n. 名詞　複數 laboratories|實驗室
+1實驗室|The samples were sent to the laboratory.|樣品已送到實驗室。
+2laboratory test 實驗室檢驗|Laboratory tests showed no problems.|實驗室檢驗顯示沒有問題。
+g 口語簡稱 lab。
+~lab|實驗室（簡稱）。
+~lavatory|洗手間，拼字相似。
+%實驗室=100
+b實驗室
+
+promotion|prəˈmoʊʃn|n. 名詞　複數 promotions|升職、促銷
+1升職|Congratulations on your promotion!|恭喜你升職！
+2促銷|The store is having a special promotion.|這家店正在做特別促銷。
+~promote|動詞「升職；推廣」。
+~raise|加薪。
+%促銷=50|升職=50
+b升職；促銷
+
+passion|ˈpæʃn|n. 名詞　複數 passions|熱情
+1passion for 對…的熱情|She has a passion for cooking.|她對烹飪充滿熱情。
+2熱愛的事物|Music is his passion.|音樂是他的熱愛。
+~passionate|熱情的，形容詞。
+~patience|耐心，拼字相似。
+%熱情=100
+b熱情
+
+champion|ˈtʃæmpiən|n. 名詞／v. 動詞　複數 champions　三態 champion – championed – championed|冠軍、擁護
+1冠軍|She is a tennis champion.|她是網球冠軍。
+2擁護（動詞）|He champions workers' rights.|他擁護勞工權益。
+~championship|冠軍賽；冠軍地位。
+~campaign|（宣傳）活動，拼字相似。
+%冠軍=85|擁護=15
+b冠軍；擁護
+
+dust|dʌst|n. 名詞／v. 動詞　三態 dust – dusted – dusted|灰塵、撣灰塵
+1灰塵|The shelves are covered with dust.|架子上積滿灰塵。
+2撣灰塵（動詞）|She is dusting the furniture.|她正在撣家具上的灰塵。
+~dusty|積滿灰塵的。
+~dirt|泥土；髒汙。
+%灰塵=90|撣灰塵=10
+b灰塵；撣灰塵
+
+dedicate|ˈdedɪkeɪt|v. 動詞　三態 dedicate – dedicated – dedicated|致力於、獻給
+1be dedicated to V-ing / N 致力於|We are dedicated to helping our customers.|我們致力於協助顧客。
+2獻給|She dedicated the book to her mother.|她把這本書獻給母親。
+g to 是介系詞，後面接名詞或 V-ing。
+~dedication|名詞「奉獻」。
+~delicate|精緻的；脆弱的，拼字相似。
+%致力於=75|獻給=25
+b致力於；獻給
+
+roughly|ˈrʌfli|adv. 副詞|大約
+1大約|The trip takes roughly two hours.|這趟路大約要兩小時。
+2roughly speaking 大致來說|Roughly speaking, sales doubled.|大致來說，銷售額翻倍了。
+~approximately|大約，較正式。
+~rough|大略的；粗糙的，形容詞。
+%大約=90|粗略地=10
+b大約；粗略地
+
+province|ˈprɑːvɪns|n. 名詞　複數 provinces|省
+1省|She comes from a small province in Canada.|她來自加拿大的一個小省。
+2the provinces （首都以外的）地方|The show will tour the provinces.|這齣戲會到外地巡演。
+~provincial|省的，形容詞。
+~state|（美國的）州。
+%省=100
+b省
+
+march|mɑːrtʃ|v. 動詞／n. 名詞　三態 march – marched – marched　複數 marches|行進、（大寫 March）三月
+1三月（March）|The office will open in March.|辦公室將於三月啟用。
+2行進|The band marched down the street.|樂隊沿街行進。
+g 指「三月」一定要大寫。
+~May|五月，也是大寫。
+~parade|遊行。
+%三月=75|行進=25
+b三月（March）；行進
+
+evaluation|ɪˌvæljuˈeɪʃn|n. 名詞　複數 evaluations|評估、考核
+1考核|Your performance evaluation is next week.|你的績效考核在下週。
+2評估|We need an evaluation of the two plans.|我們需要評估這兩個方案。
+~evaluate|動詞「評估」。
+~review|審查；評論。
+%評估=60|考核=40
+b評估；考核
+
+compromise|ˈkɑːmprəmaɪz|n. 名詞／v. 動詞　複數 compromises　三態 compromise – compromised – compromised|妥協、損害
+1reach a compromise 達成妥協|The two sides reached a compromise.|雙方達成妥協。
+2損害（品質、安全）|We never compromise on quality.|我們對品質絕不妥協。
+~promise|承諾，拼字相似。
+~agreement|協議。
+%妥協=80|損害=20
+b妥協；損害（品質、安全）
+
+accomplish|əˈkɑːmplɪʃ|v. 動詞　三態 accomplish – accomplished – accomplished|完成、達成
+1完成|We accomplished a lot this week.|我們這週完成了很多事。
+2accomplish a goal 達成目標|She accomplished her goal in one year.|她一年內達成目標。
+~accomplishment|名詞「成就」。
+~accompany|陪同，拼字相似。
+%完成、達成=100
+b完成；達成
+
+weakness|ˈwiːknəs|n. 名詞　複數 weaknesses|弱點
+1弱點|What are your strengths and weaknesses?|你的優點和缺點是什麼？
+2weakness for 特別喜愛|I have a weakness for sweets.|我特別愛吃甜食。
+~weak|虛弱的，形容詞。
+~strength|優點；力量，是反義字。
+%弱點=85|虛弱=15
+b弱點；虛弱
+
+announcement|əˈnaʊnsmənt|n. 名詞　複數 announcements|公告、廣播
+1宣布、公告|I have an important announcement to make.|我有重要的事要宣布。
+2（機場、車站）廣播|Listen for the boarding announcement.|請留意登機廣播。
+~announce|動詞「宣布」。
+~notice|通知、公告。
+%公告、宣布=80|廣播=20
+b公告；宣布；廣播
+
+salt|sɔːlt|n. 名詞／v. 動詞　複數 salts|鹽
+1鹽|Could you pass the salt?|可以把鹽遞給我嗎？
+2a pinch of salt 一小撮鹽|Add a pinch of salt.|加一小撮鹽。
+~salty|鹹的，形容詞。
+~sugar|糖。
+%鹽=100
+b鹽
+
+glance|ɡlæns|v. 動詞／n. 名詞　三態 glance – glanced – glanced　複數 glances|瞥一眼
+1glance at 瞥一眼|He glanced at his watch.|他看了一眼手錶。
+2at a glance 一眼就|The chart shows sales at a glance.|這張圖表讓銷售狀況一目了然。
+~stare|盯著看。
+~glass|玻璃；杯子，拼字相似。
+%瞥一眼=100
+b瞥一眼
+
+opera|ˈɑːprə|n. 名詞　複數 operas|歌劇
+1歌劇|We have tickets for the opera.|我們有歌劇的票。
+2soap opera 肥皂劇|My mother watches soap operas.|我媽媽看肥皂劇。
+~operate|操作，拼字相似。
+~musical|音樂劇。
+%歌劇=100
+b歌劇
+
+contest|ˈkɑːntest|n. 名詞／v. 動詞　複數 contests　三態 contest – contested – contested|比賽、提出異議
+p 名詞重音在前；動詞重音在後 /kənˈtest/。
+1比賽|She won the photo contest.|她贏得攝影比賽。
+2提出異議（動詞）|He contested the parking ticket.|他對停車罰單提出異議。
+~competition|競爭；比賽。
+~context|上下文，拼字相似。
+%比賽=85|提出異議=15
+b比賽；提出異議
+
+brush|brʌʃ|n. 名詞／v. 動詞　複數 brushes　三態 brush – brushed – brushed|刷子、刷
+1刷（動詞）|Brush your teeth twice a day.|一天刷牙兩次。
+2刷子、畫筆|I need a new paint brush.|我需要一支新油漆刷。
+3brush up on 複習|I need to brush up on my English.|我得溫習一下英文。
+~toothbrush|牙刷。
+~crush|壓碎，拼字相似。
+%刷=55|刷子=45
+b刷子；刷；溫習（brush up on）
+
+embarrass|ɪmˈbærəs|v. 動詞　三態 embarrass – embarrassed – embarrassed|使尷尬
+1使尷尬|I didn't mean to embarrass you.|我不是故意讓你難堪的。
+2embarrassed 感到尷尬的|I was embarrassed by my mistake.|我為自己的錯誤感到尷尬。
+g 拼字是兩個 r、兩個 s。
+~embarrassing|（事情）令人尷尬的。
+~ashamed|羞愧的，語氣更重。
+%使尷尬=100
+b使尷尬
+
+gallery|ˈɡæləri|n. 名詞　複數 galleries|美術館、畫廊
+1畫廊、美術館|The gallery is open until six.|美術館開到六點。
+2photo gallery 相簿（網頁）|See our photo gallery online.|請上網看我們的照片集。
+~museum|博物館。
+~salary|薪水，拼字相似。
+%美術館、畫廊=100
+b美術館；畫廊
+
+aggressive|əˈɡresɪv|adj. 形容詞|積極的、好鬥的
+1積極的|The firm has an aggressive sales plan.|公司有積極的銷售計畫。
+2有攻擊性的|The dog became aggressive.|這隻狗變得有攻擊性。
+~aggressively|副詞「積極地」。
+~assertive|有自信、堅定的，語氣較正面。
+%有攻擊性的=60|積極的=40
+b有攻擊性的；積極的
+
+chest|tʃest|n. 名詞　複數 chests|胸部、箱子
+1胸部|He has a pain in his chest.|他胸口痛。
+2chest of drawers 五斗櫃|I bought a chest of drawers.|我買了一個五斗櫃。
+~breast|乳房；（雞）胸肉。
+~chess|西洋棋，拼字相似。
+%胸部=80|箱子、櫃子=20
+b胸部；箱子
+
+format|ˈfɔːrmæt|n. 名詞／v. 動詞　複數 formats　三態 format – formatted – formatted|格式、形式
+1格式|Please send the file in PDF format.|請以 PDF 格式傳送檔案。
+2形式|The meeting will have a new format.|會議將採用新形式。
+~form|表格；形式。
+~formal|正式的，拼字相似。
+%格式=70|形式=30
+b格式；形式
+
+literary|ˈlɪtəreri|adj. 形容詞|文學的
+1文學的|She won a literary prize.|她獲得文學獎。
+2literary magazine 文學雜誌|He writes for a literary magazine.|他為文學雜誌寫稿。
+~literature|文學，名詞。
+~literally|照字面地，拼字相似。
+%文學的=100
+b文學的
+
+govern|ˈɡʌvərn|v. 動詞　三態 govern – governed – governed|治理、規範
+1規範|These rules govern the use of company cars.|這些規定規範公務車的使用。
+2治理|The party has governed for ten years.|該政黨執政十年了。
+~government|政府。
+~governor|州長。
+%治理=60|規範=40
+b治理；規範
