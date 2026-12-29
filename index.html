@@ -112,7 +112,8 @@ button,.bar button{min-height:42px}#list button{min-height:42px}
   <div class="bar"><button class="main" id="save">儲存並測試</button><button id="exp">匯出備份</button><button id="imp">匯入備份</button><button id="close">關閉</button></div>
   <p id="setMsg" role="status"></p>
   <p class="small">不要在 Google 那邊開啟付費（billing），就不會被收費，額度用完只會暫停到隔天。金鑰只存在這台裝置，備份檔裡也沒有。免費版的提問內容 Google 會拿去改進產品，請不要貼公司機密或個資。</p>
-  <p class="small">字表排名資料：<a href="https://www.newgeneralservicelist.com/" target="_blank" rel="noopener">TSL 1.2 與 NGSL 1.2</a>（Browne、Culligan、Phillips，CC BY-SA 4.0）。這是研究者整理的字表，不是 ETS 官方資料。各意思的比例是估計值，不是統計。</p>
+  <p class="small">字表排名資料：<a href="https://www.newgeneralservicelist.com/" target="_blank" rel="noopener">TSL 1.2 與 NGSL 1.2</a>（Browne、Culligan、Phillips，CC BY-SA 4.0）。這是研究者整理的字表，不是 ETS 官方資料。字表只排單字名次，沒有列意思。</p>
+  <p class="small">意思怎麼選：看對多益情境（職場、日常英文）有沒有用，再用 <a href="https://wordnet.princeton.edu/" target="_blank" rel="noopener">WordNet 3.1</a>（© Princeton University）的語料標註次數檢查有沒有漏。那批語料偏舊、不是多益，所以只用來查漏；各意思的比例仍是估計值，不是統計。幾個意思同源時會先寫核心概念，根據是 <a href="https://scispace.com/pdf/making-sense-of-polysemous-words-4l3615dhrc.pdf" target="_blank" rel="noopener">Verspoor 與 Lowie（2003）</a>：先給核心意思，長期記得比較好（78 名荷蘭學生的實驗）。</p>
   <input type="file" id="file" accept=".json" hidden>
 </dialog>
 <script>
@@ -218,7 +219,7 @@ Apply the paint evenly to the wall.
 拉丁文 ad-（向）+ plicare（摺、貼），意思是「貼到某物上」。
 
 ## 多益比例
-以下比例是估計，不是官方統計：
+意思依多益情境的實用度挑選，並用 WordNet 語料查漏；以下比例是估計，不是官方統計：
 RATIO|申請、應徵=50|適用=30|應用、運用=12|塗、敷=8
 
 ## 最佳中文
@@ -535,13 +536,13 @@ const resetHour=()=>(hourIn('Asia/Taipei')-hourIn('America/Los_Angeles')+24)%24;
 function usedUp(lite,sure=true){const e=Error((sure?(lite?'今天的免費額度全部用完了':'今天較好的模型額度用完了'):'Google 現在不讓'+(lite?'':'較好的模型')+'再回答，多半是今天的額度用完了')+'。每天下午 '+(resetHour()-12)+' 點恢復，查過的單字仍可查看。');e.offer=!lite;return e}
 
 /* ---------- 內建單字卡（cards.txt，不用 AI、不用額度） ---------- */
-// 每張卡以空行分隔；第一行：單字|音標|詞性與變化|主要意思。其餘各行開頭：p 發音 = 核心 1–9 用法 g 文法 ~ 易混淆 e 字源 r 比例說明 % 比例 b 最佳中文
+// 每張卡以空行分隔；第一行：單字|音標|詞性與變化|主要意思。其餘各行開頭：p 發音 = 核心 1–9 用法 k 其他意思（知道就好） g 文法 ~ 易混淆 e 字源 r 比例說明 % 比例 b 最佳中文
 const BUILTIN='Claude 寫好的內建卡';let ready=null,ranks=null;
 function cardOf(src){const L=src.trim().split('\n'),[w,ipa,pos,main]=L[0].split('|').map(x=>x.trim()),o={};
   for(const l of L.slice(1))(o[/\d/.test(l[0])?'u':l[0]]??=[]).push(l.slice(1).trim());
   const sec=(h,x)=>x?`## ${h}\n${x}\n\n`:'',use=(o.u||[]).map((x,i)=>{const[a,b,c]=x.split('|').map(y=>y.trim());return`### ${'①②③④⑤⑥⑦⑧⑨'[i]} ${a}\n${b}\n${c}`}).join('\n\n');
   const near=(o['~']||[]).map(x=>{const i=x.indexOf('|');return`### ${x.slice(0,i).trim()}\n${x.slice(i+1).trim()}`}).join('\n\n');
-  return`**Anki 按鈕**：你沒附答案，想不起來按 Again；答得出「${main}」就按 Good。\n\n## ${w}\n\n### /${ipa}/　${pos}\n${(o.p||[]).join('\n')}\n\n`+sec('核心概念',o['=']?.join('\n'))+sec('重點用法','\n'+use)+sec('文法提醒',o.g?.join('\n'))+sec('易混淆','\n'+near)+sec('字源',o.e?.join('\n'))
+  return`**Anki 按鈕**：你沒附答案，想不起來按 Again；答得出「${main}」就按 Good。\n\n## ${w}\n\n### /${ipa}/　${pos}\n${(o.p||[]).join('\n')}\n\n`+sec('核心概念',o['=']?.join('\n'))+sec('重點用法','\n'+use)+sec('其他意思（知道就好）',o.k?.join('\n'))+sec('文法提醒',o.g?.join('\n'))+sec('易混淆','\n'+near)+sec('字源',o.e?.join('\n'))
     +sec('多益比例',(o.r?o.r.join('')+' ':'')+'以下比例是估計，不是官方統計：\nRATIO|'+o['%'][0])+`## 最佳中文\n${o.b[0]}`}
 // 公開字表排名（lists.txt）；沒收錄就照實說，不自己判斷「多益常考」
 const loadRanks=()=>ranks??=fetch('lists.txt').then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{const g=n=>(t.match(new RegExp('^'+n+' (.+)$','m'))||[])[1].split(' ').map(x=>x.replace(/_/g,' ').toLowerCase());return{T:g('TSL'),N:g('NGSL')}}).catch(()=>{ranks=null;return null});
