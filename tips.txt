@@ -162,9 +162,9 @@
 !看後面：接「人」多半是 assure，和保險有關是 insure。
 
 比|refund 和 reimburse 差在哪？
-=refund 是「退款」，店家退給買家；reimburse 是「報銷」，先墊錢再由公司還你。
+=refund 是「退款」，店家退給買家；reimburse 是「核銷、報帳」，先墊錢再由公司還你。
 +The store refunded my money.|店家退錢給我了。
-+The company will reimburse you for your travel expenses.|公司會報銷你的差旅費。
++The company will reimburse you for your travel expenses.|公司會把差旅費補還給你。
 !搭配：reimburse 人 for 費用；get a full refund 全額退款。
 
 比|price、cost、fee 和 fare 差在哪？
