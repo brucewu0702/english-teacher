@@ -48,7 +48,17 @@ main{flex:1;min-width:0;display:flex;flex-direction:column}
 .err{color:var(--err);white-space:pre-wrap}
 form#ask{border-top:1px solid var(--line);background:var(--panel);padding:12px 20px}
 .row{display:flex;gap:8px;align-items:flex-end}
-textarea{flex:1;min-width:0;resize:none;height:48px;max-height:200px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+.field{position:relative;flex:1;min-width:0}
+textarea{display:block;width:100%;resize:none;height:48px;max-height:200px;padding:10px 50px 10px 16px;border:1px solid var(--line);border-radius:24px;background:var(--bg)}
+.row .ic{flex:none;width:44px;height:44px;min-height:44px;margin-bottom:2px;padding:0;border:0;border-radius:50%;background:none;display:grid;place-items:center;color:var(--teal)}
+.row .ic svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}@media(hover:hover){.row .ic:hover{background:var(--soft)}}
+.row #go{background:var(--teal);color:var(--bg)}.row #go svg{stroke-width:2.4}.row #go:hover{background:var(--teal)}
+#go .stop,#mic .stop,.on #mic .talk,#go.stop .up{display:none}#go.stop .stop,.on #mic .stop{display:block;fill:currentColor}
+.field #mic{position:absolute;right:2px;bottom:2px;margin:0}.field.on #mic{color:var(--err)}.busy #mic{opacity:.4}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#rec{position:absolute;inset:0 48px 0 0;display:flex;align-items:center;gap:10px;padding:0 0 0 18px;font-variant-numeric:tabular-nums}
+#wave{flex:1;min-width:0;height:28px;display:flex;align-items:center;justify-content:flex-end;gap:3px;overflow:hidden}#wave i{flex:none;width:3px;border-radius:2px;background:var(--err)}
+.on textarea,.busy textarea{color:transparent;caret-color:transparent}.on textarea::placeholder,.busy textarea::placeholder{color:transparent}
 #pic{display:flex;gap:8px;align-items:center;margin-bottom:8px}#pic img{height:52px;border-radius:6px}
 dialog{border:1px solid var(--line);border-radius:14px;background:var(--panel);color:var(--ink);max-width:560px;width:calc(100% - 32px);padding:22px}
 dialog::backdrop{background:#0008}
@@ -93,14 +103,16 @@ button,.bar button{min-height:42px}#list button{min-height:42px}
   <div id="log"><div class="wrap" id="msgs"></div></div>
   <form id="ask"><div class="wrap">
     <div id="pic" hidden><img alt="已貼上的圖片"><button type="button" id="picX">移除圖片</button></div>
-    <div class="row"><textarea id="in" aria-label="輸入單字、句子或問題" rows="1" enterkeyhint="send" autocapitalize="off" autocomplete="off" placeholder="單字、句子或英文問題"></textarea>
-    <button type="button" id="cam" aria-label="加入圖片">圖片</button><input type="file" id="img" accept="image/*" hidden>
-    <button class="main" id="go">送出</button></div>
+    <div class="row"><button type="button" class="ic" id="cam" aria-label="加入圖片" title="加入圖片"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.5" width="18" height="15" rx="3"/><circle cx="8.5" cy="9.7" r="1.6"/><path d="m3.5 17 5-4.6 3.6 3.3 3.9-4.2 4.6 4.6"/></svg></button><input type="file" id="img" accept="image/*" hidden>
+    <div class="field" id="field"><textarea id="in" aria-label="輸入單字、句子或問題" rows="1" enterkeyhint="send" autocapitalize="off" autocomplete="off" placeholder="單字、句子或英文問題"></textarea>
+    <div id="rec" hidden><span id="wave" aria-hidden="true"></span><span id="recT" role="status"></span></div>
+    <button type="button" class="ic" id="mic" aria-label="語音輸入" title="語音輸入"><svg viewBox="0 0 24 24" aria-hidden="true"><g class="talk"><rect x="9" y="3" width="6" height="11.5" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3"/></g><rect class="stop" x="7" y="7" width="10" height="10" rx="2"/></svg></button></div>
+    <button class="ic" id="go" title="送出"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="up" d="M12 19V5m-6 6 6-6 6 6"/><rect class="stop" x="7" y="7" width="10" height="10" rx="2"/></svg><span class="sr" id="goT">送出</span></button></div>
   </div></form>
 </main>
 <dialog id="set">
   <h2>設定</h2>
-  <p id="install" hidden><b>iPhone 請先加到主畫面再貼金鑰：</b>用 Safari 開這個網址，按分享，選「加入主畫面」，再從主畫面的圖示打開。直接在 Safari 用，紀錄可能會被系統清掉。</p>
+  <p id="install" hidden><b>iPhone、iPad 請先加到主畫面再貼金鑰：</b>用 Safari 開這個網址，按分享，選「加入主畫面」，再從主畫面的圖示打開。直接在 Safari 用，紀錄可能會被系統清掉。</p>
   <p style="margin:0">第一次使用要先拿一把 Google Gemini 免費金鑰，只做一次：</p>
   <ol>
     <li>開啟 <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Google AI Studio 金鑰頁</a>，用<b>個人 Gmail</b> 登入（學校、公司帳號多半不能用免費版）。</li>
@@ -111,7 +123,7 @@ button,.bar button{min-height:42px}#list button{min-height:42px}
   <input id="key" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" data-1p-ignore data-lpignore="true" placeholder="貼上金鑰" aria-label="Gemini 金鑰">
   <div class="bar"><button class="main" id="save">儲存並測試</button><button id="exp">匯出備份</button><button id="imp">匯入備份</button><button id="close">關閉</button></div>
   <p id="setMsg" role="status"></p>
-  <p class="small">不要在 Google 那邊開啟付費（billing），就不會被收費，額度用完只會暫停到隔天。金鑰只存在這台裝置，備份檔裡也沒有。免費版的提問內容 Google 會拿去改進產品，請不要貼公司機密或個資。</p>
+  <p class="small">不要在 Google 那邊開啟付費（billing），就不會被收費，額度用完只會暫停到隔天。金鑰只存在這台裝置，備份檔裡也沒有。免費版的提問內容（包括語音輸入的錄音）Google 會拿去改進產品，請不要貼公司機密或個資。</p>
   <p class="small">字表排名資料：<a href="https://www.newgeneralservicelist.com/" target="_blank" rel="noopener">TSL 1.2 與 NGSL 1.2</a>（Browne、Culligan、Phillips，CC BY-SA 4.0）。這是研究者整理的字表，不是 ETS 官方資料。字表只排單字名次，沒有列意思。</p>
   <p class="small">意思怎麼選：看對多益情境（職場、日常英文）有沒有用，再用 <a href="https://wordnet.princeton.edu/" target="_blank" rel="noopener">WordNet 3.1</a>（© Princeton University）的語料標註次數檢查有沒有漏。那批語料偏舊、不是多益，所以只用來查漏；各意思的比例仍是估計值，不是統計。幾個意思同源時會先寫核心概念，根據是 <a href="https://scispace.com/pdf/making-sense-of-polysemous-words-4l3615dhrc.pdf" target="_blank" rel="noopener">Verspoor 與 Lowie（2003）</a>：先給核心意思，長期記得比較好（78 名荷蘭學生的實驗）。</p>
   <input type="file" id="file" accept=".json" hidden>
@@ -402,7 +414,9 @@ function finish(ui,it,redo){for(const e of [ui.d,ui.a,ui.b])e.dataset.k=it.k;ui.
   for(const[t,p]of more)add(t,()=>run(p));ui.b.append(s)}
 let turns=[],ctl=null;
 function show(q,it){const ui=bubble(q);finish(ui,it,it.img?null:()=>run(q,{force:true,k:it.k}));turns.push({role:'user',parts:[{text:q||'（圖片）'}]},{role:'model',parts:[{text:it.a}]})}
-const touch=matchMedia('(pointer:coarse)').matches;
+// iPad 會自稱是 Mac，接了觸控板時也不算「粗略指標」，所以另外認。認錯的話會自動聚焦輸入框，之後點它鍵盤可能不出來
+const ios=/iPhone|iPad|iPod/.test(navigator.userAgent)||navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1,touch=ios||matchMedia('(pointer:coarse)').matches;
+const setGo=t=>{$('goT').textContent=$('go').title=t;$('go').classList.toggle('stop',t==='停止')};
 function clear(){turns=[];$('msgs').textContent='';document.body.classList.remove('open')} // 看舊紀錄時，正在查的繼續查完並存檔
 function fresh(){batch=-1;if(ctl)ctl.abort();turns=[];document.body.classList.remove('open');$('msgs').innerHTML='<div class="start" id="start"><h2>想問什麼英文？</h2><p>一次貼多個單字，一行一個，會逐張做卡。</p><div class="bar"></div></div>';
   ideas();if(!touch)$('in').focus()}
@@ -616,7 +630,7 @@ async function run(q,o={}){const{img,force,alone}=o;let lite=o.lite;
   if(!ls.getItem('key')){openSet();return false}
   const ui=bubble(q,img),my=ctl=new AbortController(),t0=Date.now();let stage='查字典',got=false,pre='',checking=false;
   const tick=()=>{if(got)return;if(!ui.a.querySelector('.wait')||ui.a.dataset.pre!==pre){ui.a.dataset.pre=pre;ui.a.innerHTML=(pre?md(pre,true):'')+'<p class="small wait"></p>'}
-    ui.a.querySelector('.wait').textContent=(checking?'內容可以先看｜':pre?'字典速查，完整內容製作中｜':'')+stage+'… '+Math.round((Date.now()-t0)/1000)+' 秒'},clock=setInterval(tick,500);tick();$('go').textContent='停止';
+    ui.a.querySelector('.wait').textContent=(checking?'內容可以先看｜':pre?'字典速查，完整內容製作中｜':'')+stage+'… '+Math.round((Date.now()-t0)/1000)+' 秒'},clock=setInterval(tick,500);tick();setGo('停止');
   try{
     // 「單字」或「單字＋中文答案」才查字典
     const lead=img?null:n.match(/^([A-Za-z][A-Za-z'’-]*)(?=$|\s*[,/:：=]|\s*[\u4e00-\u9fff])/);
@@ -638,8 +652,8 @@ async function run(q,o={}){const{img,force,alone}=o;let lite=o.lite;
   }catch(e){clearInterval(clock);const m=my.signal.aborted?'已停止。':e instanceof TypeError?'連不上網路，請檢查連線後再試。':e.message;
     ui.a.innerHTML=(pre?md(pre,true):'')+'<p class="err">'+esc(m)+'</p>';ui.b.textContent='';const b=document.createElement('button');b.textContent='再試一次';b.onclick=()=>{ui.d.remove();ui.a.remove();ui.b.remove();run(q,o)};ui.b.append(b);
     return false}
-  finally{clearInterval(clock);if(ctl===my){ctl=null;$('go').textContent='送出'}}}
-$('ask').onsubmit=e=>{e.preventDefault();if(ctl){batch=0;ctl.abort();return}
+  finally{clearInterval(clock);if(ctl===my){ctl=null;setGo('送出')}}}
+$('ask').onsubmit=e=>{e.preventDefault();if(rec){stopRec();return}if(ctl){batch=0;ctl.abort();return}
   const q=$('in').value.trim();if(!q&&!pic)return;if(!ls.getItem('key')&&(pic||!q.split('\n').every(x=>!x.trim()||isWord(norm(x))||isPhrase(norm(x))))){openSet();return}
   const p=pic;setPic(null);$('in').value='';size();if(touch)$('in').blur();send(q,p)};
 async function send(q,img){const l=q.split('\n').map(norm).filter(Boolean);
@@ -658,13 +672,58 @@ async function addImg(f){try{const u=URL.createObjectURL(f),i=new Image();i.src=
   catch{toast('這張圖片讀不出來，請換一張')}}
 $('in').onpaste=e=>{const f=[...e.clipboardData.files].find(f=>f.type.startsWith('image/'));if(f){e.preventDefault();addImg(f)}};
 $('cam').onclick=()=>$('img').click();$('img').onchange=e=>{const f=e.target.files[0];e.target.value='';if(f)addImg(f)};
+// iPad 主畫面 App 有時輸入框已經選取、鍵盤卻沒出來；空白時再點一次就重新選取，讓系統再叫一次鍵盤
+if(ios)$('in').addEventListener('touchend',()=>{const t=$('in'),v=window.visualViewport;if(document.activeElement===t&&!t.value&&(!v||v.height>innerHeight-120)){t.blur();t.focus()}});
+
+/* ---------- 語音輸入：錄音後請 Gemini 轉成文字，放進輸入框讓使用者確認，不自動送出 ----------
+   不用瀏覽器內建的 SpeechRecognition：一次只能聽一種語言，而且 iOS 27 有錯，第一次之後常聽不到（webkit.org/b/321436）。 */
+let rec=null;
+const recUi=c=>{$('field').className='field '+c;$('rec').hidden=!c;$('mic').setAttribute('aria-label',$('mic').title=c==='on'?'停止錄音':'語音輸入');$('mic').disabled=c==='busy';if(c==='busy'){$('wave').textContent='';$('recT').textContent='轉成文字中…'}};
+$('mic').onclick=()=>rec?stopRec():startRec();
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&rec)stopRec(true)});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&rec)stopRec(true)});
+async function startRec(){
+  if(!ls.getItem('key')){openSet();$('setMsg').textContent='語音輸入要先貼上金鑰。';return}
+  if(!navigator.mediaDevices?.getUserMedia||!window.MediaRecorder){toast('這個瀏覽器不能錄音，請改用鍵盤上的麥克風');return}
+  window.speechSynthesis?.cancel();const my=rec={parts:[]};
+  try{my.ac=new AudioContext();my.ac.resume();
+    my.st=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true,channelCount:1}});
+    if(rec!==my){my.st.getTracks().forEach(t=>t.stop());my.ac.close();return}
+    const an=my.ac.createAnalyser(),d=new Float32Array(an.fftSize=1024);my.ac.createMediaStreamSource(my.st).connect(an);
+    my.mr=new MediaRecorder(my.st);my.mr.ondataavailable=e=>{if(e.data.size)my.parts.push(e.data)};my.st.getTracks()[0].onended=()=>{if(rec===my)stopRec()};
+    $('in').blur();my.mr.start();my.t=Date.now();$('wave').textContent='';recUi('on');$('recT').textContent='0:00';
+    my.tick=setInterval(()=>{an.getFloatTimeDomainData(d);const v=Math.max(...d.map(Math.abs)),i=document.createElement('i');i.style.height=Math.max(3,Math.min(28,v*70))+'px';$('wave').append(i);if($('wave').childElementCount>160)$('wave').firstChild.remove();
+      const s=Math.floor((Date.now()-my.t)/1000);$('recT').textContent='0:'+String(s).padStart(2,'0');if(s>=59)stopRec()},100);
+  }catch(e){if(rec===my)rec=null;my.st?.getTracks().forEach(t=>t.stop());my.ac?.close();recUi('');
+    toast(e.name==='NotAllowedError'?'麥克風被擋住了，請允許這個網頁使用麥克風':e.name==='NotFoundError'?'找不到麥克風':'麥克風現在不能用，請改用鍵盤上的麥克風')}}
+async function stopRec(drop){const my=rec;rec=null;if(!my)return;clearInterval(my.tick);if(!my.mr){recUi('');return}
+  drop||=Date.now()-my.t<500;await new Promise(ok=>{my.mr.onstop=ok;if(my.mr.state==='inactive')ok();else my.mr.stop()});my.st.getTracks().forEach(t=>t.stop());
+  if(drop){my.ac.close();recUi('');return}recUi('busy');
+  try{const w=await wav(await new Blob(my.parts,{type:my.mr.mimeType}).arrayBuffer(),my.ac),t=w&&await hear(w);
+    if(!t)toast('沒聽到聲音，請再說一次');else{const i=$('in');i.value=[i.value.trim(),t].filter(Boolean).join(' ')}
+  }catch(e){toast(e instanceof TypeError||e.name==='TimeoutError'?'連不上網路，請再試一次，或用鍵盤上的麥克風':e.status===429?'Gemini 次數限制到了，請先用鍵盤上的麥克風':e.status?e.message:'這段錄音讀不出來，請再試一次')}
+  finally{my.ac.close();recUi('');size();if(!touch)$('in').focus()}}
+// 轉成 16 kHz 單聲道 WAV：各家瀏覽器錄的格式不同，統一後檔案小、Gemini 都讀得懂。太安靜就回傳空的，不浪費額度
+async function wav(buf,ac){const a=await ac.decodeAudioData(buf),n=Math.ceil(a.duration*16000),o=new OfflineAudioContext(1,n,16000),b=o.createBufferSource();b.buffer=a;b.connect(o.destination);b.start();
+  const x=(await o.startRendering()).getChannelData(0);let top=0;for(const v of x)top=Math.max(top,Math.abs(v));if(top<.008)return'';
+  const h=new DataView(new ArrayBuffer(44+n*2)),str=(p,s)=>[...s].forEach((c,i)=>h.setUint8(p+i,c.charCodeAt(0)));
+  str(0,'RIFF');h.setUint32(4,36+n*2,true);str(8,'WAVEfmt ');h.setUint32(16,16,true);h.setUint16(20,1,true);h.setUint16(22,1,true);h.setUint32(24,16000,true);h.setUint32(28,32000,true);h.setUint16(32,2,true);h.setUint16(34,16,true);str(36,'data');h.setUint32(40,n*2,true);
+  const g=Math.min(8,.9/top);x.forEach((v,i)=>h.setInt16(44+i*2,v*g*32767,true));
+  return new Promise((ok,no)=>{const f=new FileReader();f.onload=()=>ok(f.result.split(',')[1]);f.onerror=no;f.readAsDataURL(new Blob([h]))})}
+async function hear(data){const key=ls.getItem('key'),c=getJ('models',{}).c||await models(key),l=[...c.filter(isLite),...c.filter(x=>!isLite(x))].filter(x=>!gone(x)&&(cool[x]||0)<=Date.now());let last=Object.assign(Error(),{status:429});
+  const body={systemInstruction:{parts:[{text:'你是聽寫工具，只把錄音逐字轉成文字。說話的人是台灣的英文初學者，會說英文單字、英文句子，或中英夾雜地問英文問題。英文部分寫英文，發音不準時選最合理的常用字；中文部分用台灣繁體中文。不要翻譯、不要回答錄音裡的問題、不要加說明。沒有人說話就只輸出 NONE。'}]},contents:[{role:'user',parts:[{inline_data:{mime_type:'audio/wav',data}},{text:'逐字轉成文字。'}]}],generationConfig:{thinkingConfig:{thinkingLevel:'low'}}};
+  for(const m of l.slice(0,3)){try{const go=()=>call(m,key,body,AbortSignal.timeout(25000),()=>{});
+      const t=await go().catch(e=>{if(e.status!==400||!/think/i.test(e.raw||''))throw e;delete body.generationConfig;return go()});const u=usage();u.n++;setJ('used',u);drawUsed();
+      const s=fixHant(t.trim());return/^NONE\W*$/i.test(s)?'':/^[A-Za-z' -]+[.。]$/.test(s)&&s.split(' ').length<4?s.slice(0,-1):s}
+    catch(e){last=e;if(e.status===429){if(/PerDay/i.test(e.raw)){const u=usage();if(!u.out.includes(m))u.out.push(m);setJ('used',u)}else cool[m]=Date.now()+6e4}else if(e.status&&e.status<500&&e.status!==404||e instanceof TypeError)throw e}}
+  throw last}
 const speakLine=e=>{const t=e.target.closest('.en');if(!t||String(getSelection()))return;say(t.textContent);t.classList.add('say');setTimeout(()=>t.classList.remove('say'),900)};
 $('msgs').addEventListener('click',speakLine);$('msgs').addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches('.en'))speakLine(e)});
 $('menu').onclick=()=>document.body.classList.add('open');$('shade').onclick=()=>document.body.classList.remove('open');$('fresh2').onclick=fresh;
 $('fresh').onclick=fresh;$('find').oninput=drawList;
 
 /* ---------- 設定 ---------- */
-function openSet(){$('key').value=ls.getItem('key')||'';$('setMsg').textContent='';document.body.classList.remove('open');$('install').hidden=!(/iPhone|iPad/.test(navigator.userAgent)&&!navigator.standalone);$('set').showModal()}
+function openSet(){$('key').value=ls.getItem('key')||'';$('setMsg').textContent='';document.body.classList.remove('open');$('install').hidden=!(ios&&!navigator.standalone);$('set').showModal()}
 $('setBtn').onclick=openSet;
 // 金鑰存兩份（localStorage 和 IndexedDB），其中一份被清掉就用另一份補回；不會進備份檔
 const keyDb=(mode,fn)=>new Promise((ok,no)=>{const r=indexedDB.open('english-teacher-key',1);r.onupgradeneeded=()=>r.result.createObjectStore('k');r.onerror=()=>no(r.error);
